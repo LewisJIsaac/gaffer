@@ -4,7 +4,9 @@ An original browser football management game using real Premier League squads as
 
 ## Play
 
-Open `index.html` in a browser. No build step or server needed. Progress saves in the browser automatically; use Club > Copy save code to back it up.
+**[Play Gaffer in your browser](https://lewisjisaac.github.io/gaffer/)**
+
+Or clone the repo and open `index.html`. No build step or server needed. Progress saves in the browser automatically; use Club > Copy save code to back it up.
 
 ## What's in it
 
