@@ -8,6 +8,27 @@ An original browser football management game using real Premier League squads as
 
 Or clone the repo and open `index.html`. No build step or server needed. Progress saves in the browser automatically; use Club > Copy save code to back it up.
 
+![Pick a shirt: the club picker, with all 20 Premier League clubs](docs/screenshots/start.png)
+
+## Screenshots
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/home.png" alt="Home screen with the next match, starting XI and league table"><br>Home: next match, your starting XI and the table</td>
+<td width="50%"><img src="docs/screenshots/tactics.png" alt="Tactics board with formation, mentality and pressing controls"><br>Tactics: click two players to swap them, then set formation, mentality and pressing</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/screenshots/live.png" alt="Live match at half-time with commentary and other scores"><br>Live match: commentary, stats and scores from the other grounds</td>
+<td width="50%"><img src="docs/screenshots/report.png" alt="Match report with scorers, stats and player ratings"><br>Match report: scorers, stats and player ratings</td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/screenshots/table.png" alt="Premier League table with form"><br>League table, with rules marking the European and relegation places</td>
+<td width="50%" align="center"><img src="docs/screenshots/phone.png" alt="Home screen on a phone" width="240"><br>Works on a phone too</td>
+</tr>
+</table>
+
+The look takes its colours from your club: the header band, buttons and highlights all switch when you take a new job.
+
 ## What's in it
 
 - All 20 Premier League clubs for 2026/27, plus about 120 players from 16 top European clubs in the transfer market
