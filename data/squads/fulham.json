@@ -1,0 +1,455 @@
+{
+  "club": "Fulham",
+  "slug": "fulham",
+  "short": "FUL",
+  "stadium": "Craven Cottage",
+  "capacity": 28107,
+  "colours": [
+    "#FFFFFF",
+    "#000000"
+  ],
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Fulham_F.C._season",
+    "https://en.wikipedia.org/wiki/Fulham_F.C.",
+    "https://www.fotmob.com/teams/9879/squad/fulham",
+    "https://www.sportsmole.co.uk/football/fulham/predicted-lineups/three-changes-from-arbeloa-predicted-fulham-xi-vs-spurs_610271.html",
+    "https://www.sportsmole.co.uk/football/fulham/injury-news/news/arbeloa-confirms-season-ending-injury-in-fulham-fitness-update_609537.html",
+    "https://www.football365.com/match-preview/everton-vs-fulham-prediction-points-to-be-shared-as-team-news-revealed",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League"
+  ],
+  "players": [
+    {
+      "name": "Bernd Leno",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1992-03-04",
+      "age": 34,
+      "nat": "GER",
+      "ovr": 78,
+      "pot": 78,
+      "num": 1,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Benjamin Lecomte",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1991-04-26",
+      "age": 35,
+      "nat": "FRA",
+      "ovr": 69,
+      "pot": 69,
+      "num": 23,
+      "inj": 30,
+      "loan": false,
+      "note": "Achilles tendon injury, out for the season"
+    },
+    {
+      "name": "Alex Borto",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2003-11-06",
+      "age": 23,
+      "nat": "USA",
+      "ovr": 60,
+      "pot": 66,
+      "num": 36,
+      "inj": 0,
+      "loan": false,
+      "note": "Under-21 keeper; de facto backup while Lecomte is out"
+    },
+    {
+      "name": "Kenny Tete",
+      "pos": "RB",
+      "alt": [],
+      "dob": "1995-10-09",
+      "age": 31,
+      "nat": "NED",
+      "ovr": 74,
+      "pot": 74,
+      "num": 2,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Timothy Castagne",
+      "pos": "RB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "1995-12-05",
+      "age": 31,
+      "nat": "BEL",
+      "ovr": 75,
+      "pot": 75,
+      "num": 21,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Calvin Bassey",
+      "pos": "CB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "1999-12-31",
+      "age": 26,
+      "nat": "NGA",
+      "ovr": 78,
+      "pot": 79,
+      "num": 3,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Joachim Andersen",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1996-05-31",
+      "age": 30,
+      "nat": "DEN",
+      "ovr": 78,
+      "pot": 78,
+      "num": 5,
+      "inj": 0,
+      "loan": false,
+      "note": "Knee problem, short-term"
+    },
+    {
+      "name": "Jorge Cuenca",
+      "pos": "CB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "1999-11-17",
+      "age": 27,
+      "nat": "ESP",
+      "ovr": 73,
+      "pot": 74,
+      "num": 4,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "David Affengruber",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2001-03-19",
+      "age": 25,
+      "nat": "AUT",
+      "ovr": 76,
+      "pot": 77,
+      "num": 22,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Sep 2026 from Elche, about GBP 8.5m"
+    },
+    {
+      "name": "Antonee Robinson",
+      "pos": "LB",
+      "alt": [],
+      "dob": "1997-08-08",
+      "age": 29,
+      "nat": "USA",
+      "ovr": 78,
+      "pot": 78,
+      "num": 33,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ryan Sessegnon",
+      "pos": "LB",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2000-05-18",
+      "age": 26,
+      "nat": "ENG",
+      "ovr": 74,
+      "pot": 75,
+      "num": 30,
+      "inj": 4,
+      "loan": false,
+      "note": "FotMob lists a hamstring injury with early Jan 2027 return; not confirmed elsewhere"
+    },
+    {
+      "name": "Harrison Reed",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1995-01-27",
+      "age": 31,
+      "nat": "ENG",
+      "ovr": 72,
+      "pot": 72,
+      "num": 6,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Sander Berge",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1998-02-14",
+      "age": 28,
+      "nat": "NOR",
+      "ovr": 77,
+      "pot": 77,
+      "num": 16,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Shea Charles",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2003-11-05",
+      "age": 23,
+      "nat": "NIR",
+      "ovr": 76,
+      "pot": 80,
+      "num": 19,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Southampton, about GBP 26m"
+    },
+    {
+      "name": "Hugo Larsson",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "2004-06-27",
+      "age": 22,
+      "nat": "SWE",
+      "ovr": 76,
+      "pot": 82,
+      "num": 15,
+      "inj": 3,
+      "loan": true,
+      "note": "On loan from Eintracht Frankfurt since Sep 2026 with option to buy; muscle injury, back late Dec"
+    },
+    {
+      "name": "Tom Cairney",
+      "pos": "CM",
+      "alt": [
+        "AM"
+      ],
+      "dob": "1991-01-20",
+      "age": 35,
+      "nat": "SCO",
+      "ovr": 70,
+      "pot": 70,
+      "num": 10,
+      "inj": 0,
+      "loan": false,
+      "note": "Captain"
+    },
+    {
+      "name": "Manuel Ángel",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "2004-03-15",
+      "age": 22,
+      "nat": "ESP",
+      "ovr": 69,
+      "pot": 75,
+      "num": 20,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Sep 2026 from Real Madrid, about GBP 3m"
+    },
+    {
+      "name": "Josh King",
+      "pos": "AM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2007-01-03",
+      "age": 19,
+      "nat": "ENG",
+      "ovr": 75,
+      "pot": 85,
+      "num": 24,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Emile Smith Rowe",
+      "pos": "AM",
+      "alt": [
+        "LW",
+        "CM"
+      ],
+      "dob": "2000-07-28",
+      "age": 26,
+      "nat": "ENG",
+      "ovr": 76,
+      "pot": 77,
+      "num": 32,
+      "inj": 0,
+      "loan": false,
+      "note": "Hip problem, short-term"
+    },
+    {
+      "name": "Alex Iwobi",
+      "pos": "LW",
+      "alt": [
+        "AM",
+        "CM"
+      ],
+      "dob": "1996-05-03",
+      "age": 30,
+      "nat": "NGA",
+      "ovr": 78,
+      "pot": 78,
+      "num": 17,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "César Palacios",
+      "pos": "AM",
+      "alt": [
+        "LW",
+        "RW"
+      ],
+      "dob": "2004-11-11",
+      "age": 22,
+      "nat": "ESP",
+      "ovr": 74,
+      "pot": 80,
+      "num": 8,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Real Madrid, about GBP 8.6m"
+    },
+    {
+      "name": "Kevin",
+      "pos": "LW",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2003-01-04",
+      "age": 23,
+      "nat": "BRA",
+      "ovr": 73,
+      "pot": 78,
+      "num": 11,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Oscar Bobb",
+      "pos": "RW",
+      "alt": [
+        "LW",
+        "AM"
+      ],
+      "dob": "2003-07-12",
+      "age": 23,
+      "nat": "NOR",
+      "ovr": 76,
+      "pot": 82,
+      "num": 14,
+      "inj": 5,
+      "loan": false,
+      "note": "Groin surgery, return Jan-Feb 2027"
+    },
+    {
+      "name": "Macauley Zepa",
+      "pos": "RW",
+      "alt": [],
+      "dob": "2008-07-07",
+      "age": 18,
+      "nat": "FRA",
+      "ovr": 58,
+      "pot": 72,
+      "num": 35,
+      "inj": 0,
+      "loan": false,
+      "note": "Academy winger, debut in EFL Cup Aug 2026"
+    },
+    {
+      "name": "Rodrigo Muniz",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2001-05-04",
+      "age": 25,
+      "nat": "BRA",
+      "ovr": 77,
+      "pot": 78,
+      "num": 9,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Gonzalo García",
+      "pos": "ST",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2004-03-24",
+      "age": 22,
+      "nat": "ESP",
+      "ovr": 76,
+      "pot": 83,
+      "num": 7,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Real Madrid, about GBP 34.2m"
+    },
+    {
+      "name": "Jonah Kusi-Asare",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2007-07-04",
+      "age": 19,
+      "nat": "SWE",
+      "ovr": 65,
+      "pot": 78,
+      "num": 18,
+      "inj": 0,
+      "loan": false,
+      "note": "Permanent from Bayern Munich Jun 2026 (about GBP 5.2m) after 2025-26 loan; no appearances this season"
+    },
+    {
+      "name": "Chibuzo Nwoko",
+      "pos": "CM",
+      "alt": [
+        "LB"
+      ],
+      "dob": "2005-12-05",
+      "age": 21,
+      "nat": "ENG",
+      "ovr": 60,
+      "pot": 66,
+      "num": 34,
+      "inj": 0,
+      "loan": false,
+      "note": "Academy player, debut in EFL Cup Aug 2026"
+    }
+  ]
+}

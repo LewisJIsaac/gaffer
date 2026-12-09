@@ -1,0 +1,461 @@
+{
+  "club": "Arsenal",
+  "slug": "arsenal",
+  "short": "ARS",
+  "stadium": "Emirates Stadium",
+  "capacity": 60704,
+  "colours": [
+    "#EF0107",
+    "#FFFFFF"
+  ],
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Arsenal_F.C._season",
+    "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+    "https://www.espn.co.uk/football/team/squad/_/id/359/arsenal",
+    "https://sportsmole.co.uk/football/arsenal/champions-league/injuries-and-suspensions/saka-zubimendi-updates-arsenal-injury-suspension-list-vs-real-madrid_610637.html",
+    "https://www.si.com/soccer/arsenal-player-ratings-ipswich-town-gunners-overwhelm-tractor-boys-carabao-cup",
+    "https://www.si.com/soccer/arsenal-player-ratings-vs-fleetwood-gunners-quadruple-dream-smoke"
+  ],
+  "players": [
+    {
+      "name": "David Raya",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1995-09-15",
+      "age": 31,
+      "nat": "ESP",
+      "ovr": 86,
+      "pot": 86,
+      "num": 1,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Kepa Arrizabalaga",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1994-10-03",
+      "age": 32,
+      "nat": "ESP",
+      "ovr": 77,
+      "pot": 77,
+      "num": 13,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Illan Meslier",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2000-03-02",
+      "age": 26,
+      "nat": "FRA",
+      "ovr": 74,
+      "pot": 75,
+      "num": 30,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 as a free agent"
+    },
+    {
+      "name": "William Saliba",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2001-03-24",
+      "age": 25,
+      "nat": "FRA",
+      "ovr": 87,
+      "pot": 88,
+      "num": 2,
+      "inj": 0,
+      "loan": false,
+      "note": "Returned late Nov 2026 from a back injury picked up at the World Cup"
+    },
+    {
+      "name": "Gabriel Magalhães",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1997-12-19",
+      "age": 28,
+      "nat": "BRA",
+      "ovr": 87,
+      "pot": 87,
+      "num": 6,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Cristhian Mosquera",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "2004-06-27",
+      "age": 22,
+      "nat": "ESP",
+      "ovr": 78,
+      "pot": 85,
+      "num": 3,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ben White",
+      "pos": "RB",
+      "alt": [
+        "CB"
+      ],
+      "dob": "1997-10-08",
+      "age": 29,
+      "nat": "ENG",
+      "ovr": 80,
+      "pot": 80,
+      "num": 4,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Piero Hincapié",
+      "pos": "CB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "2002-01-09",
+      "age": 24,
+      "nat": "ECU",
+      "ovr": 82,
+      "pot": 84,
+      "num": 5,
+      "inj": 0,
+      "loan": false,
+      "note": "Loan from Bayer Leverkusen made permanent Jul 2026, about GBP 34.5m"
+    },
+    {
+      "name": "Jurriën Timber",
+      "pos": "RB",
+      "alt": [
+        "LB",
+        "CB"
+      ],
+      "dob": "2001-06-17",
+      "age": 25,
+      "nat": "NED",
+      "ovr": 84,
+      "pot": 85,
+      "num": 12,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ezri Konsa",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "1997-10-23",
+      "age": 29,
+      "nat": "ENG",
+      "ovr": 83,
+      "pot": 83,
+      "num": 15,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Aston Villa, about GBP 51m plus add-ons"
+    },
+    {
+      "name": "Riccardo Calafiori",
+      "pos": "LB",
+      "alt": [
+        "CB"
+      ],
+      "dob": "2002-05-19",
+      "age": 24,
+      "nat": "ITA",
+      "ovr": 83,
+      "pot": 85,
+      "num": 33,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Marli Salmon",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "2009-08-29",
+      "age": 17,
+      "nat": "ENG",
+      "ovr": 64,
+      "pot": 84,
+      "num": 89,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Theo Julienne",
+      "pos": "RB",
+      "alt": [
+        "LB",
+        "CM"
+      ],
+      "dob": "2008-01-11",
+      "age": 18,
+      "nat": "ENG",
+      "ovr": 62,
+      "pot": 78,
+      "num": 45,
+      "inj": 0,
+      "loan": false,
+      "note": "Academy; senior debut Sep 2026 in the EFL Cup"
+    },
+    {
+      "name": "Myles Lewis-Skelly",
+      "pos": "LB",
+      "alt": [
+        "DM",
+        "CM"
+      ],
+      "dob": "2006-09-26",
+      "age": 20,
+      "nat": "ENG",
+      "ovr": 78,
+      "pot": 87,
+      "num": 49,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Martin Ødegaard",
+      "pos": "AM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1998-12-17",
+      "age": 27,
+      "nat": "NOR",
+      "ovr": 86,
+      "pot": 86,
+      "num": 8,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Mikel Merino",
+      "pos": "CM",
+      "alt": [
+        "AM",
+        "ST"
+      ],
+      "dob": "1996-06-22",
+      "age": 30,
+      "nat": "ESP",
+      "ovr": 82,
+      "pot": 82,
+      "num": 23,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Martín Zubimendi",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1999-02-02",
+      "age": 27,
+      "nat": "ESP",
+      "ovr": 86,
+      "pot": 86,
+      "num": 36,
+      "inj": 0,
+      "loan": false,
+      "note": "Hamstring injury, expected back mid-Dec 2026"
+    },
+    {
+      "name": "Bruno Guimarães",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "1997-11-16",
+      "age": 29,
+      "nat": "BRA",
+      "ovr": 86,
+      "pot": 86,
+      "num": 39,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Newcastle United, about GBP 75m"
+    },
+    {
+      "name": "Declan Rice",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "1999-01-14",
+      "age": 27,
+      "nat": "ENG",
+      "ovr": 88,
+      "pot": 88,
+      "num": 41,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ife Ibrahim",
+      "pos": "CM",
+      "alt": [],
+      "dob": "2008-01-20",
+      "age": 18,
+      "nat": "ENG",
+      "ovr": 61,
+      "pot": 78,
+      "num": 44,
+      "inj": 0,
+      "loan": false,
+      "note": "Academy; sub appearance in the EFL Cup Sep 2026"
+    },
+    {
+      "name": "Bukayo Saka",
+      "pos": "RW",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2001-09-05",
+      "age": 25,
+      "nat": "ENG",
+      "ovr": 88,
+      "pot": 89,
+      "num": 7,
+      "inj": 3,
+      "loan": false,
+      "note": "Quad injury since Oct 2026, expected back around 27 Dec"
+    },
+    {
+      "name": "Eberechi Eze",
+      "pos": "LW",
+      "alt": [
+        "AM"
+      ],
+      "dob": "1998-06-29",
+      "age": 28,
+      "nat": "ENG",
+      "ovr": 84,
+      "pot": 84,
+      "num": 10,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Viktor Gyökeres",
+      "pos": "ST",
+      "alt": [],
+      "dob": "1998-06-04",
+      "age": 28,
+      "nat": "SWE",
+      "ovr": 81,
+      "pot": 81,
+      "num": 14,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Christos Tzolis",
+      "pos": "LW",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2002-01-30",
+      "age": 24,
+      "nat": "GRE",
+      "ovr": 79,
+      "pot": 81,
+      "num": 17,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Club Brugge, about GBP 34m"
+    },
+    {
+      "name": "Noni Madueke",
+      "pos": "RW",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2002-03-10",
+      "age": 24,
+      "nat": "ENG",
+      "ovr": 81,
+      "pot": 83,
+      "num": 20,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Kai Havertz",
+      "pos": "ST",
+      "alt": [
+        "AM"
+      ],
+      "dob": "1999-06-11",
+      "age": 27,
+      "nat": "GER",
+      "ovr": 84,
+      "pot": 85,
+      "num": 29,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Max Dowman",
+      "pos": "RW",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2009-12-31",
+      "age": 16,
+      "nat": "ENG",
+      "ovr": 70,
+      "pot": 90,
+      "num": 56,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ceadach O'Neill",
+      "pos": "LW",
+      "alt": [
+        "RW",
+        "ST"
+      ],
+      "dob": "2008-04-10",
+      "age": 18,
+      "nat": "NIR",
+      "ovr": 63,
+      "pot": 77,
+      "num": 53,
+      "inj": 0,
+      "loan": false,
+      "note": "Academy; started in the EFL Cup Oct 2026"
+    }
+  ]
+}

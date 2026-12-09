@@ -1,0 +1,495 @@
+{
+  "club": "Brighton & Hove Albion",
+  "slug": "brighton",
+  "short": "BHA",
+  "stadium": "American Express Stadium",
+  "capacity": 32176,
+  "colours": [
+    "#0057B8",
+    "#FFFFFF"
+  ],
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Brighton_%26_Hove_Albion_F.C._season",
+    "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+    "https://www.sportsmole.co.uk/football/nottingham-forest/injury-news/team-news/nottm-forest-vs-brighton-injury-suspension-list-predicted-xis_610434.html",
+    "https://www.sportsmole.co.uk/football/bournemouth/injury-news/team-news/bournemouth-vs-brighton-injury-suspension-list-predicted-xis_610180.html",
+    "https://hayters.com/hurzeler-delivers-dunk-update-and-reveals-brighton-striker-is-managing-injury-issue/",
+    "https://www.rotowire.com/soccer/headlines/stefanos-tzimas-injury-closest-to-return-525465",
+    "https://www.rotowire.com/soccer/player/evan-ferguson-36103",
+    "https://www.rotowire.com/soccer/headlines/malick-yalcouye-injury-likely-out-rest-of-year-548930",
+    "https://www.rotowire.com/soccer/headlines/kaoru-mitoma-injury-nearing-return-to-team-training-549326"
+  ],
+  "players": [
+    {
+      "name": "Bart Verbruggen",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2002-08-18",
+      "age": 24,
+      "nat": "NED",
+      "ovr": 82,
+      "pot": 84,
+      "num": 1,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Jason Steele",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1990-08-18",
+      "age": 36,
+      "nat": "ENG",
+      "ovr": 66,
+      "pot": 66,
+      "num": 23,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Tom McGill",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2000-03-25",
+      "age": 26,
+      "nat": "CAN",
+      "ovr": 62,
+      "pot": 63,
+      "num": 38,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Jaouen Hadjam",
+      "pos": "LB",
+      "alt": [],
+      "dob": "2003-03-26",
+      "age": 23,
+      "nat": "ALG",
+      "ovr": 73,
+      "pot": 78,
+      "num": 3,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Young Boys, about GBP 10.3m"
+    },
+    {
+      "name": "Pascal Struijk",
+      "pos": "CB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "1999-08-11",
+      "age": 27,
+      "nat": "NED",
+      "ovr": 76,
+      "pot": 77,
+      "num": 4,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jun 2026 from Leeds United, about GBP 15m"
+    },
+    {
+      "name": "Lewis Dunk",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1991-11-21",
+      "age": 35,
+      "nat": "ENG",
+      "ovr": 76,
+      "pot": 76,
+      "num": 5,
+      "inj": 0,
+      "loan": false,
+      "note": "Club captain; short-term hip flexor injury, expected back mid-Dec"
+    },
+    {
+      "name": "Kaoru Mitoma",
+      "pos": "LW",
+      "alt": [],
+      "dob": "1997-05-20",
+      "age": 29,
+      "nat": "JPN",
+      "ovr": 79,
+      "pot": 79,
+      "num": 7,
+      "inj": 3,
+      "loan": false,
+      "note": "Hamstring surgery (May 2026); yet to play this season, late-Dec return targeted"
+    },
+    {
+      "name": "Jack Hinshelwood",
+      "pos": "CM",
+      "alt": [
+        "RB",
+        "AM"
+      ],
+      "dob": "2005-04-11",
+      "age": 21,
+      "nat": "ENG",
+      "ovr": 76,
+      "pot": 83,
+      "num": 8,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Stefanos Tzimas",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2006-01-06",
+      "age": 20,
+      "nat": "GRE",
+      "ovr": 71,
+      "pot": 82,
+      "num": 9,
+      "inj": 0,
+      "loan": false,
+      "note": "Returning from ACL tear; building fitness with the U21s, expected back around 20 Dec"
+    },
+    {
+      "name": "Georginio Rutter",
+      "pos": "ST",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2002-04-20",
+      "age": 24,
+      "nat": "FRA",
+      "ovr": 78,
+      "pot": 80,
+      "num": 10,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Yankuba Minteh",
+      "pos": "RW",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2004-07-22",
+      "age": 22,
+      "nat": "GAM",
+      "ovr": 76,
+      "pot": 82,
+      "num": 11,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Promise David",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2001-07-03",
+      "age": 25,
+      "nat": "CAN",
+      "ovr": 72,
+      "pot": 73,
+      "num": 12,
+      "inj": 0,
+      "loan": true,
+      "note": "Season-long loan from Union Saint-Gilloise (Aug 2026), conditional obligation to buy"
+    },
+    {
+      "name": "Pascal Groß",
+      "pos": "CM",
+      "alt": [
+        "DM",
+        "AM"
+      ],
+      "dob": "1991-06-15",
+      "age": 35,
+      "nat": "GER",
+      "ovr": 80,
+      "pot": 80,
+      "num": 13,
+      "inj": 0,
+      "loan": false,
+      "note": "Vice-captain; PL Player of the Month, Sep 2026"
+    },
+    {
+      "name": "Chema Andrés",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2005-04-25",
+      "age": 21,
+      "nat": "ESP",
+      "ovr": 77,
+      "pot": 84,
+      "num": 14,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Sep 2026 from Stuttgart, about GBP 15.5m"
+    },
+    {
+      "name": "Ibrahim Osman",
+      "pos": "LW",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2004-11-29",
+      "age": 22,
+      "nat": "GHA",
+      "ovr": 72,
+      "pot": 79,
+      "num": 15,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Charalampos Kostoulas",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2007-05-30",
+      "age": 19,
+      "nat": "GRE",
+      "ovr": 76,
+      "pot": 86,
+      "num": 19,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Costinha",
+      "pos": "RB",
+      "alt": [],
+      "dob": "2000-03-26",
+      "age": 26,
+      "nat": "POR",
+      "ovr": 76,
+      "pot": 77,
+      "num": 20,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jun 2026 from Olympiacos, about GBP 11m"
+    },
+    {
+      "name": "Olivier Boscagli",
+      "pos": "CB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "1997-11-18",
+      "age": 29,
+      "nat": "FRA",
+      "ovr": 79,
+      "pot": 79,
+      "num": 21,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ferdi Kadıoğlu",
+      "pos": "LB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "1999-10-07",
+      "age": 27,
+      "nat": "TUR",
+      "ovr": 79,
+      "pot": 80,
+      "num": 24,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Diego Gómez",
+      "pos": "CM",
+      "alt": [
+        "AM",
+        "RW"
+      ],
+      "dob": "2003-03-27",
+      "age": 23,
+      "nat": "PAR",
+      "ovr": 81,
+      "pot": 85,
+      "num": 25,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Yasin Ayari",
+      "pos": "CM",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2003-10-06",
+      "age": 23,
+      "nat": "SWE",
+      "ovr": 79,
+      "pot": 83,
+      "num": 26,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Mats Wieffer",
+      "pos": "RB",
+      "alt": [
+        "DM"
+      ],
+      "dob": "1999-11-16",
+      "age": 27,
+      "nat": "NED",
+      "ovr": 77,
+      "pot": 78,
+      "num": 27,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Evan Ferguson",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2004-10-19",
+      "age": 22,
+      "nat": "IRL",
+      "ovr": 74,
+      "pot": 80,
+      "num": 28,
+      "inj": 4,
+      "loan": false,
+      "note": "Ankle surgery; back from Roma loan, early-Jan return expected"
+    },
+    {
+      "name": "Maxim De Cuyper",
+      "pos": "LB",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2000-12-22",
+      "age": 25,
+      "nat": "BEL",
+      "ovr": 81,
+      "pot": 82,
+      "num": 29,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Michael Svoboda",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1998-10-15",
+      "age": 28,
+      "nat": "AUT",
+      "ovr": 73,
+      "pot": 73,
+      "num": 30,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Venezia, about GBP 4.3m"
+    },
+    {
+      "name": "Matt O'Riley",
+      "pos": "CM",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2000-11-21",
+      "age": 26,
+      "nat": "DEN",
+      "ovr": 77,
+      "pot": 78,
+      "num": 33,
+      "inj": 0,
+      "loan": false,
+      "note": "Short-term ankle injury (late Nov)"
+    },
+    {
+      "name": "Malick Yalcouyé",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "2005-11-18",
+      "age": 21,
+      "nat": "CIV",
+      "ovr": 73,
+      "pot": 82,
+      "num": 35,
+      "inj": 4,
+      "loan": false,
+      "note": "Knee injury on international duty (Nov 2026); January return expected"
+    },
+    {
+      "name": "Zadok Yohanna",
+      "pos": "RW",
+      "alt": [],
+      "dob": "2007-06-29",
+      "age": 19,
+      "nat": "NGA",
+      "ovr": 67,
+      "pot": 80,
+      "num": 36,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jun 2026 from AIK, about GBP 21.5m"
+    },
+    {
+      "name": "Femi Azeez",
+      "pos": "RW",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2001-06-05",
+      "age": 25,
+      "nat": "NGA",
+      "ovr": 71,
+      "pot": 72,
+      "num": 39,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Sep 2026 from Millwall, about GBP 12.5m"
+    },
+    {
+      "name": "Luka Vušković",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2007-02-24",
+      "age": 19,
+      "nat": "CRO",
+      "ovr": 81,
+      "pot": 89,
+      "num": 44,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Tottenham Hotspur, about GBP 46m"
+    },
+    {
+      "name": "Younes Ibrahim",
+      "pos": "AM",
+      "alt": [],
+      "dob": "2008-02-15",
+      "age": 18,
+      "nat": "EGY",
+      "ovr": 58,
+      "pot": 72,
+      "num": 59,
+      "inj": 0,
+      "loan": false,
+      "note": "Academy; one senior appearance this season"
+    }
+  ]
+}

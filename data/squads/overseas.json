@@ -1,0 +1,1853 @@
+{
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+    "https://en.wikipedia.org/wiki/FC_Barcelona",
+    "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid",
+    "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+    "https://en.wikipedia.org/wiki/Borussia_Dortmund",
+    "https://en.wikipedia.org/wiki/Bayer_04_Leverkusen",
+    "https://en.wikipedia.org/wiki/Paris_Saint-Germain_FC",
+    "https://en.wikipedia.org/wiki/Inter_Milan",
+    "https://en.wikipedia.org/wiki/AC_Milan",
+    "https://en.wikipedia.org/wiki/Juventus_FC",
+    "https://en.wikipedia.org/wiki/SSC_Napoli",
+    "https://en.wikipedia.org/wiki/S.L._Benfica",
+    "https://en.wikipedia.org/wiki/Sporting_CP",
+    "https://en.wikipedia.org/wiki/FC_Porto",
+    "https://en.wikipedia.org/wiki/AFC_Ajax",
+    "https://en.wikipedia.org/wiki/PSV_Eindhoven",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Real_Madrid_CF_season",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_FC_Barcelona_season",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Atl%C3%A9tico_Madrid_season",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_FC_Bayern_Munich_season",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Borussia_Dortmund_season",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bayer_04_Leverkusen_season",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Paris_Saint-Germain_FC_season",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Inter_Milan_season",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_AC_Milan_season",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Juventus_FC_season",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_SSC_Napoli_season",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_S.L._Benfica_season",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Sporting_CP_season",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_FC_Porto_season",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_AFC_Ajax_season",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Primeira_Liga",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Eredivisie",
+    "https://www.footballdream.in/blog/ballon-dor-2026-results-full-rankings-every-award",
+    "https://www.aljazeera.com/sports/2026/7/20/mbappe-takes-home-second-golden-boot-spain-sweeps-world-cup-awards",
+    "https://roundtable.io/sports/soccer/eredivisie/psv-eindhoven/news/psv-transfer-shake-up-every-psv-signing-departure-as-seven-arrivals-nine-departures-and-a-3m-wonderkid-complete-squad-revamp",
+    "https://www.soccernews.com/juventus-star-yildiz-eyes-december-comeback-after-metatarsal-fracture/407975/",
+    "https://www.beinsports.com/en-us/soccer/serie-a/articles/napoli-confirm-knee-surgery-for-buongiorno-2026-07-20"
+  ],
+  "clubs": [
+    {
+      "club": "Real Madrid",
+      "slug": "real-madrid",
+      "short": "RMA",
+      "country": "ESP",
+      "colours": [
+        "#FFFFFF",
+        "#FEBE10"
+      ],
+      "players": [
+        {
+          "name": "Kylian Mbappé",
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "dob": "1998-12-20",
+          "age": 27,
+          "nat": "FRA",
+          "ovr": 91,
+          "pot": 91,
+          "num": 10,
+          "note": ""
+        },
+        {
+          "name": "Jude Bellingham",
+          "pos": "AM",
+          "alt": [
+            "CM"
+          ],
+          "dob": "2003-06-29",
+          "age": 23,
+          "nat": "ENG",
+          "ovr": 88,
+          "pot": 90,
+          "num": 5,
+          "note": ""
+        },
+        {
+          "name": "Vinícius Júnior",
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "dob": "2000-07-12",
+          "age": 26,
+          "nat": "BRA",
+          "ovr": 87,
+          "pot": 88,
+          "num": 7,
+          "note": ""
+        },
+        {
+          "name": "Federico Valverde",
+          "pos": "CM",
+          "alt": [
+            "RB",
+            "DM"
+          ],
+          "dob": "1998-07-22",
+          "age": 28,
+          "nat": "URU",
+          "ovr": 87,
+          "pot": 87,
+          "num": 8,
+          "note": ""
+        },
+        {
+          "name": "Thibaut Courtois",
+          "pos": "GK",
+          "alt": [],
+          "dob": "1992-05-11",
+          "age": 34,
+          "nat": "BEL",
+          "ovr": 88,
+          "pot": 88,
+          "num": 1,
+          "note": ""
+        },
+        {
+          "name": "Arda Güler",
+          "pos": "AM",
+          "alt": [
+            "CM",
+            "RW"
+          ],
+          "dob": "2005-02-25",
+          "age": 21,
+          "nat": "TUR",
+          "ovr": 85,
+          "pot": 90,
+          "num": 15,
+          "note": ""
+        },
+        {
+          "name": "Dean Huijsen",
+          "pos": "CB",
+          "alt": [],
+          "dob": "2005-04-14",
+          "age": 21,
+          "nat": "ESP",
+          "ovr": 84,
+          "pot": 89,
+          "num": 4,
+          "note": ""
+        },
+        {
+          "name": "Marc Cucurella",
+          "pos": "LB",
+          "alt": [],
+          "dob": "1998-07-22",
+          "age": 28,
+          "nat": "ESP",
+          "ovr": 85,
+          "pot": 85,
+          "num": 17,
+          "note": "Summer 2026 arrival from Chelsea."
+        }
+      ]
+    },
+    {
+      "club": "Barcelona",
+      "slug": "barcelona",
+      "short": "BAR",
+      "country": "ESP",
+      "colours": [
+        "#A50044",
+        "#004D98"
+      ],
+      "players": [
+        {
+          "name": "Lamine Yamal",
+          "pos": "RW",
+          "alt": [
+            "AM",
+            "LW"
+          ],
+          "dob": "2007-07-13",
+          "age": 19,
+          "nat": "ESP",
+          "ovr": 90,
+          "pot": 92,
+          "num": 10,
+          "note": ""
+        },
+        {
+          "name": "Raphinha",
+          "pos": "LW",
+          "alt": [
+            "RW",
+            "ST"
+          ],
+          "dob": "1996-12-14",
+          "age": 29,
+          "nat": "BRA",
+          "ovr": 88,
+          "pot": 88,
+          "num": 11,
+          "note": ""
+        },
+        {
+          "name": "Pedri",
+          "pos": "CM",
+          "alt": [
+            "AM"
+          ],
+          "dob": "2002-11-25",
+          "age": 24,
+          "nat": "ESP",
+          "ovr": 88,
+          "pot": 90,
+          "num": 8,
+          "note": ""
+        },
+        {
+          "name": "Rodri",
+          "pos": "DM",
+          "alt": [
+            "CM"
+          ],
+          "dob": "1996-06-22",
+          "age": 30,
+          "nat": "ESP",
+          "ovr": 89,
+          "pot": 89,
+          "num": 16,
+          "note": "Summer 2026 arrival from Manchester City."
+        },
+        {
+          "name": "Pau Cubarsí",
+          "pos": "CB",
+          "alt": [],
+          "dob": "2007-01-22",
+          "age": 19,
+          "nat": "ESP",
+          "ovr": 86,
+          "pot": 91,
+          "num": 5,
+          "note": ""
+        },
+        {
+          "name": "Joan Garcia",
+          "pos": "GK",
+          "alt": [],
+          "dob": "2001-05-04",
+          "age": 25,
+          "nat": "ESP",
+          "ovr": 85,
+          "pot": 87,
+          "num": 1,
+          "note": ""
+        },
+        {
+          "name": "Jules Koundé",
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "dob": "1998-11-12",
+          "age": 28,
+          "nat": "FRA",
+          "ovr": 85,
+          "pot": 85,
+          "num": 23,
+          "note": ""
+        },
+        {
+          "name": "Fermín López",
+          "pos": "AM",
+          "alt": [
+            "CM",
+            "LW"
+          ],
+          "dob": "2003-05-11",
+          "age": 23,
+          "nat": "ESP",
+          "ovr": 84,
+          "pot": 87,
+          "num": 7,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "club": "Atlético Madrid",
+      "slug": "atletico-madrid",
+      "short": "ATM",
+      "country": "ESP",
+      "colours": [
+        "#CB3524",
+        "#FFFFFF"
+      ],
+      "players": [
+        {
+          "name": "Julián Alvarez",
+          "pos": "ST",
+          "alt": [
+            "AM"
+          ],
+          "dob": "2000-01-31",
+          "age": 26,
+          "nat": "ARG",
+          "ovr": 86,
+          "pot": 87,
+          "num": 19,
+          "note": "Publicly sought a move in summer 2026; Atlético refused to sell."
+        },
+        {
+          "name": "Jan Oblak",
+          "pos": "GK",
+          "alt": [],
+          "dob": "1993-01-07",
+          "age": 33,
+          "nat": "SVN",
+          "ovr": 85,
+          "pot": 85,
+          "num": 13,
+          "note": ""
+        },
+        {
+          "name": "Cristian Romero",
+          "pos": "CB",
+          "alt": [],
+          "dob": "1998-04-27",
+          "age": 28,
+          "nat": "ARG",
+          "ovr": 84,
+          "pot": 84,
+          "num": 21,
+          "note": "Summer 2026 arrival from Tottenham Hotspur."
+        },
+        {
+          "name": "Dávid Hancko",
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "dob": "1997-12-13",
+          "age": 28,
+          "nat": "SVK",
+          "ovr": 83,
+          "pot": 83,
+          "num": 17,
+          "note": ""
+        },
+        {
+          "name": "Álex Grimaldo",
+          "pos": "LB",
+          "alt": [
+            "LW"
+          ],
+          "dob": "1995-09-20",
+          "age": 31,
+          "nat": "ESP",
+          "ovr": 83,
+          "pot": 83,
+          "num": 22,
+          "note": "Summer 2026 arrival from Bayer Leverkusen."
+        },
+        {
+          "name": "Morten Hjulmand",
+          "pos": "DM",
+          "alt": [
+            "CM"
+          ],
+          "dob": "1999-06-25",
+          "age": 27,
+          "nat": "DEN",
+          "ovr": 82,
+          "pot": 83,
+          "num": 23,
+          "note": "Summer 2026 arrival from Sporting CP."
+        },
+        {
+          "name": "Pablo Barrios",
+          "pos": "CM",
+          "alt": [
+            "DM"
+          ],
+          "dob": "2003-06-15",
+          "age": 23,
+          "nat": "ESP",
+          "ovr": 83,
+          "pot": 87,
+          "num": 8,
+          "note": ""
+        },
+        {
+          "name": "Álex Baena",
+          "pos": "AM",
+          "alt": [
+            "LW",
+            "CM"
+          ],
+          "dob": "2001-07-20",
+          "age": 25,
+          "nat": "ESP",
+          "ovr": 84,
+          "pot": 85,
+          "num": 10,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "club": "Bayern Munich",
+      "slug": "bayern-munich",
+      "short": "BAY",
+      "country": "GER",
+      "colours": [
+        "#DC052D",
+        "#FFFFFF"
+      ],
+      "players": [
+        {
+          "name": "Harry Kane",
+          "pos": "ST",
+          "alt": [],
+          "dob": "1993-07-28",
+          "age": 33,
+          "nat": "ENG",
+          "ovr": 90,
+          "pot": 90,
+          "num": 9,
+          "note": ""
+        },
+        {
+          "name": "Michael Olise",
+          "pos": "RW",
+          "alt": [
+            "AM"
+          ],
+          "dob": "2001-12-12",
+          "age": 24,
+          "nat": "FRA",
+          "ovr": 89,
+          "pot": 90,
+          "num": 17,
+          "note": ""
+        },
+        {
+          "name": "Joshua Kimmich",
+          "pos": "DM",
+          "alt": [
+            "RB",
+            "CM"
+          ],
+          "dob": "1995-02-08",
+          "age": 31,
+          "nat": "GER",
+          "ovr": 87,
+          "pot": 87,
+          "num": 6,
+          "note": ""
+        },
+        {
+          "name": "Jamal Musiala",
+          "pos": "AM",
+          "alt": [
+            "LW"
+          ],
+          "dob": "2003-02-26",
+          "age": 23,
+          "nat": "GER",
+          "ovr": 86,
+          "pot": 90,
+          "num": 10,
+          "note": "Limited minutes so far in 2026/27."
+        },
+        {
+          "name": "Luis Díaz",
+          "pos": "LW",
+          "alt": [
+            "ST"
+          ],
+          "dob": "1997-01-13",
+          "age": 29,
+          "nat": "COL",
+          "ovr": 87,
+          "pot": 87,
+          "num": 14,
+          "note": ""
+        },
+        {
+          "name": "Dayot Upamecano",
+          "pos": "CB",
+          "alt": [],
+          "dob": "1998-10-27",
+          "age": 28,
+          "nat": "FRA",
+          "ovr": 85,
+          "pot": 85,
+          "num": 2,
+          "note": ""
+        },
+        {
+          "name": "Aleksandar Pavlović",
+          "pos": "CM",
+          "alt": [
+            "DM"
+          ],
+          "dob": "2004-05-03",
+          "age": 22,
+          "nat": "GER",
+          "ovr": 84,
+          "pot": 88,
+          "num": 45,
+          "note": ""
+        },
+        {
+          "name": "Alphonso Davies",
+          "pos": "LB",
+          "alt": [
+            "LW"
+          ],
+          "dob": "2000-11-02",
+          "age": 26,
+          "nat": "CAN",
+          "ovr": 83,
+          "pot": 84,
+          "num": 19,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "club": "Borussia Dortmund",
+      "slug": "borussia-dortmund",
+      "short": "BVB",
+      "country": "GER",
+      "colours": [
+        "#FDE100",
+        "#000000"
+      ],
+      "players": [
+        {
+          "name": "Gregor Kobel",
+          "pos": "GK",
+          "alt": [],
+          "dob": "1997-12-06",
+          "age": 29,
+          "nat": "SUI",
+          "ovr": 85,
+          "pot": 85,
+          "num": 1,
+          "note": ""
+        },
+        {
+          "name": "Nico Schlotterbeck",
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "dob": "1999-12-01",
+          "age": 27,
+          "nat": "GER",
+          "ovr": 84,
+          "pot": 85,
+          "num": 4,
+          "note": ""
+        },
+        {
+          "name": "Julian Ryerson",
+          "pos": "RB",
+          "alt": [
+            "LB"
+          ],
+          "dob": "1997-11-17",
+          "age": 29,
+          "nat": "NOR",
+          "ovr": 80,
+          "pot": 80,
+          "num": 26,
+          "note": ""
+        },
+        {
+          "name": "Felix Nmecha",
+          "pos": "CM",
+          "alt": [
+            "DM",
+            "AM"
+          ],
+          "dob": "2000-10-10",
+          "age": 26,
+          "nat": "GER",
+          "ovr": 83,
+          "pot": 84,
+          "num": 8,
+          "note": ""
+        },
+        {
+          "name": "Jobe Bellingham",
+          "pos": "CM",
+          "alt": [
+            "AM",
+            "DM"
+          ],
+          "dob": "2005-09-23",
+          "age": 21,
+          "nat": "ENG",
+          "ovr": 80,
+          "pot": 86,
+          "num": 7,
+          "note": ""
+        },
+        {
+          "name": "Konstantinos Karetsas",
+          "pos": "AM",
+          "alt": [
+            "RW"
+          ],
+          "dob": "2007-11-19",
+          "age": 19,
+          "nat": "GRE",
+          "ovr": 78,
+          "pot": 87,
+          "num": 19,
+          "note": "Summer 2026 arrival from Genk."
+        },
+        {
+          "name": "Maximilian Beier",
+          "pos": "ST",
+          "alt": [
+            "LW",
+            "RW"
+          ],
+          "dob": "2002-10-17",
+          "age": 24,
+          "nat": "GER",
+          "ovr": 80,
+          "pot": 82,
+          "num": 14,
+          "note": ""
+        },
+        {
+          "name": "Serhou Guirassy",
+          "pos": "ST",
+          "alt": [],
+          "dob": "1996-03-12",
+          "age": 30,
+          "nat": "GUI",
+          "ovr": 83,
+          "pot": 83,
+          "num": 9,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "club": "Bayer Leverkusen",
+      "slug": "bayer-leverkusen",
+      "short": "LEV",
+      "country": "GER",
+      "colours": [
+        "#E32221",
+        "#000000"
+      ],
+      "players": [
+        {
+          "name": "Patrik Schick",
+          "pos": "ST",
+          "alt": [],
+          "dob": "1996-01-24",
+          "age": 30,
+          "nat": "CZE",
+          "ovr": 84,
+          "pot": 84,
+          "num": 14,
+          "note": ""
+        },
+        {
+          "name": "Edmond Tapsoba",
+          "pos": "CB",
+          "alt": [],
+          "dob": "1999-02-02",
+          "age": 27,
+          "nat": "BFA",
+          "ovr": 82,
+          "pot": 83,
+          "num": 12,
+          "note": ""
+        },
+        {
+          "name": "Jarell Quansah",
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "dob": "2003-01-29",
+          "age": 23,
+          "nat": "ENG",
+          "ovr": 81,
+          "pot": 85,
+          "num": 4,
+          "note": ""
+        },
+        {
+          "name": "Miguel Gutiérrez",
+          "pos": "LB",
+          "alt": [],
+          "dob": "2001-07-27",
+          "age": 25,
+          "nat": "ESP",
+          "ovr": 80,
+          "pot": 82,
+          "num": 3,
+          "note": "Summer 2026 arrival from Napoli."
+        },
+        {
+          "name": "Aleix García",
+          "pos": "CM",
+          "alt": [
+            "DM"
+          ],
+          "dob": "1997-06-28",
+          "age": 29,
+          "nat": "ESP",
+          "ovr": 82,
+          "pot": 82,
+          "num": 24,
+          "note": ""
+        },
+        {
+          "name": "Ibrahim Maza",
+          "pos": "AM",
+          "alt": [
+            "CM"
+          ],
+          "dob": "2005-11-24",
+          "age": 21,
+          "nat": "ALG",
+          "ovr": 80,
+          "pot": 86,
+          "num": 30,
+          "note": ""
+        },
+        {
+          "name": "Moussa Diaby",
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "dob": "1999-07-07",
+          "age": 27,
+          "nat": "FRA",
+          "ovr": 81,
+          "pot": 82,
+          "num": 19,
+          "note": "Summer 2026 arrival from Al-Ittihad."
+        }
+      ]
+    },
+    {
+      "club": "Paris Saint-Germain",
+      "slug": "paris-saint-germain",
+      "short": "PSG",
+      "country": "FRA",
+      "colours": [
+        "#004170",
+        "#DA291C"
+      ],
+      "players": [
+        {
+          "name": "Ousmane Dembélé",
+          "pos": "RW",
+          "alt": [
+            "ST"
+          ],
+          "dob": "1997-05-15",
+          "age": 29,
+          "nat": "FRA",
+          "ovr": 88,
+          "pot": 88,
+          "num": 10,
+          "note": ""
+        },
+        {
+          "name": "Vitinha",
+          "pos": "CM",
+          "alt": [
+            "DM"
+          ],
+          "dob": "2000-02-13",
+          "age": 26,
+          "nat": "POR",
+          "ovr": 89,
+          "pot": 89,
+          "num": 17,
+          "note": ""
+        },
+        {
+          "name": "Achraf Hakimi",
+          "pos": "RB",
+          "alt": [],
+          "dob": "1998-11-04",
+          "age": 28,
+          "nat": "MAR",
+          "ovr": 88,
+          "pot": 88,
+          "num": 2,
+          "note": ""
+        },
+        {
+          "name": "Khvicha Kvaratskhelia",
+          "pos": "LW",
+          "alt": [],
+          "dob": "2001-02-12",
+          "age": 25,
+          "nat": "GEO",
+          "ovr": 88,
+          "pot": 89,
+          "num": 7,
+          "note": ""
+        },
+        {
+          "name": "Nuno Mendes",
+          "pos": "LB",
+          "alt": [],
+          "dob": "2002-06-19",
+          "age": 24,
+          "nat": "POR",
+          "ovr": 87,
+          "pot": 88,
+          "num": 25,
+          "note": ""
+        },
+        {
+          "name": "João Neves",
+          "pos": "CM",
+          "alt": [
+            "DM",
+            "RB"
+          ],
+          "dob": "2004-09-27",
+          "age": 22,
+          "nat": "POR",
+          "ovr": 87,
+          "pot": 90,
+          "num": 87,
+          "note": ""
+        },
+        {
+          "name": "Désiré Doué",
+          "pos": "RW",
+          "alt": [
+            "LW",
+            "AM"
+          ],
+          "dob": "2005-06-03",
+          "age": 21,
+          "nat": "FRA",
+          "ovr": 85,
+          "pot": 91,
+          "num": 14,
+          "note": ""
+        },
+        {
+          "name": "Willian Pacho",
+          "pos": "CB",
+          "alt": [],
+          "dob": "2001-10-16",
+          "age": 25,
+          "nat": "ECU",
+          "ovr": 86,
+          "pot": 87,
+          "num": 51,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "club": "Inter Milan",
+      "slug": "inter-milan",
+      "short": "INT",
+      "country": "ITA",
+      "colours": [
+        "#0068A8",
+        "#000000"
+      ],
+      "players": [
+        {
+          "name": "Lautaro Martínez",
+          "pos": "ST",
+          "alt": [],
+          "dob": "1997-08-22",
+          "age": 29,
+          "nat": "ARG",
+          "ovr": 87,
+          "pot": 87,
+          "num": 10,
+          "note": ""
+        },
+        {
+          "name": "Nicolò Barella",
+          "pos": "CM",
+          "alt": [],
+          "dob": "1997-02-07",
+          "age": 29,
+          "nat": "ITA",
+          "ovr": 86,
+          "pot": 86,
+          "num": 23,
+          "note": ""
+        },
+        {
+          "name": "Alessandro Bastoni",
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "dob": "1999-04-13",
+          "age": 27,
+          "nat": "ITA",
+          "ovr": 86,
+          "pot": 86,
+          "num": 95,
+          "note": ""
+        },
+        {
+          "name": "Marcus Thuram",
+          "pos": "ST",
+          "alt": [
+            "LW"
+          ],
+          "dob": "1997-08-06",
+          "age": 29,
+          "nat": "FRA",
+          "ovr": 84,
+          "pot": 84,
+          "num": 9,
+          "note": ""
+        },
+        {
+          "name": "Hakan Çalhanoğlu",
+          "pos": "DM",
+          "alt": [
+            "CM"
+          ],
+          "dob": "1994-02-08",
+          "age": 32,
+          "nat": "TUR",
+          "ovr": 84,
+          "pot": 84,
+          "num": 20,
+          "note": ""
+        },
+        {
+          "name": "Federico Dimarco",
+          "pos": "LB",
+          "alt": [],
+          "dob": "1997-11-10",
+          "age": 29,
+          "nat": "ITA",
+          "ovr": 84,
+          "pot": 84,
+          "num": 32,
+          "note": ""
+        },
+        {
+          "name": "Manuel Akanji",
+          "pos": "CB",
+          "alt": [
+            "DM"
+          ],
+          "dob": "1995-07-19",
+          "age": 31,
+          "nat": "SUI",
+          "ovr": 83,
+          "pot": 83,
+          "num": 25,
+          "note": "Loan from Manchester City made permanent in summer 2026."
+        },
+        {
+          "name": "Pio Esposito",
+          "pos": "ST",
+          "alt": [],
+          "dob": "2005-06-28",
+          "age": 21,
+          "nat": "ITA",
+          "ovr": 81,
+          "pot": 88,
+          "num": 94,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "club": "AC Milan",
+      "slug": "ac-milan",
+      "short": "MIL",
+      "country": "ITA",
+      "colours": [
+        "#FB090B",
+        "#000000"
+      ],
+      "players": [
+        {
+          "name": "Mike Maignan",
+          "pos": "GK",
+          "alt": [],
+          "dob": "1995-07-03",
+          "age": 31,
+          "nat": "FRA",
+          "ovr": 86,
+          "pot": 86,
+          "num": 16,
+          "note": ""
+        },
+        {
+          "name": "Strahinja Pavlović",
+          "pos": "CB",
+          "alt": [],
+          "dob": "2001-05-24",
+          "age": 25,
+          "nat": "SRB",
+          "ovr": 82,
+          "pot": 83,
+          "num": 31,
+          "note": ""
+        },
+        {
+          "name": "Mario Gila",
+          "pos": "CB",
+          "alt": [],
+          "dob": "2000-08-29",
+          "age": 26,
+          "nat": "ESP",
+          "ovr": 82,
+          "pot": 83,
+          "num": 34,
+          "note": "Summer 2026 arrival from Lazio."
+        },
+        {
+          "name": "Adrien Rabiot",
+          "pos": "CM",
+          "alt": [
+            "DM"
+          ],
+          "dob": "1995-04-03",
+          "age": 31,
+          "nat": "FRA",
+          "ovr": 83,
+          "pot": 83,
+          "num": 12,
+          "note": ""
+        },
+        {
+          "name": "Luka Modrić",
+          "pos": "CM",
+          "alt": [
+            "DM"
+          ],
+          "dob": "1985-09-09",
+          "age": 41,
+          "nat": "CRO",
+          "ovr": 79,
+          "pot": 79,
+          "num": 14,
+          "note": ""
+        },
+        {
+          "name": "Christian Pulisic",
+          "pos": "RW",
+          "alt": [
+            "AM",
+            "LW"
+          ],
+          "dob": "1998-09-18",
+          "age": 28,
+          "nat": "USA",
+          "ovr": 84,
+          "pot": 84,
+          "num": 11,
+          "note": ""
+        },
+        {
+          "name": "Gonçalo Ramos",
+          "pos": "ST",
+          "alt": [],
+          "dob": "2001-06-20",
+          "age": 25,
+          "nat": "POR",
+          "ovr": 81,
+          "pot": 82,
+          "num": 9,
+          "note": "Summer 2026 arrival from Paris Saint-Germain."
+        },
+        {
+          "name": "Alphadjo Cisse",
+          "pos": "AM",
+          "alt": [
+            "LW",
+            "ST"
+          ],
+          "dob": "2006-10-22",
+          "age": 20,
+          "nat": "ITA",
+          "ovr": 78,
+          "pot": 86,
+          "num": 70,
+          "note": "Returned from a loan at Catanzaro in summer 2026."
+        }
+      ]
+    },
+    {
+      "club": "Juventus",
+      "slug": "juventus",
+      "short": "JUV",
+      "country": "ITA",
+      "colours": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "players": [
+        {
+          "name": "Kenan Yıldız",
+          "pos": "LW",
+          "alt": [
+            "AM"
+          ],
+          "dob": "2005-05-04",
+          "age": 21,
+          "nat": "TUR",
+          "ovr": 85,
+          "pot": 90,
+          "num": 10,
+          "note": "Fractured a metatarsal in August 2026; return expected late December 2026 or January 2027."
+        },
+        {
+          "name": "Gleison Bremer",
+          "pos": "CB",
+          "alt": [],
+          "dob": "1997-03-18",
+          "age": 29,
+          "nat": "BRA",
+          "ovr": 84,
+          "pot": 84,
+          "num": 3,
+          "note": ""
+        },
+        {
+          "name": "Pierre Kalulu",
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "dob": "2000-06-05",
+          "age": 26,
+          "nat": "FRA",
+          "ovr": 82,
+          "pot": 83,
+          "num": 15,
+          "note": ""
+        },
+        {
+          "name": "Andrea Cambiaso",
+          "pos": "LB",
+          "alt": [
+            "RB"
+          ],
+          "dob": "2000-02-20",
+          "age": 26,
+          "nat": "ITA",
+          "ovr": 81,
+          "pot": 82,
+          "num": 20,
+          "note": ""
+        },
+        {
+          "name": "Teun Koopmeiners",
+          "pos": "CM",
+          "alt": [
+            "AM"
+          ],
+          "dob": "1998-02-28",
+          "age": 28,
+          "nat": "NED",
+          "ovr": 80,
+          "pot": 80,
+          "num": 8,
+          "note": ""
+        },
+        {
+          "name": "Francisco Conceição",
+          "pos": "RW",
+          "alt": [],
+          "dob": "2002-12-14",
+          "age": 23,
+          "nat": "POR",
+          "ovr": 82,
+          "pot": 86,
+          "num": 7,
+          "note": ""
+        },
+        {
+          "name": "Randal Kolo Muani",
+          "pos": "ST",
+          "alt": [],
+          "dob": "1998-12-05",
+          "age": 28,
+          "nat": "FRA",
+          "ovr": 80,
+          "pot": 80,
+          "num": 9,
+          "note": "Summer 2026 arrival from Paris Saint-Germain."
+        }
+      ]
+    },
+    {
+      "club": "Napoli",
+      "slug": "napoli",
+      "short": "NAP",
+      "country": "ITA",
+      "colours": [
+        "#12A0D7",
+        "#FFFFFF"
+      ],
+      "players": [
+        {
+          "name": "Scott McTominay",
+          "pos": "CM",
+          "alt": [
+            "AM"
+          ],
+          "dob": "1996-12-08",
+          "age": 30,
+          "nat": "SCO",
+          "ovr": 85,
+          "pot": 85,
+          "num": 8,
+          "note": ""
+        },
+        {
+          "name": "Kevin De Bruyne",
+          "pos": "AM",
+          "alt": [
+            "CM"
+          ],
+          "dob": "1991-06-28",
+          "age": 35,
+          "nat": "BEL",
+          "ovr": 83,
+          "pot": 83,
+          "num": 11,
+          "note": ""
+        },
+        {
+          "name": "Stanislav Lobotka",
+          "pos": "DM",
+          "alt": [],
+          "dob": "1994-11-25",
+          "age": 32,
+          "nat": "SVK",
+          "ovr": 83,
+          "pot": 83,
+          "num": 68,
+          "note": ""
+        },
+        {
+          "name": "Frank Anguissa",
+          "pos": "CM",
+          "alt": [
+            "DM"
+          ],
+          "dob": "1995-11-16",
+          "age": 31,
+          "nat": "CMR",
+          "ovr": 82,
+          "pot": 82,
+          "num": 99,
+          "note": ""
+        },
+        {
+          "name": "Rasmus Højlund",
+          "pos": "ST",
+          "alt": [],
+          "dob": "2003-02-04",
+          "age": 23,
+          "nat": "DEN",
+          "ovr": 82,
+          "pot": 86,
+          "num": 19,
+          "note": "Loan from Manchester United made permanent in summer 2026."
+        },
+        {
+          "name": "Giovanni Di Lorenzo",
+          "pos": "RB",
+          "alt": [
+            "CB"
+          ],
+          "dob": "1993-08-04",
+          "age": 33,
+          "nat": "ITA",
+          "ovr": 81,
+          "pot": 81,
+          "num": 22,
+          "note": ""
+        },
+        {
+          "name": "Alessandro Buongiorno",
+          "pos": "CB",
+          "alt": [],
+          "dob": "1999-06-06",
+          "age": 27,
+          "nat": "ITA",
+          "ovr": 83,
+          "pot": 83,
+          "num": 4,
+          "note": "Knee surgery in July 2026; yet to feature in 2026/27."
+        },
+        {
+          "name": "Amir Rrahmani",
+          "pos": "CB",
+          "alt": [],
+          "dob": "1994-02-24",
+          "age": 32,
+          "nat": "KVX",
+          "ovr": 80,
+          "pot": 80,
+          "num": 13,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "club": "Benfica",
+      "slug": "benfica",
+      "short": "BEN",
+      "country": "POR",
+      "colours": [
+        "#E83030",
+        "#FFFFFF"
+      ],
+      "players": [
+        {
+          "name": "Vangelis Pavlidis",
+          "pos": "ST",
+          "alt": [],
+          "dob": "1998-11-21",
+          "age": 28,
+          "nat": "GRE",
+          "ovr": 82,
+          "pot": 82,
+          "num": 14,
+          "note": ""
+        },
+        {
+          "name": "Anatoliy Trubin",
+          "pos": "GK",
+          "alt": [],
+          "dob": "2001-08-01",
+          "age": 25,
+          "nat": "UKR",
+          "ovr": 81,
+          "pot": 83,
+          "num": 1,
+          "note": "Samuel Soares has started Benfica's league games in 2026/27; Trubin's minutes have come in other competitions."
+        },
+        {
+          "name": "Tomás Araújo",
+          "pos": "CB",
+          "alt": [
+            "RB"
+          ],
+          "dob": "2002-05-16",
+          "age": 24,
+          "nat": "POR",
+          "ovr": 80,
+          "pot": 82,
+          "num": 44,
+          "note": ""
+        },
+        {
+          "name": "João Palhinha",
+          "pos": "DM",
+          "alt": [],
+          "dob": "1995-07-09",
+          "age": 31,
+          "nat": "POR",
+          "ovr": 80,
+          "pot": 80,
+          "num": 36,
+          "note": "Summer 2026 arrival from Bayern Munich."
+        },
+        {
+          "name": "Fredrik Aursnes",
+          "pos": "CM",
+          "alt": [
+            "RB",
+            "LB"
+          ],
+          "dob": "1995-12-10",
+          "age": 30,
+          "nat": "NOR",
+          "ovr": 79,
+          "pot": 79,
+          "num": 8,
+          "note": ""
+        },
+        {
+          "name": "Heorhiy Sudakov",
+          "pos": "AM",
+          "alt": [
+            "CM"
+          ],
+          "dob": "2002-09-01",
+          "age": 24,
+          "nat": "UKR",
+          "ovr": 80,
+          "pot": 82,
+          "num": 10,
+          "note": "Loan from Shakhtar Donetsk made permanent in summer 2026."
+        },
+        {
+          "name": "Gianluca Prestianni",
+          "pos": "RW",
+          "alt": [
+            "LW"
+          ],
+          "dob": "2006-01-31",
+          "age": 20,
+          "nat": "ARG",
+          "ovr": 78,
+          "pot": 85,
+          "num": 25,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "club": "Sporting CP",
+      "slug": "sporting-cp",
+      "short": "SCP",
+      "country": "POR",
+      "colours": [
+        "#008057",
+        "#FFFFFF"
+      ],
+      "players": [
+        {
+          "name": "Gonçalo Inácio",
+          "pos": "CB",
+          "alt": [],
+          "dob": "2001-08-25",
+          "age": 25,
+          "nat": "POR",
+          "ovr": 81,
+          "pot": 83,
+          "num": 25,
+          "note": ""
+        },
+        {
+          "name": "Luis Suárez",
+          "pos": "ST",
+          "alt": [],
+          "dob": "1997-12-02",
+          "age": 29,
+          "nat": "COL",
+          "ovr": 80,
+          "pot": 80,
+          "num": 97,
+          "note": ""
+        },
+        {
+          "name": "Maximiliano Araújo",
+          "pos": "LB",
+          "alt": [
+            "LW"
+          ],
+          "dob": "2000-02-15",
+          "age": 26,
+          "nat": "URU",
+          "ovr": 80,
+          "pot": 81,
+          "num": 20,
+          "note": ""
+        },
+        {
+          "name": "Rodrigo Zalazar",
+          "pos": "AM",
+          "alt": [
+            "CM"
+          ],
+          "dob": "1999-08-12",
+          "age": 27,
+          "nat": "URU",
+          "ovr": 80,
+          "pot": 81,
+          "num": 17,
+          "note": "Summer 2026 arrival from Braga."
+        },
+        {
+          "name": "Rui Silva",
+          "pos": "GK",
+          "alt": [],
+          "dob": "1994-02-07",
+          "age": 32,
+          "nat": "POR",
+          "ovr": 79,
+          "pot": 79,
+          "num": 1,
+          "note": ""
+        },
+        {
+          "name": "Geny Catamo",
+          "pos": "RW",
+          "alt": [
+            "RB"
+          ],
+          "dob": "2001-01-26",
+          "age": 25,
+          "nat": "MOZ",
+          "ovr": 78,
+          "pot": 79,
+          "num": 10,
+          "note": ""
+        },
+        {
+          "name": "Sergi Altimira",
+          "pos": "DM",
+          "alt": [
+            "CM"
+          ],
+          "dob": "2001-08-25",
+          "age": 25,
+          "nat": "ESP",
+          "ovr": 78,
+          "pot": 79,
+          "num": 5,
+          "note": "Summer 2026 arrival from Real Betis."
+        }
+      ]
+    },
+    {
+      "club": "Porto",
+      "slug": "porto",
+      "short": "FCP",
+      "country": "POR",
+      "colours": [
+        "#00428C",
+        "#FFFFFF"
+      ],
+      "players": [
+        {
+          "name": "Diogo Costa",
+          "pos": "GK",
+          "alt": [],
+          "dob": "1999-09-19",
+          "age": 27,
+          "nat": "POR",
+          "ovr": 84,
+          "pot": 85,
+          "num": 99,
+          "note": ""
+        },
+        {
+          "name": "Jakub Kiwior",
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "dob": "2000-02-15",
+          "age": 26,
+          "nat": "POL",
+          "ovr": 80,
+          "pot": 81,
+          "num": 4,
+          "note": "Loan from Arsenal made permanent in summer 2026."
+        },
+        {
+          "name": "Alberto Costa",
+          "pos": "RB",
+          "alt": [],
+          "dob": "2003-09-29",
+          "age": 23,
+          "nat": "POR",
+          "ovr": 77,
+          "pot": 81,
+          "num": 20,
+          "note": ""
+        },
+        {
+          "name": "Alan Varela",
+          "pos": "DM",
+          "alt": [],
+          "dob": "2001-07-04",
+          "age": 25,
+          "nat": "ARG",
+          "ovr": 80,
+          "pot": 81,
+          "num": 22,
+          "note": ""
+        },
+        {
+          "name": "Victor Froholdt",
+          "pos": "CM",
+          "alt": [],
+          "dob": "2006-02-25",
+          "age": 20,
+          "nat": "DEN",
+          "ovr": 79,
+          "pot": 86,
+          "num": 8,
+          "note": ""
+        },
+        {
+          "name": "Gabri Veiga",
+          "pos": "AM",
+          "alt": [
+            "CM"
+          ],
+          "dob": "2002-05-27",
+          "age": 24,
+          "nat": "ESP",
+          "ovr": 81,
+          "pot": 82,
+          "num": 10,
+          "note": ""
+        },
+        {
+          "name": "Samu Aghehowa",
+          "pos": "ST",
+          "alt": [],
+          "dob": "2004-05-05",
+          "age": 22,
+          "nat": "ESP",
+          "ovr": 80,
+          "pot": 86,
+          "num": 9,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "club": "Ajax",
+      "slug": "ajax",
+      "short": "AJX",
+      "country": "NED",
+      "colours": [
+        "#D2122E",
+        "#FFFFFF"
+      ],
+      "players": [
+        {
+          "name": "Marc-André ter Stegen",
+          "pos": "GK",
+          "alt": [],
+          "dob": "1992-04-30",
+          "age": 34,
+          "nat": "GER",
+          "ovr": 81,
+          "pot": 81,
+          "num": 1,
+          "note": "On loan from Barcelona until June 2027 (summer 2026 move)."
+        },
+        {
+          "name": "Youri Baas",
+          "pos": "CB",
+          "alt": [
+            "LB"
+          ],
+          "dob": "2003-03-17",
+          "age": 23,
+          "nat": "NED",
+          "ovr": 78,
+          "pot": 82,
+          "num": 15,
+          "note": ""
+        },
+        {
+          "name": "Sofyan Amrabat",
+          "pos": "DM",
+          "alt": [
+            "CM"
+          ],
+          "dob": "1996-08-21",
+          "age": 30,
+          "nat": "MAR",
+          "ovr": 78,
+          "pot": 78,
+          "num": 4,
+          "note": "Summer 2026 free transfer from Fenerbahçe."
+        },
+        {
+          "name": "Jorthy Mokio",
+          "pos": "CM",
+          "alt": [
+            "DM",
+            "CB"
+          ],
+          "dob": "2008-02-29",
+          "age": 18,
+          "nat": "COD",
+          "ovr": 75,
+          "pot": 86,
+          "num": 24,
+          "note": ""
+        },
+        {
+          "name": "Oscar Gloukh",
+          "pos": "AM",
+          "alt": [
+            "LW"
+          ],
+          "dob": "2004-04-01",
+          "age": 22,
+          "nat": "ISR",
+          "ovr": 78,
+          "pot": 83,
+          "num": 10,
+          "note": ""
+        },
+        {
+          "name": "Julian Brandt",
+          "pos": "AM",
+          "alt": [
+            "CM"
+          ],
+          "dob": "1996-05-02",
+          "age": 30,
+          "nat": "GER",
+          "ovr": 80,
+          "pot": 80,
+          "num": 8,
+          "note": "Summer 2026 free transfer from Borussia Dortmund."
+        },
+        {
+          "name": "Kasper Dolberg",
+          "pos": "ST",
+          "alt": [],
+          "dob": "1997-10-06",
+          "age": 29,
+          "nat": "DEN",
+          "ovr": 76,
+          "pot": 76,
+          "num": 9,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "club": "PSV Eindhoven",
+      "slug": "psv-eindhoven",
+      "short": "PSV",
+      "country": "NED",
+      "colours": [
+        "#ED1C24",
+        "#FFFFFF"
+      ],
+      "players": [
+        {
+          "name": "Jerdy Schouten",
+          "pos": "DM",
+          "alt": [
+            "CM"
+          ],
+          "dob": "1997-01-12",
+          "age": 29,
+          "nat": "NED",
+          "ovr": 80,
+          "pot": 80,
+          "num": 22,
+          "note": ""
+        },
+        {
+          "name": "Ryan Flamingo",
+          "pos": "CB",
+          "alt": [],
+          "dob": "2002-12-31",
+          "age": 23,
+          "nat": "NED",
+          "ovr": 78,
+          "pot": 82,
+          "num": 6,
+          "note": ""
+        },
+        {
+          "name": "Sergiño Dest",
+          "pos": "RB",
+          "alt": [],
+          "dob": "2000-11-03",
+          "age": 26,
+          "nat": "USA",
+          "ovr": 78,
+          "pot": 79,
+          "num": 8,
+          "note": ""
+        },
+        {
+          "name": "Sven Mijnans",
+          "pos": "CM",
+          "alt": [
+            "AM"
+          ],
+          "dob": "2000-03-09",
+          "age": 26,
+          "nat": "NED",
+          "ovr": 78,
+          "pot": 79,
+          "num": 21,
+          "note": "Summer 2026 arrival from AZ."
+        },
+        {
+          "name": "Guus Til",
+          "pos": "AM",
+          "alt": [
+            "CM"
+          ],
+          "dob": "1997-12-22",
+          "age": 28,
+          "nat": "NED",
+          "ovr": 78,
+          "pot": 78,
+          "num": 20,
+          "note": ""
+        },
+        {
+          "name": "Ivan Perišić",
+          "pos": "LW",
+          "alt": [
+            "LB"
+          ],
+          "dob": "1989-02-02",
+          "age": 37,
+          "nat": "CRO",
+          "ovr": 77,
+          "pot": 77,
+          "num": 5,
+          "note": ""
+        },
+        {
+          "name": "Ricardo Pepi",
+          "pos": "ST",
+          "alt": [],
+          "dob": "2003-01-09",
+          "age": 23,
+          "nat": "USA",
+          "ovr": 78,
+          "pot": 82,
+          "num": 9,
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

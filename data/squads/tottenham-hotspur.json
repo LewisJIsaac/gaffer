@@ -1,0 +1,467 @@
+{
+  "club": "Tottenham Hotspur",
+  "slug": "tottenham-hotspur",
+  "short": "TOT",
+  "stadium": "Tottenham Hotspur Stadium",
+  "capacity": 62850,
+  "colours": [
+    "#FFFFFF",
+    "#132257"
+  ],
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Tottenham_Hotspur_F.C._season",
+    "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
+    "https://www.espn.co.uk/football/team/squad/_/id/367/tottenham-hotspur",
+    "https://www.sportsmole.co.uk/football/spurs/north-london-derby/injuries-and-suspensions/will-maddison-return-spurs-injury-suspension-list-vs-arsenal_610348.html",
+    "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/tonali-savio-tosin-latest-spurs-injury-suspension-list-vs-sunderland_609873.html"
+  ],
+  "players": [
+    {
+      "name": "Antonín Kinský",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2003-03-13",
+      "age": 23,
+      "nat": "CZE",
+      "ovr": 78,
+      "pot": 84,
+      "num": 31,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Martin Dúbravka",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1989-01-15",
+      "age": 37,
+      "nat": "SVK",
+      "ovr": 72,
+      "pot": 72,
+      "num": 39,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Burnley, free"
+    },
+    {
+      "name": "Brandon Austin",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1999-01-07",
+      "age": 27,
+      "nat": "ENG",
+      "ovr": 63,
+      "pot": 64,
+      "num": 40,
+      "inj": 0,
+      "loan": false,
+      "note": "Nationality listed as USA in some sources; uncapped at senior level"
+    },
+    {
+      "name": "Andy Robertson",
+      "pos": "LB",
+      "alt": [],
+      "dob": "1994-03-11",
+      "age": 32,
+      "nat": "SCO",
+      "ovr": 78,
+      "pot": 78,
+      "num": 3,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Liverpool, free"
+    },
+    {
+      "name": "Tosin Adarabioyo",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1997-09-24",
+      "age": 29,
+      "nat": "ENG",
+      "ovr": 76,
+      "pot": 76,
+      "num": 4,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Sep 2026 from Chelsea, about GBP 7-10m (reports differ)"
+    },
+    {
+      "name": "Marcos Senesi",
+      "pos": "CB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "1997-05-10",
+      "age": 29,
+      "nat": "ARG",
+      "ovr": 78,
+      "pot": 78,
+      "num": 5,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Bournemouth, free"
+    },
+    {
+      "name": "Jan Paul van Hecke",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2000-06-08",
+      "age": 26,
+      "nat": "NED",
+      "ovr": 82,
+      "pot": 83,
+      "num": 6,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jun 2026 from Brighton, about GBP 52m"
+    },
+    {
+      "name": "Destiny Udogie",
+      "pos": "LB",
+      "alt": [],
+      "dob": "2002-11-28",
+      "age": 24,
+      "nat": "ITA",
+      "ovr": 79,
+      "pot": 81,
+      "num": 13,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Pedro Porro",
+      "pos": "RB",
+      "alt": [],
+      "dob": "1999-09-13",
+      "age": 27,
+      "nat": "ESP",
+      "ovr": 82,
+      "pot": 82,
+      "num": 23,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ben Davies",
+      "pos": "CB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "1993-04-24",
+      "age": 33,
+      "nat": "WAL",
+      "ovr": 72,
+      "pot": 72,
+      "num": 33,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Micky van de Ven",
+      "pos": "CB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "2001-04-19",
+      "age": 25,
+      "nat": "NED",
+      "ovr": 84,
+      "pot": 85,
+      "num": 37,
+      "inj": 0,
+      "loan": false,
+      "note": "Captain"
+    },
+    {
+      "name": "Xavi Simons",
+      "pos": "AM",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2003-04-21",
+      "age": 23,
+      "nat": "NED",
+      "ovr": 82,
+      "pot": 87,
+      "num": 7,
+      "inj": 11,
+      "loan": false,
+      "note": "ACL rehab, expected back around 20 Feb 2027"
+    },
+    {
+      "name": "Conor Gallagher",
+      "pos": "CM",
+      "alt": [
+        "DM",
+        "AM"
+      ],
+      "dob": "2000-02-06",
+      "age": 26,
+      "nat": "ENG",
+      "ovr": 81,
+      "pot": 81,
+      "num": 8,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "James Maddison",
+      "pos": "AM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1996-11-23",
+      "age": 30,
+      "nat": "ENG",
+      "ovr": 81,
+      "pot": 81,
+      "num": 10,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Archie Gray",
+      "pos": "DM",
+      "alt": [
+        "RB",
+        "CB"
+      ],
+      "dob": "2006-03-12",
+      "age": 20,
+      "nat": "ENG",
+      "ovr": 78,
+      "pot": 86,
+      "num": 14,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Lucas Bergvall",
+      "pos": "CM",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2006-02-02",
+      "age": 20,
+      "nat": "SWE",
+      "ovr": 78,
+      "pot": 86,
+      "num": 15,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Sandro Tonali",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "2000-05-08",
+      "age": 26,
+      "nat": "ITA",
+      "ovr": 84,
+      "pot": 85,
+      "num": 16,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Newcastle United, about GBP 92.5m"
+    },
+    {
+      "name": "Mateus Fernandes",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "2004-07-10",
+      "age": 22,
+      "nat": "POR",
+      "ovr": 81,
+      "pot": 86,
+      "num": 18,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from West Ham, about GBP 85m"
+    },
+    {
+      "name": "Rodrigo Bentancur",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1997-06-25",
+      "age": 29,
+      "nat": "URU",
+      "ovr": 77,
+      "pot": 77,
+      "num": 30,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Richarlison",
+      "pos": "ST",
+      "alt": [
+        "LW"
+      ],
+      "dob": "1997-05-10",
+      "age": 29,
+      "nat": "BRA",
+      "ovr": 76,
+      "pot": 76,
+      "num": 9,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Mathys Tel",
+      "pos": "LW",
+      "alt": [
+        "ST"
+      ],
+      "dob": "2005-04-27",
+      "age": 21,
+      "nat": "FRA",
+      "ovr": 77,
+      "pot": 84,
+      "num": 11,
+      "inj": 0,
+      "loan": false,
+      "note": "Ankle injury, expected back mid-Dec 2026"
+    },
+    {
+      "name": "Sávio",
+      "pos": "RW",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2004-04-10",
+      "age": 22,
+      "nat": "BRA",
+      "ovr": 81,
+      "pot": 86,
+      "num": 17,
+      "inj": 8,
+      "loan": false,
+      "note": "Joined Aug 2026 from Manchester City, about GBP 75m; muscle injury, back around end of Jan 2027"
+    },
+    {
+      "name": "Dominic Solanke",
+      "pos": "ST",
+      "alt": [],
+      "dob": "1997-09-14",
+      "age": 29,
+      "nat": "ENG",
+      "ovr": 78,
+      "pot": 78,
+      "num": 19,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Mohammed Kudus",
+      "pos": "RW",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2000-08-02",
+      "age": 26,
+      "nat": "GHA",
+      "ovr": 81,
+      "pot": 82,
+      "num": 20,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Dejan Kulusevski",
+      "pos": "RW",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2000-04-25",
+      "age": 26,
+      "nat": "SWE",
+      "ovr": 79,
+      "pot": 80,
+      "num": 21,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Omar Marmoush",
+      "pos": "ST",
+      "alt": [
+        "LW"
+      ],
+      "dob": "1999-02-07",
+      "age": 27,
+      "nat": "EGY",
+      "ovr": 80,
+      "pot": 80,
+      "num": 22,
+      "inj": 0,
+      "loan": true,
+      "note": "On loan from Manchester City since Aug 2026, to end of season"
+    },
+    {
+      "name": "Mykhailo Mudryk",
+      "pos": "LW",
+      "alt": [],
+      "dob": "2001-01-05",
+      "age": 25,
+      "nat": "UKR",
+      "ovr": 73,
+      "pot": 74,
+      "num": 27,
+      "inj": 3,
+      "loan": true,
+      "note": "On loan from Chelsea since Sep 2026; ankle injury, return estimate uncertain"
+    },
+    {
+      "name": "Wilson Odobert",
+      "pos": "LW",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2004-11-28",
+      "age": 22,
+      "nat": "FRA",
+      "ovr": 75,
+      "pot": 81,
+      "num": 28,
+      "inj": 9,
+      "loan": false,
+      "note": "Knee injury, expected back around early Feb 2027"
+    },
+    {
+      "name": "Luca Williams-Barnett",
+      "pos": "AM",
+      "alt": [
+        "ST"
+      ],
+      "dob": "2008-10-01",
+      "age": 18,
+      "nat": "ENG",
+      "ovr": 66,
+      "pot": 80,
+      "num": 68,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "club": "Nottingham Forest",
+  "slug": "nottingham-forest",
+  "short": "NFO",
+  "stadium": "City Ground",
+  "capacity": 31212,
+  "colours": [
+    "#DD0000",
+    "#FFFFFF"
+  ],
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Nottingham_Forest_F.C._season",
+    "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+    "https://www.sportsmole.co.uk/football/nottingham-forest/injury-news/team-news/nottm-forest-vs-brighton-injury-suspension-list-predicted-xis_610434.html",
+    "https://www.vavel.com/en/football/2026/12/05/premier-league/1282234-oliver-glasner-set-to-make-two-enforced-changes-to-forest-spine-for-brighton-test.html",
+    "https://www.rotowire.com/soccer/player/nicolo-savona-43918",
+    "https://www.rotowire.com/soccer/player/james-mcatee-35770",
+    "https://www.rotowire.com/soccer/headlines/nicolas-dominguez-injury-ruled-out-for-eight-weeks-544968"
+  ],
+  "players": [
+    {
+      "name": "Matz Sels",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1992-02-26",
+      "age": 34,
+      "nat": "BEL",
+      "ovr": 78,
+      "pot": 78,
+      "num": 26,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "John Victor",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1996-02-13",
+      "age": 30,
+      "nat": "BRA",
+      "ovr": 72,
+      "pot": 72,
+      "num": 12,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Steven Benda",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1998-10-01",
+      "age": 28,
+      "nat": "GER",
+      "ovr": 66,
+      "pot": 66,
+      "num": 33,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 on a free from Fulham"
+    },
+    {
+      "name": "Ousmane Diomande",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2003-12-04",
+      "age": 23,
+      "nat": "CIV",
+      "ovr": 77,
+      "pot": 84,
+      "num": 2,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Sporting CP, about GBP 34.3m"
+    },
+    {
+      "name": "Neco Williams",
+      "pos": "RB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "2001-04-13",
+      "age": 25,
+      "nat": "WAL",
+      "ovr": 77,
+      "pot": 79,
+      "num": 3,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Murillo",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2002-07-04",
+      "age": 24,
+      "nat": "BRA",
+      "ovr": 81,
+      "pot": 83,
+      "num": 5,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Jair Cunha",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2005-03-07",
+      "age": 21,
+      "nat": "BRA",
+      "ovr": 76,
+      "pot": 83,
+      "num": 23,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Luca Netz",
+      "pos": "LB",
+      "alt": [],
+      "dob": "2003-05-15",
+      "age": 23,
+      "nat": "GER",
+      "ovr": 71,
+      "pot": 75,
+      "num": 25,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Daniel Muñoz",
+      "pos": "RB",
+      "alt": [],
+      "dob": "1996-05-26",
+      "age": 30,
+      "nat": "COL",
+      "ovr": 78,
+      "pot": 78,
+      "num": 27,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Crystal Palace, about GBP 22m"
+    },
+    {
+      "name": "Nikola Milenković",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1997-10-12",
+      "age": 29,
+      "nat": "SRB",
+      "ovr": 78,
+      "pot": 78,
+      "num": 31,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ola Aina",
+      "pos": "RB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "1996-10-08",
+      "age": 30,
+      "nat": "NGA",
+      "ovr": 76,
+      "pot": 76,
+      "num": 34,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Nicolò Savona",
+      "pos": "RB",
+      "alt": [
+        "CB"
+      ],
+      "dob": "2003-03-19",
+      "age": 23,
+      "nat": "ITA",
+      "ovr": 71,
+      "pot": 78,
+      "num": 37,
+      "inj": 0,
+      "loan": false,
+      "note": "Back in training after knee surgery (Mar 2026); yet to play this season"
+    },
+    {
+      "name": "Ibrahim Sangaré",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1997-12-02",
+      "age": 29,
+      "nat": "CIV",
+      "ovr": 75,
+      "pot": 75,
+      "num": 6,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Nicolás Domínguez",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "1998-06-28",
+      "age": 28,
+      "nat": "ARG",
+      "ovr": 74,
+      "pot": 74,
+      "num": 8,
+      "inj": 3,
+      "loan": false,
+      "note": "Muscle injury with setback; expected back around New Year"
+    },
+    {
+      "name": "Morgan Gibbs-White",
+      "pos": "AM",
+      "alt": [
+        "CM",
+        "LW"
+      ],
+      "dob": "2000-01-27",
+      "age": 26,
+      "nat": "ENG",
+      "ovr": 81,
+      "pot": 82,
+      "num": 10,
+      "inj": 0,
+      "loan": false,
+      "note": "Vice-captain"
+    },
+    {
+      "name": "Xaver Schlager",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "1997-09-28",
+      "age": 29,
+      "nat": "AUT",
+      "ovr": 77,
+      "pot": 77,
+      "num": 21,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 on a free from RB Leipzig"
+    },
+    {
+      "name": "Ryan Yates",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "1997-11-21",
+      "age": 29,
+      "nat": "ENG",
+      "ovr": 73,
+      "pot": 73,
+      "num": 22,
+      "inj": 0,
+      "loan": false,
+      "note": "Club captain"
+    },
+    {
+      "name": "James McAtee",
+      "pos": "AM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2002-10-18",
+      "age": 24,
+      "nat": "ENG",
+      "ovr": 76,
+      "pot": 78,
+      "num": 24,
+      "inj": 3,
+      "loan": false,
+      "note": "Hamstring injury (2 Dec), about four weeks out"
+    },
+    {
+      "name": "Callum Hudson-Odoi",
+      "pos": "LW",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2000-11-07",
+      "age": 26,
+      "nat": "ENG",
+      "ovr": 75,
+      "pot": 76,
+      "num": 7,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Chris Wood",
+      "pos": "ST",
+      "alt": [],
+      "dob": "1991-12-07",
+      "age": 35,
+      "nat": "NZL",
+      "ovr": 73,
+      "pot": 73,
+      "num": 9,
+      "inj": 0,
+      "loan": false,
+      "note": "Knee surgery earlier in 2026; yet to start a league game this season"
+    },
+    {
+      "name": "Igor Jesus",
+      "pos": "ST",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2001-02-25",
+      "age": 25,
+      "nat": "BRA",
+      "ovr": 76,
+      "pot": 78,
+      "num": 11,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Dan Ndoye",
+      "pos": "RW",
+      "alt": [
+        "LW",
+        "ST"
+      ],
+      "dob": "2000-10-25",
+      "age": 26,
+      "nat": "SUI",
+      "ovr": 78,
+      "pot": 80,
+      "num": 14,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Arnaud Kalimuendo",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2002-01-20",
+      "age": 24,
+      "nat": "FRA",
+      "ovr": 73,
+      "pot": 75,
+      "num": 15,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Liam Delap",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2003-02-08",
+      "age": 23,
+      "nat": "ENG",
+      "ovr": 77,
+      "pot": 83,
+      "num": 19,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Chelsea, about GBP 50m"
+    }
+  ]
+}

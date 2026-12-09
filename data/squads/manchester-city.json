@@ -1,0 +1,430 @@
+{
+  "club": "Manchester City",
+  "slug": "manchester-city",
+  "short": "MCI",
+  "stadium": "Etihad Stadium",
+  "capacity": 61038,
+  "colours": [
+    "#6CABDD",
+    "#1C2C5B"
+  ],
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Manchester_City_F.C._season",
+    "https://en.wikipedia.org/wiki/Manchester_City_F.C.",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+    "https://www.sportsmole.co.uk/football/man-city/injury-news/injuries-and-suspensions/anderson-nunes-latest-man-city-injury-suspension-list-vs-brentford_610371.html",
+    "https://www.aljazeera.com/sports/2026/9/1/fernandez-transfers-to-man-city-from-chelsea-in-joint-british-record-fee",
+    "https://www.mancity.com/news/mens/allan-elias-signs-for-manchester-city-63923773"
+  ],
+  "players": [
+    {
+      "name": "Gianluigi Donnarumma",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1999-02-25",
+      "age": 27,
+      "nat": "ITA",
+      "ovr": 88,
+      "pot": 89,
+      "num": 1,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Gerónimo Rulli",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1992-05-20",
+      "age": 34,
+      "nat": "ARG",
+      "ovr": 77,
+      "pot": 77,
+      "num": 28,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Marseille, about GBP 1.7m"
+    },
+    {
+      "name": "Marcus Bettinelli",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1992-05-24",
+      "age": 34,
+      "nat": "ENG",
+      "ovr": 66,
+      "pot": 66,
+      "num": 13,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Rúben Dias",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1997-05-14",
+      "age": 29,
+      "nat": "POR",
+      "ovr": 86,
+      "pot": 86,
+      "num": 3,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Joško Gvardiol",
+      "pos": "CB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "2002-01-23",
+      "age": 24,
+      "nat": "CRO",
+      "ovr": 86,
+      "pot": 88,
+      "num": 24,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Marc Guéhi",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2000-07-13",
+      "age": 26,
+      "nat": "ENG",
+      "ovr": 85,
+      "pot": 86,
+      "num": 6,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Abdukodir Khusanov",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "2004-02-29",
+      "age": 22,
+      "nat": "UZB",
+      "ovr": 81,
+      "pot": 86,
+      "num": 45,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Vitor Reis",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "2006-01-12",
+      "age": 20,
+      "nat": "BRA",
+      "ovr": 73,
+      "pot": 85,
+      "num": 22,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Kaden Braithwaite",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2008-02-08",
+      "age": 18,
+      "nat": "ENG",
+      "ovr": 63,
+      "pot": 80,
+      "num": 61,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Matheus Nunes",
+      "pos": "RB",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1998-08-27",
+      "age": 28,
+      "nat": "POR",
+      "ovr": 81,
+      "pot": 81,
+      "num": 27,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Rico Lewis",
+      "pos": "RB",
+      "alt": [
+        "CM",
+        "DM"
+      ],
+      "dob": "2004-11-21",
+      "age": 22,
+      "nat": "ENG",
+      "ovr": 78,
+      "pot": 83,
+      "num": 82,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Nico O'Reilly",
+      "pos": "LB",
+      "alt": [
+        "CM",
+        "AM"
+      ],
+      "dob": "2005-03-21",
+      "age": 21,
+      "nat": "ENG",
+      "ovr": 82,
+      "pot": 87,
+      "num": 33,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Rayan Aït-Nouri",
+      "pos": "LB",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2001-06-06",
+      "age": 25,
+      "nat": "ALG",
+      "ovr": 80,
+      "pot": 81,
+      "num": 21,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Elliot Anderson",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "2002-11-06",
+      "age": 24,
+      "nat": "ENG",
+      "ovr": 85,
+      "pot": 87,
+      "num": 5,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Nottingham Forest, about GBP 116m"
+    },
+    {
+      "name": "Enzo Fernández",
+      "pos": "CM",
+      "alt": [
+        "AM",
+        "DM"
+      ],
+      "dob": "2001-01-17",
+      "age": 25,
+      "nat": "ARG",
+      "ovr": 85,
+      "pot": 86,
+      "num": 17,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Sep 2026 from Chelsea, GBP 125m"
+    },
+    {
+      "name": "Mateo Kovačić",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "1994-05-06",
+      "age": 32,
+      "nat": "CRO",
+      "ovr": 80,
+      "pot": 80,
+      "num": 8,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ayyoub Bouaddi",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "2007-10-02",
+      "age": 19,
+      "nat": "MAR",
+      "ovr": 78,
+      "pot": 88,
+      "num": 32,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Lille, about GBP 81m plus add-ons"
+    },
+    {
+      "name": "Rayan Cherki",
+      "pos": "AM",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2003-08-17",
+      "age": 23,
+      "nat": "FRA",
+      "ovr": 85,
+      "pot": 89,
+      "num": 10,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Phil Foden",
+      "pos": "AM",
+      "alt": [
+        "LW",
+        "RW"
+      ],
+      "dob": "2000-05-28",
+      "age": 26,
+      "nat": "ENG",
+      "ovr": 85,
+      "pot": 86,
+      "num": 47,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Floyd Samba",
+      "pos": "AM",
+      "alt": [
+        "ST"
+      ],
+      "dob": "2009-01-15",
+      "age": 17,
+      "nat": "FRA",
+      "ovr": 62,
+      "pot": 84,
+      "num": 75,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Jérémy Doku",
+      "pos": "LW",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2002-05-27",
+      "age": 24,
+      "nat": "BEL",
+      "ovr": 83,
+      "pot": 85,
+      "num": 11,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Iliman Ndiaye",
+      "pos": "LW",
+      "alt": [
+        "RW",
+        "ST"
+      ],
+      "dob": "2000-03-06",
+      "age": 26,
+      "nat": "SEN",
+      "ovr": 82,
+      "pot": 83,
+      "num": 7,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Sep 2026 from Everton, about GBP 60m plus add-ons"
+    },
+    {
+      "name": "Antoine Semenyo",
+      "pos": "RW",
+      "alt": [
+        "LW",
+        "ST"
+      ],
+      "dob": "2000-01-07",
+      "age": 26,
+      "nat": "GHA",
+      "ovr": 84,
+      "pot": 85,
+      "num": 42,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Allan",
+      "pos": "RW",
+      "alt": [
+        "RB"
+      ],
+      "dob": "2004-04-19",
+      "age": 22,
+      "nat": "BRA",
+      "ovr": 75,
+      "pot": 83,
+      "num": 37,
+      "inj": 0,
+      "loan": false,
+      "note": "Allan Elias. Joined Aug 2026 from Palmeiras, about GBP 32m plus add-ons"
+    },
+    {
+      "name": "Ryan McAidoo",
+      "pos": "RW",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2008-06-24",
+      "age": 18,
+      "nat": "ENG",
+      "ovr": 65,
+      "pot": 82,
+      "num": 56,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Erling Haaland",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2000-07-21",
+      "age": 26,
+      "nat": "NOR",
+      "ovr": 91,
+      "pot": 92,
+      "num": 9,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    }
+  ]
+}

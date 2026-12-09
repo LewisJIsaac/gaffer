@@ -1,0 +1,454 @@
+{
+  "club": "Crystal Palace",
+  "slug": "crystal-palace",
+  "short": "CRY",
+  "stadium": "Selhurst Park",
+  "capacity": 25194,
+  "colours": [
+    "#1B458F",
+    "#C4122E"
+  ],
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Crystal_Palace_F.C._season",
+    "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.",
+    "https://www.espn.co.uk/football/team/squad/_/id/384/crystal-palace",
+    "https://www.sportsmole.co.uk/football/aston-villa/injury-news/team-news/aston-villa-vs-crystal-palace-injury-suspension-list-predicted-xis_610389.html",
+    "https://www.sportsmole.co.uk/football/crystal-palace/injury-news/news/need-to-be-careful-frank-gives-first-injury-update-as-crystal-palace-manager_609429.html",
+    "https://www.cpfc.co.uk/news/match-reports/report-highlights-palace-draw-at-villa-after-hosts-late-fightback/"
+  ],
+  "players": [
+    {
+      "name": "Dean Henderson",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1997-03-12",
+      "age": 29,
+      "nat": "ENG",
+      "ovr": 79,
+      "pot": 79,
+      "num": 1,
+      "inj": 0,
+      "loan": false,
+      "note": "Captain"
+    },
+    {
+      "name": "Walter Benítez",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1993-01-19",
+      "age": 33,
+      "nat": "ARG",
+      "ovr": 75,
+      "pot": 75,
+      "num": 44,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Remi Matthews",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1994-02-10",
+      "age": 32,
+      "nat": "ENG",
+      "ovr": 64,
+      "pot": 64,
+      "num": 31,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Tyrick Mitchell",
+      "pos": "LB",
+      "alt": [],
+      "dob": "1999-09-01",
+      "age": 27,
+      "nat": "ENG",
+      "ovr": 77,
+      "pot": 78,
+      "num": 3,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Chadi Riad",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2003-06-17",
+      "age": 23,
+      "nat": "MAR",
+      "ovr": 72,
+      "pot": 77,
+      "num": 4,
+      "inj": 8,
+      "loan": false,
+      "note": "Long-term knee problem; no return date given, estimate uncertain"
+    },
+    {
+      "name": "Axel Disasi",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "1998-03-11",
+      "age": 28,
+      "nat": "FRA",
+      "ovr": 75,
+      "pot": 75,
+      "num": 5,
+      "inj": 0,
+      "loan": true,
+      "note": "On loan from Chelsea since Aug 2026, to end of season"
+    },
+    {
+      "name": "Jaydee Canvot",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "2006-07-29",
+      "age": 20,
+      "nat": "FRA",
+      "ovr": 74,
+      "pot": 83,
+      "num": 6,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ismaïla Sarr",
+      "pos": "RW",
+      "alt": [
+        "ST"
+      ],
+      "dob": "1998-02-25",
+      "age": 28,
+      "nat": "SEN",
+      "ovr": 77,
+      "pot": 77,
+      "num": 7,
+      "inj": 3,
+      "loan": false,
+      "note": "Groin injury; return to training still uncertain"
+    },
+    {
+      "name": "Jefferson Lerma",
+      "pos": "DM",
+      "alt": [
+        "CM",
+        "CB"
+      ],
+      "dob": "1994-10-25",
+      "age": 32,
+      "nat": "COL",
+      "ovr": 74,
+      "pot": 74,
+      "num": 8,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Eddie Nketiah",
+      "pos": "ST",
+      "alt": [],
+      "dob": "1999-05-30",
+      "age": 27,
+      "nat": "ENG",
+      "ovr": 73,
+      "pot": 74,
+      "num": 9,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Yeremy Pino",
+      "pos": "AM",
+      "alt": [
+        "RW",
+        "LW"
+      ],
+      "dob": "2002-10-20",
+      "age": 24,
+      "nat": "ESP",
+      "ovr": 78,
+      "pot": 80,
+      "num": 10,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Dwight McNeil",
+      "pos": "LW",
+      "alt": [
+        "AM"
+      ],
+      "dob": "1999-11-22",
+      "age": 27,
+      "nat": "ENG",
+      "ovr": 76,
+      "pot": 77,
+      "num": 11,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Everton in a swap deal for Brennan Johnson"
+    },
+    {
+      "name": "Zavier Gozo",
+      "pos": "RW",
+      "alt": [
+        "ST"
+      ],
+      "dob": "2007-03-22",
+      "age": 19,
+      "nat": "USA",
+      "ovr": 66,
+      "pot": 80,
+      "num": 12,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Real Salt Lake, about GBP 11m"
+    },
+    {
+      "name": "Jean-Philippe Mateta",
+      "pos": "ST",
+      "alt": [],
+      "dob": "1997-06-28",
+      "age": 29,
+      "nat": "FRA",
+      "ovr": 78,
+      "pot": 78,
+      "num": 14,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Takehiro Tomiyasu",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "1998-11-05",
+      "age": 28,
+      "nat": "JPN",
+      "ovr": 75,
+      "pot": 75,
+      "num": 17,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Ajax, free; calf injury, close to returning"
+    },
+    {
+      "name": "Daichi Kamada",
+      "pos": "CM",
+      "alt": [
+        "AM"
+      ],
+      "dob": "1996-08-05",
+      "age": 30,
+      "nat": "JPN",
+      "ovr": 75,
+      "pot": 75,
+      "num": 18,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Will Hughes",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "1995-04-17",
+      "age": 31,
+      "nat": "ENG",
+      "ovr": 71,
+      "pot": 71,
+      "num": 19,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Adam Wharton",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "2004-02-06",
+      "age": 22,
+      "nat": "ENG",
+      "ovr": 81,
+      "pot": 87,
+      "num": 20,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Honest Ahanor",
+      "pos": "CB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "2008-02-23",
+      "age": 18,
+      "nat": "ITA",
+      "ovr": 70,
+      "pot": 84,
+      "num": 21,
+      "inj": 0,
+      "loan": true,
+      "note": "On loan from Atalanta since Sep 2026, to end of season"
+    },
+    {
+      "name": "Jørgen Strand Larsen",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2000-02-06",
+      "age": 26,
+      "nat": "NOR",
+      "ovr": 77,
+      "pot": 78,
+      "num": 22,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Quinten Timber",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "2001-06-17",
+      "age": 25,
+      "nat": "NED",
+      "ovr": 75,
+      "pot": 76,
+      "num": 23,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Sep 2026 from Marseille, about GBP 17m"
+    },
+    {
+      "name": "Darío Osorio",
+      "pos": "RW",
+      "alt": [
+        "ST"
+      ],
+      "dob": "2004-01-24",
+      "age": 22,
+      "nat": "CHI",
+      "ovr": 74,
+      "pot": 79,
+      "num": 24,
+      "inj": 0,
+      "loan": true,
+      "note": "On loan from Midtjylland since Sep 2026, with option to buy"
+    },
+    {
+      "name": "Anan Khalaili",
+      "pos": "RB",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2004-09-03",
+      "age": 22,
+      "nat": "ISR",
+      "ovr": 75,
+      "pot": 80,
+      "num": 25,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Union Saint-Gilloise, about GBP 21-24.5m (reports differ)"
+    },
+    {
+      "name": "Chris Richards",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "2000-03-28",
+      "age": 26,
+      "nat": "USA",
+      "ovr": 77,
+      "pot": 78,
+      "num": 26,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Cheick Doucouré",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2000-01-08",
+      "age": 26,
+      "nat": "MLI",
+      "ovr": 71,
+      "pot": 72,
+      "num": 28,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Evann Guessand",
+      "pos": "RW",
+      "alt": [
+        "ST"
+      ],
+      "dob": "2001-07-01",
+      "age": 25,
+      "nat": "CIV",
+      "ovr": 73,
+      "pot": 75,
+      "num": 29,
+      "inj": 0,
+      "loan": true,
+      "note": "On loan from Aston Villa since Aug 2026, with option to buy"
+    },
+    {
+      "name": "Óscar Mingueza",
+      "pos": "RB",
+      "alt": [
+        "CB"
+      ],
+      "dob": "1999-05-13",
+      "age": 27,
+      "nat": "ESP",
+      "ovr": 75,
+      "pot": 76,
+      "num": 30,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Celta Vigo, free"
+    },
+    {
+      "name": "Ben Chilwell",
+      "pos": "LB",
+      "alt": [],
+      "dob": "1996-12-21",
+      "age": 29,
+      "nat": "ENG",
+      "ovr": 73,
+      "pot": 73,
+      "num": 33,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Sep 2026 from Strasbourg, free"
+    }
+  ]
+}

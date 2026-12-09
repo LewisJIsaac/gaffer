@@ -1,0 +1,463 @@
+{
+  "club": "Coventry City",
+  "slug": "coventry-city",
+  "short": "COV",
+  "stadium": "Coventry Building Society Arena",
+  "capacity": 32609,
+  "colours": [
+    "#62B5E5",
+    "#FFFFFF"
+  ],
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Coventry_City_F.C._season",
+    "https://en.wikipedia.org/wiki/Coventry_City_F.C.#Players",
+    "https://www.espn.com/soccer/team/squad/_/id/388/coventry-city",
+    "https://www.sportsgambler.com/injuries/football/england-premier-league/",
+    "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
+    "https://www.sportsmole.co.uk/football/coventry-city/team-news/coventry-city-vs-ipswich-town-injury-suspension-list-predicted-xis_610151.html"
+  ],
+  "players": [
+    {
+      "name": "Carl Rushworth",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2001-07-02",
+      "age": 25,
+      "nat": "ENG",
+      "ovr": 74,
+      "pot": 76,
+      "num": 19,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Brighton, about GBP 22.5m plus add-ons"
+    },
+    {
+      "name": "Dan Bentley",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1993-07-13",
+      "age": 33,
+      "nat": "ENG",
+      "ovr": 68,
+      "pot": 68,
+      "num": 25,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 on a free from Wolves"
+    },
+    {
+      "name": "Ben Wilson",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1992-08-09",
+      "age": 34,
+      "nat": "ENG",
+      "ovr": 63,
+      "pot": 63,
+      "num": 13,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Milan van Ewijk",
+      "pos": "RB",
+      "alt": [],
+      "dob": "2000-09-08",
+      "age": 26,
+      "nat": "NED",
+      "ovr": 74,
+      "pot": 75,
+      "num": 27,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Kaine Kesler-Hayden",
+      "pos": "RB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "2002-10-23",
+      "age": 24,
+      "nat": "ENG",
+      "ovr": 68,
+      "pot": 70,
+      "num": 20,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Bobby Thomas",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2001-01-30",
+      "age": 25,
+      "nat": "ENG",
+      "ovr": 73,
+      "pot": 75,
+      "num": 4,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ethan Pinnock",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1993-05-29",
+      "age": 33,
+      "nat": "JAM",
+      "ovr": 73,
+      "pot": 73,
+      "num": 2,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Brentford, about GBP 5m"
+    },
+    {
+      "name": "Aurèle Amenda",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2003-07-31",
+      "age": 23,
+      "nat": "SUI",
+      "ovr": 72,
+      "pot": 79,
+      "num": 24,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Eintracht Frankfurt, about GBP 15.4m; minor calf injury"
+    },
+    {
+      "name": "Luke Woolfenden",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "1998-10-21",
+      "age": 28,
+      "nat": "ENG",
+      "ovr": 70,
+      "pot": 70,
+      "num": 26,
+      "inj": 0,
+      "loan": false,
+      "note": "Back in training after knee injury, no appearances yet in 2026/27"
+    },
+    {
+      "name": "Joel Latibeaudiere",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "2000-01-06",
+      "age": 26,
+      "nat": "JAM",
+      "ovr": 69,
+      "pot": 70,
+      "num": 22,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Stephen Mfuni",
+      "pos": "CB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "2008-02-12",
+      "age": 18,
+      "nat": "ENG",
+      "ovr": 67,
+      "pot": 82,
+      "num": 12,
+      "inj": 0,
+      "loan": true,
+      "note": "Season-long loan from Manchester City, joined Aug 2026"
+    },
+    {
+      "name": "Jay Dasilva",
+      "pos": "LB",
+      "alt": [],
+      "dob": "1998-04-22",
+      "age": 28,
+      "nat": "WAL",
+      "ovr": 71,
+      "pot": 71,
+      "num": 3,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Jake Bidwell",
+      "pos": "LB",
+      "alt": [],
+      "dob": "1993-03-21",
+      "age": 33,
+      "nat": "ENG",
+      "ovr": 65,
+      "pot": 65,
+      "num": 21,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Frank Onyeka",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1998-01-01",
+      "age": 28,
+      "nat": "NGA",
+      "ovr": 72,
+      "pot": 72,
+      "num": 16,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jun 2026 from Brentford, about GBP 6.8m"
+    },
+    {
+      "name": "Matt Grimes",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "1995-07-15",
+      "age": 31,
+      "nat": "ENG",
+      "ovr": 73,
+      "pot": 73,
+      "num": 6,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Gustavo Hamer",
+      "pos": "CM",
+      "alt": [
+        "AM"
+      ],
+      "dob": "1997-06-24",
+      "age": 29,
+      "nat": "NED",
+      "ovr": 74,
+      "pot": 74,
+      "num": 38,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Sheffield United, about GBP 6m"
+    },
+    {
+      "name": "Caleb Yirenkyi",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "2006-01-15",
+      "age": 20,
+      "nat": "GHA",
+      "ovr": 72,
+      "pot": 82,
+      "num": 8,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Nordsjaelland, about GBP 23m"
+    },
+    {
+      "name": "Victor Torp",
+      "pos": "CM",
+      "alt": [
+        "AM"
+      ],
+      "dob": "1999-07-30",
+      "age": 27,
+      "nat": "DEN",
+      "ovr": 72,
+      "pot": 73,
+      "num": 29,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Josh Eccles",
+      "pos": "CM",
+      "alt": [
+        "DM",
+        "RB"
+      ],
+      "dob": "2000-04-06",
+      "age": 26,
+      "nat": "ENG",
+      "ovr": 68,
+      "pot": 69,
+      "num": 28,
+      "inj": 6,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Jack Rudoni",
+      "pos": "AM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2001-06-14",
+      "age": 25,
+      "nat": "ENG",
+      "ovr": 75,
+      "pot": 76,
+      "num": 5,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Tatsuhiro Sakamoto",
+      "pos": "RW",
+      "alt": [
+        "AM"
+      ],
+      "dob": "1996-10-22",
+      "age": 30,
+      "nat": "JPN",
+      "ovr": 72,
+      "pot": 72,
+      "num": 7,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Loum Tchaouna",
+      "pos": "RW",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2003-09-08",
+      "age": 23,
+      "nat": "FRA",
+      "ovr": 73,
+      "pot": 78,
+      "num": 17,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Burnley, about GBP 20m"
+    },
+    {
+      "name": "Yann Gboho",
+      "pos": "LW",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2001-01-14",
+      "age": 25,
+      "nat": "CIV",
+      "ovr": 73,
+      "pot": 75,
+      "num": 34,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Sep 2026 from Toulouse, about GBP 10.3m"
+    },
+    {
+      "name": "Ephron Mason-Clark",
+      "pos": "LW",
+      "alt": [
+        "ST"
+      ],
+      "dob": "1999-08-25",
+      "age": 27,
+      "nat": "JAM",
+      "ovr": 70,
+      "pot": 71,
+      "num": 10,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Haji Wright",
+      "pos": "ST",
+      "alt": [
+        "LW"
+      ],
+      "dob": "1998-03-27",
+      "age": 28,
+      "nat": "USA",
+      "ovr": 73,
+      "pot": 73,
+      "num": 11,
+      "inj": 3,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Taiwo Awoniyi",
+      "pos": "ST",
+      "alt": [],
+      "dob": "1997-08-12",
+      "age": 29,
+      "nat": "NGA",
+      "ovr": 72,
+      "pot": 72,
+      "num": 14,
+      "inj": 6,
+      "loan": false,
+      "note": "Joined Aug 2026 from Nottingham Forest, about GBP 9m"
+    },
+    {
+      "name": "Sidiki Cherif",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2006-12-15",
+      "age": 19,
+      "nat": "GUI",
+      "ovr": 70,
+      "pot": 83,
+      "num": 49,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Fenerbahce, about GBP 20.5m"
+    },
+    {
+      "name": "Brandon Thomas-Asante",
+      "pos": "ST",
+      "alt": [
+        "RW"
+      ],
+      "dob": "1998-12-29",
+      "age": 27,
+      "nat": "GHA",
+      "ovr": 70,
+      "pot": 71,
+      "num": 23,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ellis Simms",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2001-01-05",
+      "age": 25,
+      "nat": "ENG",
+      "ovr": 69,
+      "pot": 70,
+      "num": 9,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    }
+  ]
+}

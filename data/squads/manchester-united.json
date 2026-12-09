@@ -1,0 +1,491 @@
+{
+  "club": "Manchester United",
+  "slug": "manchester-united",
+  "short": "MUN",
+  "stadium": "Old Trafford",
+  "capacity": 74158,
+  "colours": [
+    "#DA291C",
+    "#FFFFFF"
+  ],
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Manchester_United_F.C._season",
+    "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+    "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/yoro-baleba-sesko-latest-man-united-injury-suspension-list-vs-leipzig_610613.html",
+    "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/baleba-sesko-rashford-latest-man-united-injury-suspension-list-vs-coventry_610321.html",
+    "https://www.si.com/soccer/man-utd-player-ratings-vs-coventry-12-5-26",
+    "https://www.itv.com/news/granada/2026-11-13/mauricio-pochettino-set-to-be-appointed-manchester-united-head-coach"
+  ],
+  "players": [
+    {
+      "name": "Senne Lammens",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2002-07-07",
+      "age": 24,
+      "nat": "BEL",
+      "ovr": 79,
+      "pot": 81,
+      "num": 1,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Karl Darlow",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1990-10-08",
+      "age": 36,
+      "nat": "WAL",
+      "ovr": 68,
+      "pot": 68,
+      "num": 12,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Leeds United, free transfer"
+    },
+    {
+      "name": "Tom Heaton",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1986-04-15",
+      "age": 40,
+      "nat": "ENG",
+      "ovr": 60,
+      "pot": 60,
+      "num": 22,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Dermot Mee",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2002-11-20",
+      "age": 24,
+      "nat": "NIR",
+      "ovr": 58,
+      "pot": 60,
+      "num": 45,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Lisandro Martínez",
+      "pos": "CB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "1998-01-18",
+      "age": 28,
+      "nat": "ARG",
+      "ovr": 81,
+      "pot": 81,
+      "num": 6,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Leny Yoro",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2005-11-13",
+      "age": 21,
+      "nat": "FRA",
+      "ovr": 79,
+      "pot": 87,
+      "num": 15,
+      "inj": 4,
+      "loan": false,
+      "note": "Hamstring injury on 5 Dec 2026, length of absence unconfirmed"
+    },
+    {
+      "name": "Matthijs de Ligt",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1999-08-12",
+      "age": 27,
+      "nat": "NED",
+      "ovr": 79,
+      "pot": 80,
+      "num": 4,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Harry Maguire",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1993-03-05",
+      "age": 33,
+      "nat": "ENG",
+      "ovr": 77,
+      "pot": 77,
+      "num": 5,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ayden Heaven",
+      "pos": "CB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "2006-09-22",
+      "age": 20,
+      "nat": "ENG",
+      "ovr": 71,
+      "pot": 82,
+      "num": 26,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Diogo Dalot",
+      "pos": "RB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "1999-03-18",
+      "age": 27,
+      "nat": "POR",
+      "ovr": 79,
+      "pot": 80,
+      "num": 2,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Noussair Mazraoui",
+      "pos": "RB",
+      "alt": [
+        "LB",
+        "CB"
+      ],
+      "dob": "1997-11-14",
+      "age": 29,
+      "nat": "MAR",
+      "ovr": 77,
+      "pot": 77,
+      "num": 3,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Patrick Dorgu",
+      "pos": "LB",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2004-10-26",
+      "age": 22,
+      "nat": "DEN",
+      "ovr": 77,
+      "pot": 83,
+      "num": 13,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Luke Shaw",
+      "pos": "LB",
+      "alt": [
+        "CB"
+      ],
+      "dob": "1995-07-12",
+      "age": 31,
+      "nat": "ENG",
+      "ovr": 77,
+      "pot": 77,
+      "num": 23,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Harry Amass",
+      "pos": "LB",
+      "alt": [],
+      "dob": "2007-03-16",
+      "age": 19,
+      "nat": "ENG",
+      "ovr": 67,
+      "pot": 80,
+      "num": 41,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Carlos Baleba",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2004-01-03",
+      "age": 22,
+      "nat": "CMR",
+      "ovr": 80,
+      "pot": 86,
+      "num": 20,
+      "inj": 7,
+      "loan": false,
+      "note": "Joined Aug 2026 from Brighton, reported GBP 65m plus add-ons. Hamstring injury, out until about end of Jan 2027"
+    },
+    {
+      "name": "Manuel Ugarte",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2001-04-11",
+      "age": 25,
+      "nat": "URU",
+      "ovr": 76,
+      "pot": 77,
+      "num": 25,
+      "inj": 10,
+      "loan": false,
+      "note": "Serious knee injury at the 2026 World Cup, surgery Jul 2026. Return date unconfirmed"
+    },
+    {
+      "name": "Kobbie Mainoo",
+      "pos": "CM",
+      "alt": [
+        "DM",
+        "AM"
+      ],
+      "dob": "2005-04-19",
+      "age": 21,
+      "nat": "ENG",
+      "ovr": 79,
+      "pot": 86,
+      "num": 37,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Andrey Santos",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "2004-05-03",
+      "age": 22,
+      "nat": "BRA",
+      "ovr": 79,
+      "pot": 85,
+      "num": 17,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Chelsea, reported GBP 48m"
+    },
+    {
+      "name": "Youri Tielemans",
+      "pos": "CM",
+      "alt": [
+        "DM",
+        "AM"
+      ],
+      "dob": "1997-05-07",
+      "age": 29,
+      "nat": "BEL",
+      "ovr": 79,
+      "pot": 79,
+      "num": 18,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Aston Villa, reported GBP 35m"
+    },
+    {
+      "name": "Tyler Fletcher",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "2007-03-19",
+      "age": 19,
+      "nat": "SCO",
+      "ovr": 64,
+      "pot": 77,
+      "num": 39,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Bruno Fernandes",
+      "pos": "AM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1994-09-08",
+      "age": 32,
+      "nat": "POR",
+      "ovr": 84,
+      "pot": 84,
+      "num": 8,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Mason Mount",
+      "pos": "AM",
+      "alt": [
+        "LW",
+        "CM"
+      ],
+      "dob": "1999-01-10",
+      "age": 27,
+      "nat": "ENG",
+      "ovr": 77,
+      "pot": 78,
+      "num": 7,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Jack Fletcher",
+      "pos": "AM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2007-03-19",
+      "age": 19,
+      "nat": "ENG",
+      "ovr": 63,
+      "pot": 77,
+      "num": 38,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Marcus Rashford",
+      "pos": "LW",
+      "alt": [
+        "ST"
+      ],
+      "dob": "1997-10-31",
+      "age": 29,
+      "nat": "ENG",
+      "ovr": 79,
+      "pot": 79,
+      "num": 9,
+      "inj": 3,
+      "loan": false,
+      "note": "Back from loan at Barcelona for 2026/27. Hip injury, return date unconfirmed"
+    },
+    {
+      "name": "Bryan Mbeumo",
+      "pos": "RW",
+      "alt": [
+        "ST"
+      ],
+      "dob": "1999-08-07",
+      "age": 27,
+      "nat": "CMR",
+      "ovr": 82,
+      "pot": 82,
+      "num": 19,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Amad Diallo",
+      "pos": "RW",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2002-07-11",
+      "age": 24,
+      "nat": "CIV",
+      "ovr": 80,
+      "pot": 82,
+      "num": 16,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Shea Lacey",
+      "pos": "RW",
+      "alt": [
+        "AM",
+        "LW"
+      ],
+      "dob": "2007-04-14",
+      "age": 19,
+      "nat": "ENG",
+      "ovr": 68,
+      "pot": 82,
+      "num": 31,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Matheus Cunha",
+      "pos": "ST",
+      "alt": [
+        "AM",
+        "LW"
+      ],
+      "dob": "1999-05-27",
+      "age": 27,
+      "nat": "BRA",
+      "ovr": 82,
+      "pot": 83,
+      "num": 10,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Benjamin Šeško",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2003-05-31",
+      "age": 23,
+      "nat": "SVN",
+      "ovr": 79,
+      "pot": 86,
+      "num": 30,
+      "inj": 4,
+      "loan": false,
+      "note": "Shin injury recurrence, likely out until Jan 2027"
+    },
+    {
+      "name": "Joshua Zirkzee",
+      "pos": "ST",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2001-05-22",
+      "age": 25,
+      "nat": "NED",
+      "ovr": 74,
+      "pot": 75,
+      "num": 11,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    }
+  ]
+}

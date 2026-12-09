@@ -1,0 +1,497 @@
+{
+  "club": "Liverpool",
+  "slug": "liverpool",
+  "short": "LIV",
+  "stadium": "Anfield",
+  "capacity": 61276,
+  "colours": [
+    "#C8102E",
+    "#F6EB61"
+  ],
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season",
+    "https://en.wikipedia.org/wiki/Liverpool_F.C.",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+    "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/will-gravenberch-make-it-liverpool-injury-suspension-list-vs-chelsea_610373.html",
+    "https://www.si.com/soccer/chelsea-vs-liverpool-player-ratings-12-5-26",
+    "https://www.aljazeera.com/sports/2026/8/31/liverpool-sign-bradley-barcola-from-paris-saint-germain",
+    "https://en.wikipedia.org/wiki/V%C3%ADctor_Mu%C3%B1oz_(footballer,_born_2003)"
+  ],
+  "players": [
+    {
+      "name": "Alisson",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1992-10-02",
+      "age": 34,
+      "nat": "BRA",
+      "ovr": 85,
+      "pot": 85,
+      "num": 1,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Giorgi Mamardashvili",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2000-09-29",
+      "age": 26,
+      "nat": "GEO",
+      "ovr": 81,
+      "pot": 83,
+      "num": 25,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Vítězslav Jaroš",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2001-07-23",
+      "age": 25,
+      "nat": "CZE",
+      "ovr": 69,
+      "pot": 71,
+      "num": 56,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Freddie Woodman",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1997-03-04",
+      "age": 29,
+      "nat": "ENG",
+      "ovr": 67,
+      "pot": 67,
+      "num": 28,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Harvey Davies",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2003-09-03",
+      "age": 23,
+      "nat": "ENG",
+      "ovr": 61,
+      "pot": 65,
+      "num": 95,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Virgil van Dijk",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1991-07-08",
+      "age": 35,
+      "nat": "NED",
+      "ovr": 84,
+      "pot": 84,
+      "num": 4,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ronald Araújo",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "1999-03-07",
+      "age": 27,
+      "nat": "URU",
+      "ovr": 83,
+      "pot": 84,
+      "num": 33,
+      "inj": 0,
+      "loan": true,
+      "note": "On loan from Barcelona (Aug 2026) to Jun 2027, option to buy about GBP 47m"
+    },
+    {
+      "name": "Jérémy Jacquet",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2005-07-13",
+      "age": 21,
+      "nat": "FRA",
+      "ovr": 81,
+      "pot": 87,
+      "num": 5,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Rennes, about GBP 55m"
+    },
+    {
+      "name": "Joe Gomez",
+      "pos": "CB",
+      "alt": [
+        "RB",
+        "LB"
+      ],
+      "dob": "1997-05-23",
+      "age": 29,
+      "nat": "ENG",
+      "ovr": 78,
+      "pot": 78,
+      "num": 2,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Giovanni Leoni",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2006-12-21",
+      "age": 19,
+      "nat": "ITA",
+      "ovr": 71,
+      "pot": 86,
+      "num": 15,
+      "inj": 4,
+      "loan": false,
+      "note": "Knee injury, expected back early Jan 2027"
+    },
+    {
+      "name": "Jeremie Frimpong",
+      "pos": "RB",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2000-12-10",
+      "age": 25,
+      "nat": "NED",
+      "ovr": 81,
+      "pot": 82,
+      "num": 30,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Conor Bradley",
+      "pos": "RB",
+      "alt": [],
+      "dob": "2003-07-09",
+      "age": 23,
+      "nat": "NIR",
+      "ovr": 78,
+      "pot": 83,
+      "num": 12,
+      "inj": 3,
+      "loan": false,
+      "note": "Knee injury, expected back late Dec 2026 or early Jan 2027"
+    },
+    {
+      "name": "Milos Kerkez",
+      "pos": "LB",
+      "alt": [],
+      "dob": "2003-11-07",
+      "age": 23,
+      "nat": "HUN",
+      "ovr": 80,
+      "pot": 84,
+      "num": 6,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Kostas Tsimikas",
+      "pos": "LB",
+      "alt": [],
+      "dob": "1996-05-12",
+      "age": 30,
+      "nat": "GRE",
+      "ovr": 75,
+      "pot": 75,
+      "num": 21,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Luke Chambers",
+      "pos": "LB",
+      "alt": [
+        "CB"
+      ],
+      "dob": "2004-06-24",
+      "age": 22,
+      "nat": "ENG",
+      "ovr": 68,
+      "pot": 75,
+      "num": 44,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ryan Gravenberch",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2002-05-16",
+      "age": 24,
+      "nat": "NED",
+      "ovr": 85,
+      "pot": 87,
+      "num": 38,
+      "inj": 0,
+      "loan": false,
+      "note": "Heel problem, short-term doubt in early Dec 2026"
+    },
+    {
+      "name": "Wataru Endo",
+      "pos": "DM",
+      "alt": [
+        "CB"
+      ],
+      "dob": "1993-02-09",
+      "age": 33,
+      "nat": "JPN",
+      "ovr": 73,
+      "pot": 73,
+      "num": 3,
+      "inj": 0,
+      "loan": false,
+      "note": "No appearances in 2026/27 to early Dec"
+    },
+    {
+      "name": "Alexis Mac Allister",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "1998-12-24",
+      "age": 27,
+      "nat": "ARG",
+      "ovr": 85,
+      "pot": 85,
+      "num": 10,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Dominik Szoboszlai",
+      "pos": "CM",
+      "alt": [
+        "AM",
+        "RB"
+      ],
+      "dob": "2000-10-25",
+      "age": 26,
+      "nat": "HUN",
+      "ovr": 85,
+      "pot": 86,
+      "num": 8,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Trey Nyoni",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "2007-06-30",
+      "age": 19,
+      "nat": "ENG",
+      "ovr": 75,
+      "pot": 87,
+      "num": 42,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "James McConnell",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "2004-09-13",
+      "age": 22,
+      "nat": "ENG",
+      "ovr": 69,
+      "pot": 75,
+      "num": 53,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Florian Wirtz",
+      "pos": "AM",
+      "alt": [
+        "LW",
+        "CM"
+      ],
+      "dob": "2003-05-03",
+      "age": 23,
+      "nat": "GER",
+      "ovr": 86,
+      "pot": 90,
+      "num": 7,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Bradley Barcola",
+      "pos": "LW",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2002-09-02",
+      "age": 24,
+      "nat": "FRA",
+      "ovr": 84,
+      "pot": 86,
+      "num": 29,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Paris Saint-Germain, GBP 106m rising to 123m"
+    },
+    {
+      "name": "Cody Gakpo",
+      "pos": "LW",
+      "alt": [
+        "ST",
+        "RW"
+      ],
+      "dob": "1999-05-07",
+      "age": 27,
+      "nat": "NED",
+      "ovr": 83,
+      "pot": 83,
+      "num": 18,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Rio Ngumoha",
+      "pos": "LW",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2008-08-29",
+      "age": 18,
+      "nat": "ENG",
+      "ovr": 73,
+      "pot": 87,
+      "num": 73,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Víctor Muñoz",
+      "pos": "RW",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2003-07-13",
+      "age": 23,
+      "nat": "ESP",
+      "ovr": 79,
+      "pot": 84,
+      "num": 23,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Osasuna, about GBP 34.5m"
+    },
+    {
+      "name": "Federico Chiesa",
+      "pos": "RW",
+      "alt": [
+        "LW",
+        "ST"
+      ],
+      "dob": "1997-10-25",
+      "age": 29,
+      "nat": "ITA",
+      "ovr": 76,
+      "pot": 76,
+      "num": 14,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Alexander Isak",
+      "pos": "ST",
+      "alt": [],
+      "dob": "1999-09-21",
+      "age": 27,
+      "nat": "SWE",
+      "ovr": 87,
+      "pot": 87,
+      "num": 9,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Hugo Ekitike",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2002-06-20",
+      "age": 24,
+      "nat": "FRA",
+      "ovr": 84,
+      "pot": 86,
+      "num": 22,
+      "inj": 4,
+      "loan": false,
+      "note": "Achilles injury, target return early Jan 2027"
+    },
+    {
+      "name": "Lewis Koumas",
+      "pos": "ST",
+      "alt": [
+        "RW",
+        "LW"
+      ],
+      "dob": "2005-09-19",
+      "age": 21,
+      "nat": "WAL",
+      "ovr": 71,
+      "pot": 79,
+      "num": 67,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Jayden Danns",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2006-01-16",
+      "age": 20,
+      "nat": "ENG",
+      "ovr": 65,
+      "pot": 76,
+      "num": 76,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    }
+  ]
+}

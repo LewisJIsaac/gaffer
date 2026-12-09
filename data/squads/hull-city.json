@@ -1,0 +1,520 @@
+{
+  "club": "Hull City",
+  "slug": "hull-city",
+  "short": "HUL",
+  "stadium": "MKM Stadium",
+  "capacity": 24983,
+  "colours": [
+    "#F5A12D",
+    "#000000"
+  ],
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Hull_City_A.F.C._season",
+    "https://en.wikipedia.org/wiki/Hull_City_A.F.C.#Players",
+    "https://www.espn.com/soccer/team/squad/_/id/306/hull-city",
+    "https://www.sportsgambler.com/injuries/football/england-premier-league/",
+    "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
+    "https://www.sportsmole.co.uk/football/bournemouth/injury-news/news/problems-16-players-could-miss-bournemouth-vs-hull-match_610525.html"
+  ],
+  "players": [
+    {
+      "name": "Konstantinos Tzolakis",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2002-11-08",
+      "age": 24,
+      "nat": "GRE",
+      "ovr": 77,
+      "pot": 79,
+      "num": 19,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Olympiacos, about GBP 20m"
+    },
+    {
+      "name": "Jack Butland",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1993-03-10",
+      "age": 33,
+      "nat": "ENG",
+      "ovr": 71,
+      "pot": 71,
+      "num": 1,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Rangers, about GBP 3m"
+    },
+    {
+      "name": "Dillon Phillips",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1995-06-11",
+      "age": 31,
+      "nat": "ENG",
+      "ovr": 66,
+      "pot": 66,
+      "num": 12,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Brooke Norton-Cuffy",
+      "pos": "RB",
+      "alt": [],
+      "dob": "2004-01-12",
+      "age": 22,
+      "nat": "ENG",
+      "ovr": 73,
+      "pot": 78,
+      "num": 18,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Sep 2026 from Genoa, about GBP 12m"
+    },
+    {
+      "name": "Lewie Coyle",
+      "pos": "RB",
+      "alt": [
+        "CB"
+      ],
+      "dob": "1995-10-15",
+      "age": 31,
+      "nat": "ENG",
+      "ovr": 71,
+      "pot": 71,
+      "num": 2,
+      "inj": 0,
+      "loan": false,
+      "note": "Captain"
+    },
+    {
+      "name": "Nobel Mendy",
+      "pos": "CB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "2004-08-16",
+      "age": 22,
+      "nat": "SEN",
+      "ovr": 75,
+      "pot": 81,
+      "num": 32,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Rayo Vallecano, about GBP 22m"
+    },
+    {
+      "name": "Semi Ajayi",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1993-11-09",
+      "age": 33,
+      "nat": "NGA",
+      "ovr": 74,
+      "pot": 74,
+      "num": 6,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "John Egan",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1992-10-20",
+      "age": 34,
+      "nat": "IRL",
+      "ovr": 72,
+      "pot": 72,
+      "num": 15,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Charlie Hughes",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2003-10-16",
+      "age": 23,
+      "nat": "ENG",
+      "ovr": 71,
+      "pot": 77,
+      "num": 4,
+      "inj": 0,
+      "loan": false,
+      "note": "Back in contention after a long injury, no appearances yet in 2026/27"
+    },
+    {
+      "name": "Lucas Herrington",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2007-09-05",
+      "age": 19,
+      "nat": "AUS",
+      "ovr": 70,
+      "pot": 82,
+      "num": 22,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Colorado Rapids, about GBP 17m"
+    },
+    {
+      "name": "Paddy McNair",
+      "pos": "CB",
+      "alt": [
+        "DM",
+        "RB"
+      ],
+      "dob": "1995-04-27",
+      "age": 31,
+      "nat": "NIR",
+      "ovr": 69,
+      "pot": 69,
+      "num": 17,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ryan Giles",
+      "pos": "LB",
+      "alt": [],
+      "dob": "2000-01-26",
+      "age": 26,
+      "nat": "ENG",
+      "ovr": 72,
+      "pot": 73,
+      "num": 3,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Elliot Stroud",
+      "pos": "LB",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2002-06-22",
+      "age": 24,
+      "nat": "SWE",
+      "ovr": 71,
+      "pot": 73,
+      "num": 21,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Mjallby, about GBP 3.5m; calf problem early Dec 2026, scan pending"
+    },
+    {
+      "name": "Matt Targett",
+      "pos": "LB",
+      "alt": [],
+      "dob": "1995-09-18",
+      "age": 31,
+      "nat": "ENG",
+      "ovr": 69,
+      "pot": 69,
+      "num": 23,
+      "inj": 4,
+      "loan": false,
+      "note": "Joined Jul 2026 on a free from Newcastle United"
+    },
+    {
+      "name": "Lucas Gourna-Douath",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2003-08-05",
+      "age": 23,
+      "nat": "FRA",
+      "ovr": 73,
+      "pot": 78,
+      "num": 29,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from RB Salzburg, about GBP 3m"
+    },
+    {
+      "name": "Tim Iroegbunam",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2003-06-30",
+      "age": 23,
+      "nat": "ENG",
+      "ovr": 72,
+      "pot": 78,
+      "num": 42,
+      "inj": 11,
+      "loan": false,
+      "note": "Joined Sep 2026 from Everton, about GBP 13m plus add-ons; hamstring surgery"
+    },
+    {
+      "name": "Eliot Matazo",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2002-02-15",
+      "age": 24,
+      "nat": "BEL",
+      "ovr": 69,
+      "pot": 71,
+      "num": 8,
+      "inj": 10,
+      "loan": false,
+      "note": "ACL injury, expected back Feb 2027"
+    },
+    {
+      "name": "Óscar Zambrano",
+      "pos": "DM",
+      "alt": [],
+      "dob": "2004-04-20",
+      "age": 22,
+      "nat": "ECU",
+      "ovr": 67,
+      "pot": 74,
+      "num": 20,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Maribor, about GBP 3.5m"
+    },
+    {
+      "name": "Hidemasa Morita",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "1995-05-10",
+      "age": 31,
+      "nat": "JPN",
+      "ovr": 74,
+      "pot": 74,
+      "num": 5,
+      "inj": 3,
+      "loan": false,
+      "note": "Joined Jul 2026 on a free from Sporting CP"
+    },
+    {
+      "name": "Regan Slater",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "1999-09-11",
+      "age": 27,
+      "nat": "ENG",
+      "ovr": 72,
+      "pot": 72,
+      "num": 27,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Christos Mouzakitis",
+      "pos": "CM",
+      "alt": [],
+      "dob": "2006-12-25",
+      "age": 19,
+      "nat": "GRE",
+      "ovr": 70,
+      "pot": 83,
+      "num": 36,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Sep 2026 from Olympiacos, about GBP 12.9m"
+    },
+    {
+      "name": "Jens Hjertø-Dahl",
+      "pos": "CM",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2005-10-31",
+      "age": 21,
+      "nat": "NOR",
+      "ovr": 68,
+      "pot": 77,
+      "num": 14,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Tromso, about GBP 8m"
+    },
+    {
+      "name": "Matt Crooks",
+      "pos": "CM",
+      "alt": [
+        "AM",
+        "ST"
+      ],
+      "dob": "1994-01-20",
+      "age": 32,
+      "nat": "ENG",
+      "ovr": 69,
+      "pot": 69,
+      "num": 25,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Darko Gyabi",
+      "pos": "CM",
+      "alt": [],
+      "dob": "2004-02-18",
+      "age": 22,
+      "nat": "ENG",
+      "ovr": 65,
+      "pot": 71,
+      "num": 24,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Joe Gelhardt",
+      "pos": "AM",
+      "alt": [
+        "ST"
+      ],
+      "dob": "2002-05-04",
+      "age": 24,
+      "nat": "ENG",
+      "ovr": 70,
+      "pot": 72,
+      "num": 11,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Leeds United, about GBP 6.5m"
+    },
+    {
+      "name": "Abdülkadir Ömür",
+      "pos": "AM",
+      "alt": [
+        "RW"
+      ],
+      "dob": "1999-06-25",
+      "age": 27,
+      "nat": "TUR",
+      "ovr": 69,
+      "pot": 70,
+      "num": 33,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Kieran Dowell",
+      "pos": "AM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1997-10-10",
+      "age": 29,
+      "nat": "ENG",
+      "ovr": 66,
+      "pot": 66,
+      "num": 26,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Mohamed Belloumi",
+      "pos": "RW",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2002-06-01",
+      "age": 24,
+      "nat": "ALG",
+      "ovr": 75,
+      "pot": 77,
+      "num": 10,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Mohamed-Ali Cho",
+      "pos": "RW",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2004-01-19",
+      "age": 22,
+      "nat": "FRA",
+      "ovr": 72,
+      "pot": 78,
+      "num": 50,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Nice, about GBP 13m"
+    },
+    {
+      "name": "Sorba Thomas",
+      "pos": "LW",
+      "alt": [
+        "RW"
+      ],
+      "dob": "1999-01-25",
+      "age": 27,
+      "nat": "WAL",
+      "ovr": 71,
+      "pot": 72,
+      "num": 7,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Sep 2026 from Stoke City, about GBP 7.5m plus add-ons"
+    },
+    {
+      "name": "Oli McBurnie",
+      "pos": "ST",
+      "alt": [],
+      "dob": "1996-06-04",
+      "age": 30,
+      "nat": "SCO",
+      "ovr": 75,
+      "pot": 75,
+      "num": 9,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ilyas Ansah",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2004-11-08",
+      "age": 22,
+      "nat": "GER",
+      "ovr": 70,
+      "pot": 78,
+      "num": 28,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Sep 2026 from Union Berlin, about GBP 14.5m plus add-ons"
+    },
+    {
+      "name": "Robinio Vaz",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2007-02-17",
+      "age": 19,
+      "nat": "FRA",
+      "ovr": 67,
+      "pot": 80,
+      "num": 47,
+      "inj": 0,
+      "loan": true,
+      "note": "Season-long loan from Roma with option to buy; training alone amid uncertainty over his future (Dec 2026)"
+    }
+  ]
+}

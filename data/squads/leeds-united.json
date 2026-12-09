@@ -1,0 +1,412 @@
+{
+  "club": "Leeds United",
+  "slug": "leeds-united",
+  "short": "LEE",
+  "stadium": "Elland Road",
+  "capacity": 37633,
+  "colours": [
+    "#FFFFFF",
+    "#1D428A"
+  ],
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Leeds_United_F.C._season",
+    "https://en.wikipedia.org/wiki/Leeds_United_F.C.",
+    "https://www.fotmob.com/teams/8463/squad/leeds-united",
+    "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-blow-gudmundsson-uncertainty-predicted-leeds-lineup-vs-ipswich_610391.html",
+    "https://www.sportsmole.co.uk/football/leeds-united/injury-news/injuries-and-suspensions/any-fresh-concerns-for-farke-leeds-injury-suspension-list-vs-ipswich_610319.html",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League"
+  ],
+  "players": [
+    {
+      "name": "James Trafford",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2002-10-10",
+      "age": 24,
+      "nat": "ENG",
+      "ovr": 80,
+      "pot": 82,
+      "num": 1,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Manchester City, about GBP 45m"
+    },
+    {
+      "name": "Michael Zetterer",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1995-07-12",
+      "age": 31,
+      "nat": "GER",
+      "ovr": 72,
+      "pot": 72,
+      "num": 16,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Eintracht Frankfurt, fee undisclosed"
+    },
+    {
+      "name": "Alex Cairns",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1993-01-04",
+      "age": 33,
+      "nat": "ENG",
+      "ovr": 62,
+      "pot": 62,
+      "num": 21,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Jayden Bogle",
+      "pos": "RB",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2000-07-27",
+      "age": 26,
+      "nat": "ENG",
+      "ovr": 78,
+      "pot": 79,
+      "num": 2,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "James Justin",
+      "pos": "RB",
+      "alt": [
+        "CB",
+        "LB"
+      ],
+      "dob": "1998-02-23",
+      "age": 28,
+      "nat": "ENG",
+      "ovr": 77,
+      "pot": 77,
+      "num": 24,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Joe Rodon",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1997-10-22",
+      "age": 29,
+      "nat": "WAL",
+      "ovr": 78,
+      "pot": 78,
+      "num": 6,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Jaka Bijol",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1999-02-05",
+      "age": 27,
+      "nat": "SVN",
+      "ovr": 77,
+      "pot": 78,
+      "num": 15,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Nico Elvedi",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "1996-09-30",
+      "age": 30,
+      "nat": "SUI",
+      "ovr": 78,
+      "pot": 78,
+      "num": 30,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Borussia Mönchengladbach, about GBP 8.5m"
+    },
+    {
+      "name": "Tarik Muharemović",
+      "pos": "CB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "2003-02-28",
+      "age": 23,
+      "nat": "BIH",
+      "ovr": 78,
+      "pot": 83,
+      "num": 5,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Sassuolo, about GBP 34m"
+    },
+    {
+      "name": "Gabriel Gudmundsson",
+      "pos": "LB",
+      "alt": [
+        "LW"
+      ],
+      "dob": "1999-04-29",
+      "age": 27,
+      "nat": "SWE",
+      "ovr": 77,
+      "pot": 78,
+      "num": 3,
+      "inj": 0,
+      "loan": false,
+      "note": "Back problem, short-term doubt"
+    },
+    {
+      "name": "Melvin Bard",
+      "pos": "LB",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2000-11-06",
+      "age": 26,
+      "nat": "FRA",
+      "ovr": 76,
+      "pot": 77,
+      "num": 26,
+      "inj": 0,
+      "loan": true,
+      "note": "Season-long loan from Nice, Sep 2026"
+    },
+    {
+      "name": "Jayden Lienou",
+      "pos": "LB",
+      "alt": [],
+      "dob": "2008-04-08",
+      "age": 18,
+      "nat": "WAL",
+      "ovr": 61,
+      "pot": 75,
+      "num": 65,
+      "inj": 0,
+      "loan": false,
+      "note": "Academy left-back with a senior Wales call-up; no first-team debut yet"
+    },
+    {
+      "name": "Ethan Ampadu",
+      "pos": "DM",
+      "alt": [
+        "CB",
+        "CM"
+      ],
+      "dob": "2000-09-14",
+      "age": 26,
+      "nat": "WAL",
+      "ovr": 79,
+      "pot": 80,
+      "num": 4,
+      "inj": 0,
+      "loan": false,
+      "note": "Captain"
+    },
+    {
+      "name": "Ao Tanaka",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "1998-09-10",
+      "age": 28,
+      "nat": "JPN",
+      "ovr": 78,
+      "pot": 78,
+      "num": 22,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ilia Gruev",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2000-05-06",
+      "age": 26,
+      "nat": "BUL",
+      "ovr": 74,
+      "pot": 75,
+      "num": 44,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Anton Stach",
+      "pos": "CM",
+      "alt": [
+        "DM",
+        "AM"
+      ],
+      "dob": "1998-11-15",
+      "age": 28,
+      "nat": "GER",
+      "ovr": 79,
+      "pot": 79,
+      "num": 18,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Sean Longstaff",
+      "pos": "CM",
+      "alt": [
+        "AM",
+        "DM"
+      ],
+      "dob": "1997-10-30",
+      "age": 29,
+      "nat": "ENG",
+      "ovr": 76,
+      "pot": 76,
+      "num": 8,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Brenden Aaronson",
+      "pos": "AM",
+      "alt": [
+        "RW",
+        "LW"
+      ],
+      "dob": "2000-10-22",
+      "age": 26,
+      "nat": "USA",
+      "ovr": 77,
+      "pot": 78,
+      "num": 11,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Noah Okafor",
+      "pos": "LW",
+      "alt": [
+        "ST",
+        "AM"
+      ],
+      "dob": "2000-05-24",
+      "age": 26,
+      "nat": "SUI",
+      "ovr": 79,
+      "pot": 80,
+      "num": 19,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Harry Wilson",
+      "pos": "RW",
+      "alt": [
+        "AM"
+      ],
+      "dob": "1997-03-22",
+      "age": 29,
+      "nat": "WAL",
+      "ovr": 78,
+      "pot": 78,
+      "num": 10,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 on a free from Fulham"
+    },
+    {
+      "name": "Daniel James",
+      "pos": "RW",
+      "alt": [
+        "LW"
+      ],
+      "dob": "1997-11-10",
+      "age": 29,
+      "nat": "WAL",
+      "ovr": 76,
+      "pot": 76,
+      "num": 7,
+      "inj": 3,
+      "loan": false,
+      "note": "Hamstring injury, return expected late Dec 2026"
+    },
+    {
+      "name": "Jean-Mattéo Bahoya",
+      "pos": "LW",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2005-05-07",
+      "age": 21,
+      "nat": "FRA",
+      "ovr": 73,
+      "pot": 81,
+      "num": 23,
+      "inj": 0,
+      "loan": true,
+      "note": "Season-long loan from Eintracht Frankfurt, Sep 2026"
+    },
+    {
+      "name": "Dominic Calvert-Lewin",
+      "pos": "ST",
+      "alt": [],
+      "dob": "1997-03-16",
+      "age": 29,
+      "nat": "ENG",
+      "ovr": 82,
+      "pot": 82,
+      "num": 9,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Lukas Nmecha",
+      "pos": "ST",
+      "alt": [],
+      "dob": "1998-12-14",
+      "age": 27,
+      "nat": "GER",
+      "ovr": 74,
+      "pot": 75,
+      "num": 14,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Mateo Joseph",
+      "pos": "ST",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2003-10-19",
+      "age": 23,
+      "nat": "ESP",
+      "ovr": 70,
+      "pot": 75,
+      "num": null,
+      "inj": 4,
+      "loan": false,
+      "note": "Knee injury from 2025-26 loan at Mallorca, return around early Jan 2027; not in registered squad list"
+    }
+  ]
+}

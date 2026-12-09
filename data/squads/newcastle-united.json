@@ -1,0 +1,418 @@
+{
+  "club": "Newcastle United",
+  "slug": "newcastle-united",
+  "short": "NEW",
+  "stadium": "St James' Park",
+  "capacity": 52729,
+  "colours": [
+    "#241F20",
+    "#FFFFFF"
+  ],
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Newcastle_United_F.C._season",
+    "https://en.wikipedia.org/wiki/Newcastle_United_F.C.",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+    "https://www.sportsmole.co.uk/football/newcastle-united/injury-news/team-news/newcastle-vs-sunderland-injury-suspension-list-predicted-xis_610531.html",
+    "https://www.sportsmole.co.uk/football/newcastle-united/injury-news/team-news/newcastle-vs-man-utd-injury-suspension-list-predicted-xis_610178.html",
+    "https://www.rotowire.com/soccer/player/valentino-livramento-34683",
+    "https://www.rotowire.com/soccer/player/ewen-jaouen-43477",
+    "https://www.vavel.com/en/football/2026/12/03/premier-league/1281928-harvey-barnes-keeps-scoring-as-magpies-building-momentum.html"
+  ],
+  "players": [
+    {
+      "name": "Nick Pope",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1992-04-19",
+      "age": 34,
+      "nat": "ENG",
+      "ovr": 77,
+      "pot": 77,
+      "num": 1,
+      "inj": 0,
+      "loan": false,
+      "note": "Backup to Hornicek; no appearances in 2026/27, contract ends Jun 2027"
+    },
+    {
+      "name": "Lukáš Horníček",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2002-07-13",
+      "age": 24,
+      "nat": "CZE",
+      "ovr": 78,
+      "pot": 80,
+      "num": 21,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Braga, about GBP 25.7m; first choice"
+    },
+    {
+      "name": "Ewen Jaouen",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2005-12-29",
+      "age": 20,
+      "nat": "FRA",
+      "ovr": 68,
+      "pot": 82,
+      "num": 24,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jun 2026 from Reims, about GBP 18.5m; hamstring surgery (Oct 2026), expected back late Dec"
+    },
+    {
+      "name": "Mark Gillespie",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1992-03-27",
+      "age": 34,
+      "nat": "ENG",
+      "ovr": 60,
+      "pot": 60,
+      "num": 29,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Tino Livramento",
+      "pos": "RB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "2002-11-12",
+      "age": 24,
+      "nat": "ENG",
+      "ovr": 78,
+      "pot": 80,
+      "num": 2,
+      "inj": 0,
+      "loan": false,
+      "note": "Hamstring knock on 6 Dec, short-term doubt"
+    },
+    {
+      "name": "Lewis Hall",
+      "pos": "LB",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2004-09-08",
+      "age": 22,
+      "nat": "ENG",
+      "ovr": 81,
+      "pot": 86,
+      "num": 3,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Sven Botman",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2000-01-12",
+      "age": 26,
+      "nat": "NED",
+      "ovr": 78,
+      "pot": 80,
+      "num": 4,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Fabian Schär",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1991-12-20",
+      "age": 34,
+      "nat": "SUI",
+      "ovr": 74,
+      "pot": 74,
+      "num": 5,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Malick Thiaw",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "2001-08-08",
+      "age": 25,
+      "nat": "GER",
+      "ovr": 80,
+      "pot": 81,
+      "num": 12,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Dan Burn",
+      "pos": "CB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "1992-05-09",
+      "age": 34,
+      "nat": "ENG",
+      "ovr": 76,
+      "pot": 76,
+      "num": 33,
+      "inj": 0,
+      "loan": false,
+      "note": "Club captain"
+    },
+    {
+      "name": "Amar Dedić",
+      "pos": "RB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "2002-08-18",
+      "age": 24,
+      "nat": "BIH",
+      "ovr": 78,
+      "pot": 80,
+      "num": 37,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Benfica, about GBP 30.7m"
+    },
+    {
+      "name": "Nico González",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2002-01-03",
+      "age": 24,
+      "nat": "ESP",
+      "ovr": 79,
+      "pot": 81,
+      "num": 6,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Manchester City, about GBP 47m"
+    },
+    {
+      "name": "Joelinton",
+      "pos": "CM",
+      "alt": [
+        "LW",
+        "ST"
+      ],
+      "dob": "1996-08-16",
+      "age": 30,
+      "nat": "BRA",
+      "ovr": 78,
+      "pot": 78,
+      "num": 7,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Aladji Bamba",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2006-07-14",
+      "age": 20,
+      "nat": "FRA",
+      "ovr": 72,
+      "pot": 84,
+      "num": 8,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Monaco, about GBP 30m"
+    },
+    {
+      "name": "Sean Steur",
+      "pos": "CM",
+      "alt": [
+        "DM",
+        "AM"
+      ],
+      "dob": "2008-01-11",
+      "age": 18,
+      "nat": "NED",
+      "ovr": 72,
+      "pot": 87,
+      "num": 14,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Ajax, about GBP 19.6m"
+    },
+    {
+      "name": "Jacob Murphy",
+      "pos": "RW",
+      "alt": [
+        "LW"
+      ],
+      "dob": "1995-02-24",
+      "age": 31,
+      "nat": "ENG",
+      "ovr": 76,
+      "pot": 76,
+      "num": 23,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Joe Willock",
+      "pos": "CM",
+      "alt": [
+        "AM"
+      ],
+      "dob": "1999-08-20",
+      "age": 27,
+      "nat": "ENG",
+      "ovr": 77,
+      "pot": 78,
+      "num": 28,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Jacob Ramsey",
+      "pos": "CM",
+      "alt": [
+        "AM",
+        "LW"
+      ],
+      "dob": "2001-05-28",
+      "age": 25,
+      "nat": "ENG",
+      "ovr": 76,
+      "pot": 78,
+      "num": 41,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Lewis Miley",
+      "pos": "CM",
+      "alt": [
+        "DM",
+        "RB"
+      ],
+      "dob": "2006-05-01",
+      "age": 20,
+      "nat": "ENG",
+      "ovr": 76,
+      "pot": 85,
+      "num": 67,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Yoane Wissa",
+      "pos": "ST",
+      "alt": [
+        "LW",
+        "AM"
+      ],
+      "dob": "1996-09-03",
+      "age": 30,
+      "nat": "COD",
+      "ovr": 78,
+      "pot": 78,
+      "num": 9,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "William Osula",
+      "pos": "ST",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2003-08-04",
+      "age": 23,
+      "nat": "DEN",
+      "ovr": 75,
+      "pot": 80,
+      "num": 10,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Harvey Barnes",
+      "pos": "LW",
+      "alt": [
+        "RW"
+      ],
+      "dob": "1997-12-09",
+      "age": 28,
+      "nat": "ENG",
+      "ovr": 81,
+      "pot": 81,
+      "num": 11,
+      "inj": 0,
+      "loan": false,
+      "note": "Top scorer, 8 goals in all competitions"
+    },
+    {
+      "name": "Bazoumana Touré",
+      "pos": "LW",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2006-03-02",
+      "age": 20,
+      "nat": "CIV",
+      "ovr": 74,
+      "pot": 85,
+      "num": 17,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Hoffenheim, about GBP 42.8m"
+    },
+    {
+      "name": "Anthony Elanga",
+      "pos": "RW",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2002-04-27",
+      "age": 24,
+      "nat": "SWE",
+      "ovr": 79,
+      "pot": 80,
+      "num": 19,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Matias Fernandez-Pardo",
+      "pos": "ST",
+      "alt": [
+        "AM",
+        "LW"
+      ],
+      "dob": "2005-02-03",
+      "age": 21,
+      "nat": "BEL",
+      "ovr": 75,
+      "pot": 84,
+      "num": 20,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Sep 2026 from Lille, about GBP 51m"
+    }
+  ]
+}

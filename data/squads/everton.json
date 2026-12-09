@@ -1,0 +1,344 @@
+{
+  "club": "Everton",
+  "slug": "everton",
+  "short": "EVE",
+  "stadium": "Hill Dickinson Stadium",
+  "capacity": 52769,
+  "colours": [
+    "#003399",
+    "#FFFFFF"
+  ],
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Everton_F.C._season",
+    "https://en.wikipedia.org/wiki/Everton_F.C.",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+    "https://readeverton.com/moyes-reveals-everton-midfielder-requires-second-specialist-opinion/",
+    "https://www.toffeeweb.com/season/26-27/news/christian-norgaard-is-suffereing-from-an-achilles-injury/"
+  ],
+  "players": [
+    {
+      "name": "Jordan Pickford",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1994-03-07",
+      "age": 32,
+      "nat": "ENG",
+      "ovr": 82,
+      "pot": 82,
+      "num": 1,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Mark Travers",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1999-05-18",
+      "age": 27,
+      "nat": "IRL",
+      "ovr": 72,
+      "pot": 73,
+      "num": 12,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Tom King",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1995-03-09",
+      "age": 31,
+      "nat": "WAL",
+      "ovr": 62,
+      "pot": 62,
+      "num": 31,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Jarrad Branthwaite",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2002-06-27",
+      "age": 24,
+      "nat": "ENG",
+      "ovr": 79,
+      "pot": 81,
+      "num": 4,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "James Tarkowski",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1992-11-19",
+      "age": 34,
+      "nat": "ENG",
+      "ovr": 76,
+      "pot": 76,
+      "num": 6,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Jake O'Brien",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "2001-05-15",
+      "age": 25,
+      "nat": "IRL",
+      "ovr": 77,
+      "pot": 79,
+      "num": 15,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Michael Keane",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1993-01-11",
+      "age": 33,
+      "nat": "ENG",
+      "ovr": 74,
+      "pot": 74,
+      "num": 5,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ainsley Maitland-Niles",
+      "pos": "RB",
+      "alt": [
+        "DM",
+        "CM"
+      ],
+      "dob": "1997-08-29",
+      "age": 29,
+      "nat": "ENG",
+      "ovr": 73,
+      "pot": 73,
+      "num": 2,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Sep 2026 from Lyon, about GBP 4.2m"
+    },
+    {
+      "name": "Vitalii Mykolenko",
+      "pos": "LB",
+      "alt": [],
+      "dob": "1999-05-29",
+      "age": 27,
+      "nat": "UKR",
+      "ovr": 76,
+      "pot": 77,
+      "num": 16,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Hayden Hackney",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2002-06-26",
+      "age": 24,
+      "nat": "ENG",
+      "ovr": 76,
+      "pot": 78,
+      "num": 30,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Middlesbrough, about GBP 16.5m"
+    },
+    {
+      "name": "Christian Nørgaard",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1994-03-10",
+      "age": 32,
+      "nat": "DEN",
+      "ovr": 75,
+      "pot": 75,
+      "num": 23,
+      "inj": 6,
+      "loan": false,
+      "note": "Joined Aug 2026 from Arsenal, about GBP 7m. Achilles injury, awaiting specialist opinion, no return date"
+    },
+    {
+      "name": "Kiernan Dewsbury-Hall",
+      "pos": "CM",
+      "alt": [
+        "AM"
+      ],
+      "dob": "1998-09-06",
+      "age": 28,
+      "nat": "ENG",
+      "ovr": 79,
+      "pot": 79,
+      "num": 8,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "James Garner",
+      "pos": "CM",
+      "alt": [
+        "DM",
+        "RB"
+      ],
+      "dob": "2001-03-13",
+      "age": 25,
+      "nat": "ENG",
+      "ovr": 78,
+      "pot": 79,
+      "num": 37,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Merlin Röhl",
+      "pos": "CM",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2002-07-05",
+      "age": 24,
+      "nat": "GER",
+      "ovr": 74,
+      "pot": 76,
+      "num": 34,
+      "inj": 0,
+      "loan": false,
+      "note": "Made permanent Jul 2026 from SC Freiburg after loan, about GBP 17m"
+    },
+    {
+      "name": "Harrison Armstrong",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "2007-01-19",
+      "age": 19,
+      "nat": "ENG",
+      "ovr": 72,
+      "pot": 82,
+      "num": 45,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Charly Alcaraz",
+      "pos": "AM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2002-11-30",
+      "age": 24,
+      "nat": "ARG",
+      "ovr": 76,
+      "pot": 78,
+      "num": 24,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Jack Grealish",
+      "pos": "LW",
+      "alt": [
+        "AM"
+      ],
+      "dob": "1995-09-10",
+      "age": 31,
+      "nat": "ENG",
+      "ovr": 78,
+      "pot": 78,
+      "num": 10,
+      "inj": 0,
+      "loan": true,
+      "note": "On loan from Manchester City (Sep 2026) to end of season"
+    },
+    {
+      "name": "Brennan Johnson",
+      "pos": "RW",
+      "alt": [
+        "LW",
+        "ST"
+      ],
+      "dob": "2001-05-23",
+      "age": 25,
+      "nat": "WAL",
+      "ovr": 77,
+      "pot": 78,
+      "num": 22,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Crystal Palace in swap deal for Dwight McNeil"
+    },
+    {
+      "name": "Tyrique George",
+      "pos": "RW",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2006-02-04",
+      "age": 20,
+      "nat": "ENG",
+      "ovr": 74,
+      "pot": 82,
+      "num": 19,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Chelsea, about GBP 18m"
+    },
+    {
+      "name": "Tyler Dibling",
+      "pos": "RW",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2006-02-17",
+      "age": 20,
+      "nat": "ENG",
+      "ovr": 73,
+      "pot": 83,
+      "num": 20,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Thierno Barry",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2002-10-21",
+      "age": 24,
+      "nat": "FRA",
+      "ovr": 80,
+      "pot": 82,
+      "num": 11,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    }
+  ]
+}

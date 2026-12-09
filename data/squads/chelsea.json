@@ -1,0 +1,474 @@
+{
+  "club": "Chelsea",
+  "slug": "chelsea",
+  "short": "CHE",
+  "stadium": "Stamford Bridge",
+  "capacity": 40044,
+  "colours": [
+    "#034694",
+    "#FFFFFF"
+  ],
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Chelsea_F.C._season",
+    "https://en.wikipedia.org/wiki/Chelsea_F.C.",
+    "https://www.espn.co.uk/football/team/squad/_/id/363/chelsea",
+    "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/pedro-hato-latest-chelsea-injury-suspension-list-vs-liverpool_610329.html",
+    "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/hes-injured-again-chelsea-player-to-return-vs-liverpool-another-out-for-a-while_610530.html"
+  ],
+  "players": [
+    {
+      "name": "Emiliano Martínez",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1992-09-02",
+      "age": 34,
+      "nat": "ARG",
+      "ovr": 82,
+      "pot": 82,
+      "num": 1,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Aston Villa, about GBP 7.5m"
+    },
+    {
+      "name": "Teddy Sharman-Lowe",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2003-03-30",
+      "age": 23,
+      "nat": "ENG",
+      "ovr": 66,
+      "pot": 70,
+      "num": 28,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Mike Penders",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2005-07-31",
+      "age": 21,
+      "nat": "BEL",
+      "ovr": 72,
+      "pot": 83,
+      "num": 39,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Gabriel Slonina",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2004-05-15",
+      "age": 22,
+      "nat": "USA",
+      "ovr": 66,
+      "pot": 72,
+      "num": 44,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Marco Palestra",
+      "pos": "RB",
+      "alt": [],
+      "dob": "2005-03-03",
+      "age": 21,
+      "nat": "ITA",
+      "ovr": 79,
+      "pot": 86,
+      "num": 2,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Atalanta, about GBP 43m"
+    },
+    {
+      "name": "Wesley Fofana",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "2000-12-17",
+      "age": 25,
+      "nat": "FRA",
+      "ovr": 79,
+      "pot": 80,
+      "num": 3,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Maxence Lacroix",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2000-04-06",
+      "age": 26,
+      "nat": "FRA",
+      "ovr": 81,
+      "pot": 82,
+      "num": 5,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Crystal Palace, about GBP 52m; hamstring, due back around 21 Dec"
+    },
+    {
+      "name": "Levi Colwill",
+      "pos": "CB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "2003-02-26",
+      "age": 23,
+      "nat": "ENG",
+      "ovr": 83,
+      "pot": 86,
+      "num": 6,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Jorrel Hato",
+      "pos": "LB",
+      "alt": [
+        "CB"
+      ],
+      "dob": "2006-03-07",
+      "age": 20,
+      "nat": "NED",
+      "ovr": 78,
+      "pot": 86,
+      "num": 21,
+      "inj": 4,
+      "loan": false,
+      "note": "Back injury since late Oct 2026, return date unclear"
+    },
+    {
+      "name": "Reece James",
+      "pos": "RB",
+      "alt": [
+        "DM"
+      ],
+      "dob": "1999-12-08",
+      "age": 27,
+      "nat": "ENG",
+      "ovr": 84,
+      "pot": 84,
+      "num": 24,
+      "inj": 4,
+      "loan": false,
+      "note": "Captain; knee surgery Oct 2026, expected back early Jan 2027"
+    },
+    {
+      "name": "Malo Gusto",
+      "pos": "RB",
+      "alt": [],
+      "dob": "2003-05-19",
+      "age": 23,
+      "nat": "FRA",
+      "ovr": 80,
+      "pot": 83,
+      "num": 27,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Pep Chavarría",
+      "pos": "LB",
+      "alt": [],
+      "dob": "1998-04-10",
+      "age": 28,
+      "nat": "ESP",
+      "ovr": 78,
+      "pot": 78,
+      "num": 29,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Rayo Vallecano, about GBP 16m"
+    },
+    {
+      "name": "Aarón Anselmino",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2005-04-29",
+      "age": 21,
+      "nat": "ARG",
+      "ovr": 72,
+      "pot": 80,
+      "num": 30,
+      "inj": 6,
+      "loan": false,
+      "note": "Training injury Nov 2026, out for an extended spell; no date given"
+    },
+    {
+      "name": "Josh Acheampong",
+      "pos": "RB",
+      "alt": [
+        "CB"
+      ],
+      "dob": "2006-05-05",
+      "age": 20,
+      "nat": "ENG",
+      "ovr": 76,
+      "pot": 83,
+      "num": 34,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Olutayo Subuloye",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2007-12-18",
+      "age": 18,
+      "nat": "ENG",
+      "ovr": 60,
+      "pot": 75,
+      "num": 37,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Valentín Barco",
+      "pos": "CM",
+      "alt": [
+        "LB"
+      ],
+      "dob": "2004-07-23",
+      "age": 22,
+      "nat": "ARG",
+      "ovr": 77,
+      "pot": 81,
+      "num": 4,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Strasbourg, about GBP 34m"
+    },
+    {
+      "name": "Cole Palmer",
+      "pos": "AM",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2002-05-06",
+      "age": 24,
+      "nat": "ENG",
+      "ovr": 85,
+      "pot": 87,
+      "num": 10,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Jordan Henderson",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "1990-06-17",
+      "age": 36,
+      "nat": "ENG",
+      "ovr": 76,
+      "pot": 76,
+      "num": 14,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Brentford, free"
+    },
+    {
+      "name": "Morgan Rogers",
+      "pos": "AM",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2002-07-26",
+      "age": 24,
+      "nat": "ENG",
+      "ovr": 84,
+      "pot": 86,
+      "num": 17,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Aston Villa, about GBP 117m"
+    },
+    {
+      "name": "Moisés Caicedo",
+      "pos": "DM",
+      "alt": [
+        "CM",
+        "RB"
+      ],
+      "dob": "2001-11-02",
+      "age": 25,
+      "nat": "ECU",
+      "ovr": 87,
+      "pot": 88,
+      "num": 25,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Reggie Watson",
+      "pos": "CM",
+      "alt": [],
+      "dob": "2010-01-26",
+      "age": 16,
+      "nat": "ENG",
+      "ovr": 58,
+      "pot": 78,
+      "num": 31,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Mahdi Nicoll-Jazuli",
+      "pos": "CM",
+      "alt": [],
+      "dob": "2010-01-06",
+      "age": 16,
+      "nat": "ENG",
+      "ovr": 59,
+      "pot": 78,
+      "num": 32,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Roméo Lavia",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2004-01-06",
+      "age": 22,
+      "nat": "BEL",
+      "ovr": 81,
+      "pot": 85,
+      "num": 45,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Pedro Neto",
+      "pos": "RW",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2000-03-09",
+      "age": 26,
+      "nat": "POR",
+      "ovr": 82,
+      "pot": 83,
+      "num": 7,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "João Pedro",
+      "pos": "ST",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2001-09-26",
+      "age": 25,
+      "nat": "BRA",
+      "ovr": 84,
+      "pot": 85,
+      "num": 9,
+      "inj": 3,
+      "loan": false,
+      "note": "Thigh injury since 17 Oct 2026, return date unclear"
+    },
+    {
+      "name": "Jamie Gittens",
+      "pos": "LW",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2004-08-04",
+      "age": 22,
+      "nat": "ENG",
+      "ovr": 79,
+      "pot": 85,
+      "num": 11,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Danny Welbeck",
+      "pos": "ST",
+      "alt": [],
+      "dob": "1990-11-26",
+      "age": 36,
+      "nat": "ENG",
+      "ovr": 74,
+      "pot": 74,
+      "num": 18,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Brighton, about GBP 5m"
+    },
+    {
+      "name": "Emmanuel Emegha",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2003-02-03",
+      "age": 23,
+      "nat": "NED",
+      "ovr": 78,
+      "pot": 82,
+      "num": 22,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Strasbourg, about GBP 22m"
+    },
+    {
+      "name": "Geovany Quenda",
+      "pos": "RW",
+      "alt": [
+        "RB"
+      ],
+      "dob": "2007-04-30",
+      "age": 19,
+      "nat": "POR",
+      "ovr": 76,
+      "pot": 87,
+      "num": 23,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Sporting CP, about GBP 40m"
+    },
+    {
+      "name": "Estêvão",
+      "pos": "RW",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2007-04-24",
+      "age": 19,
+      "nat": "BRA",
+      "ovr": 81,
+      "pot": 89,
+      "num": 41,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    }
+  ]
+}

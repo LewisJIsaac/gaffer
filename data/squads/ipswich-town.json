@@ -1,0 +1,467 @@
+{
+  "club": "Ipswich Town",
+  "slug": "ipswich-town",
+  "short": "IPS",
+  "stadium": "Portman Road",
+  "capacity": 30056,
+  "colours": [
+    "#0333A0",
+    "#FFFFFF"
+  ],
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ipswich_Town_F.C._season",
+    "https://en.wikipedia.org/wiki/Ipswich_Town_F.C.#Players",
+    "https://www.espn.com/soccer/team/squad/_/id/373/ipswich-town",
+    "https://www.sportsgambler.com/injuries/football/england-premier-league/",
+    "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
+    "https://www.sportsmole.co.uk/football/ipswich-town/injury-news/team-news/ipswich-vs-aston-villa-injury-suspension-list-predicted-xis_609880.html"
+  ],
+  "players": [
+    {
+      "name": "Kjell Scherpen",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2000-01-23",
+      "age": 26,
+      "nat": "NED",
+      "ovr": 74,
+      "pot": 75,
+      "num": 37,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Union Saint-Gilloise, about GBP 8.5m"
+    },
+    {
+      "name": "Christian Walton",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1995-11-09",
+      "age": 31,
+      "nat": "ENG",
+      "ovr": 73,
+      "pot": 73,
+      "num": 28,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Alex Palmer",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1996-08-10",
+      "age": 30,
+      "nat": "ENG",
+      "ovr": 71,
+      "pot": 71,
+      "num": 1,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "David Button",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1989-02-27",
+      "age": 37,
+      "nat": "ENG",
+      "ovr": 58,
+      "pot": 58,
+      "num": 27,
+      "inj": 0,
+      "loan": false,
+      "note": "Player-coach; not registered for the 2026/27 Premier League squad"
+    },
+    {
+      "name": "Abdoul Ouattara",
+      "pos": "RB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "2005-10-22",
+      "age": 21,
+      "nat": "CIV",
+      "ovr": 73,
+      "pot": 81,
+      "num": 42,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Strasbourg, about GBP 17m"
+    },
+    {
+      "name": "Darnell Furlong",
+      "pos": "RB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "1995-10-31",
+      "age": 31,
+      "nat": "ENG",
+      "ovr": 70,
+      "pot": 70,
+      "num": 2,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Dara O'Shea",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "1999-03-04",
+      "age": 27,
+      "nat": "IRL",
+      "ovr": 75,
+      "pot": 76,
+      "num": 26,
+      "inj": 0,
+      "loan": false,
+      "note": "Captain"
+    },
+    {
+      "name": "Issa Diop",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1997-01-09",
+      "age": 29,
+      "nat": "MAR",
+      "ovr": 73,
+      "pot": 73,
+      "num": 6,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Fulham, about GBP 8.5m"
+    },
+    {
+      "name": "Jacob Greaves",
+      "pos": "CB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "2000-09-12",
+      "age": 26,
+      "nat": "ENG",
+      "ovr": 73,
+      "pot": 74,
+      "num": 24,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Cédric Kipré",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1996-12-09",
+      "age": 29,
+      "nat": "CIV",
+      "ovr": 70,
+      "pot": 70,
+      "num": 4,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Reims, about GBP 2.2m"
+    },
+    {
+      "name": "Leif Davis",
+      "pos": "LB",
+      "alt": [],
+      "dob": "1999-12-31",
+      "age": 26,
+      "nat": "ENG",
+      "ovr": 75,
+      "pot": 76,
+      "num": 3,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Saša Lukić",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1996-08-13",
+      "age": 30,
+      "nat": "SRB",
+      "ovr": 73,
+      "pot": 73,
+      "num": 23,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Fulham, about GBP 9m"
+    },
+    {
+      "name": "Florentino",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1999-08-19",
+      "age": 27,
+      "nat": "POR",
+      "ovr": 75,
+      "pot": 76,
+      "num": 12,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Burnley, about GBP 16m"
+    },
+    {
+      "name": "Azor Matusiwa",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1998-04-28",
+      "age": 28,
+      "nat": "NED",
+      "ovr": 72,
+      "pot": 72,
+      "num": 5,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Exequiel Palacios",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "1998-10-05",
+      "age": 28,
+      "nat": "ARG",
+      "ovr": 77,
+      "pot": 77,
+      "num": 25,
+      "inj": 3,
+      "loan": false,
+      "note": "Joined Aug 2026 from Bayer Leverkusen, about GBP 19m"
+    },
+    {
+      "name": "Marcelino Núñez",
+      "pos": "CM",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2000-03-01",
+      "age": 26,
+      "nat": "CHI",
+      "ovr": 71,
+      "pot": 72,
+      "num": 32,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Jack Taylor",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "1998-06-23",
+      "age": 28,
+      "nat": "IRL",
+      "ovr": 69,
+      "pot": 69,
+      "num": 14,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Charlie Compton",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2007-09-05",
+      "age": 19,
+      "nat": "ENG",
+      "ovr": 58,
+      "pot": 70,
+      "num": 40,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Julio Enciso",
+      "pos": "AM",
+      "alt": [
+        "LW",
+        "ST"
+      ],
+      "dob": "2004-01-23",
+      "age": 22,
+      "nat": "PAR",
+      "ovr": 76,
+      "pot": 83,
+      "num": 10,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Strasbourg, about GBP 26m"
+    },
+    {
+      "name": "Anis Mehmeti",
+      "pos": "AM",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2001-01-09",
+      "age": 25,
+      "nat": "ALB",
+      "ovr": 69,
+      "pot": 70,
+      "num": 33,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Abdul Fatawu",
+      "pos": "RW",
+      "alt": [],
+      "dob": "2004-03-08",
+      "age": 22,
+      "nat": "GHA",
+      "ovr": 75,
+      "pot": 80,
+      "num": 7,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Leicester City, about GBP 20m"
+    },
+    {
+      "name": "Kasey McAteer",
+      "pos": "RW",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2001-11-22",
+      "age": 25,
+      "nat": "IRL",
+      "ovr": 69,
+      "pot": 71,
+      "num": 20,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Sindre Walle Egeli",
+      "pos": "RW",
+      "alt": [
+        "ST"
+      ],
+      "dob": "2006-06-21",
+      "age": 20,
+      "nat": "NOR",
+      "ovr": 67,
+      "pot": 79,
+      "num": 8,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Daizen Maeda",
+      "pos": "LW",
+      "alt": [
+        "ST"
+      ],
+      "dob": "1997-10-20",
+      "age": 29,
+      "nat": "JPN",
+      "ovr": 75,
+      "pot": 75,
+      "num": 38,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Celtic, about GBP 8m"
+    },
+    {
+      "name": "Jack Clarke",
+      "pos": "LW",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2000-11-23",
+      "age": 26,
+      "nat": "ENG",
+      "ovr": 74,
+      "pot": 75,
+      "num": 47,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Jaden Philogene",
+      "pos": "LW",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2002-02-08",
+      "age": 24,
+      "nat": "ENG",
+      "ovr": 72,
+      "pot": 74,
+      "num": 11,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Emersonn",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2004-07-16",
+      "age": 22,
+      "nat": "BRA",
+      "ovr": 74,
+      "pot": 81,
+      "num": 19,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Toulouse, about GBP 24m"
+    },
+    {
+      "name": "Zian Flemming",
+      "pos": "ST",
+      "alt": [
+        "AM"
+      ],
+      "dob": "1998-08-01",
+      "age": 28,
+      "nat": "NED",
+      "ovr": 72,
+      "pot": 72,
+      "num": 9,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Sep 2026 from Burnley, about GBP 17m"
+    },
+    {
+      "name": "Chuba Akpom",
+      "pos": "ST",
+      "alt": [],
+      "dob": "1995-10-09",
+      "age": 31,
+      "nat": "ENG",
+      "ovr": 70,
+      "pot": 70,
+      "num": 29,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Ajax, about GBP 7m"
+    }
+  ]
+}

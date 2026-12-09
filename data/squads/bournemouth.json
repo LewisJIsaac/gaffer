@@ -1,0 +1,452 @@
+{
+  "club": "Bournemouth",
+  "slug": "bournemouth",
+  "short": "BOU",
+  "stadium": "Vitality Stadium",
+  "capacity": 12357,
+  "colours": [
+    "#DA291C",
+    "#000000"
+  ],
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_AFC_Bournemouth_season",
+    "https://en.wikipedia.org/wiki/AFC_Bournemouth",
+    "https://www.fotmob.com/teams/8678/squad/bournemouth",
+    "https://www.sportsmole.co.uk/football/bournemouth/injury-news/news/problems-16-players-could-miss-bournemouth-vs-hull-match_610525.html",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League"
+  ],
+  "players": [
+    {
+      "name": "Đorđe Petrović",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1999-10-08",
+      "age": 27,
+      "nat": "SRB",
+      "ovr": 80,
+      "pot": 81,
+      "num": 1,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Michele Di Gregorio",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1997-07-27",
+      "age": 29,
+      "nat": "ITA",
+      "ovr": 78,
+      "pot": 78,
+      "num": 20,
+      "inj": 0,
+      "loan": true,
+      "note": "Season-long loan from Juventus, Aug 2026; cup and Europa League keeper"
+    },
+    {
+      "name": "Fraser Forster",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1988-03-17",
+      "age": 38,
+      "nat": "ENG",
+      "ovr": 69,
+      "pot": 69,
+      "num": 17,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Adam Smith",
+      "pos": "RB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "1991-04-29",
+      "age": 35,
+      "nat": "ENG",
+      "ovr": 75,
+      "pot": 75,
+      "num": 15,
+      "inj": 0,
+      "loan": false,
+      "note": "Club captain"
+    },
+    {
+      "name": "Julián Araujo",
+      "pos": "RB",
+      "alt": [],
+      "dob": "2001-08-13",
+      "age": 25,
+      "nat": "MEX",
+      "ovr": 72,
+      "pot": 73,
+      "num": 2,
+      "inj": 0,
+      "loan": false,
+      "note": "Thigh injury, expected back mid Dec 2026"
+    },
+    {
+      "name": "Juanlu Sánchez",
+      "pos": "RB",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2003-08-15",
+      "age": 23,
+      "nat": "ESP",
+      "ovr": 75,
+      "pot": 79,
+      "num": 24,
+      "inj": 12,
+      "loan": false,
+      "note": "Joined Aug 2026 from Sevilla, about GBP 11.2m; ankle injury, return around early Mar 2027"
+    },
+    {
+      "name": "Max Aarons",
+      "pos": "RB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "2000-01-04",
+      "age": 26,
+      "nat": "ENG",
+      "ovr": 71,
+      "pot": 72,
+      "num": 28,
+      "inj": 0,
+      "loan": false,
+      "note": "Back from 2025-26 loan at Rangers; no appearances this season"
+    },
+    {
+      "name": "James Hill",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "2002-01-10",
+      "age": 24,
+      "nat": "ENG",
+      "ovr": 77,
+      "pot": 79,
+      "num": 5,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "António Silva",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2003-10-30",
+      "age": 23,
+      "nat": "POR",
+      "ovr": 80,
+      "pot": 84,
+      "num": 14,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Benfica, about GBP 25.7m"
+    },
+    {
+      "name": "Bafodé Diakité",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "2001-01-06",
+      "age": 25,
+      "nat": "FRA",
+      "ovr": 76,
+      "pot": 77,
+      "num": 18,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Veljko Milosavljević",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2007-06-28",
+      "age": 19,
+      "nat": "SRB",
+      "ovr": 68,
+      "pot": 80,
+      "num": 44,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Adrien Truffert",
+      "pos": "LB",
+      "alt": [],
+      "dob": "2001-11-20",
+      "age": 25,
+      "nat": "FRA",
+      "ovr": 79,
+      "pot": 80,
+      "num": 3,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Julio Soler",
+      "pos": "LB",
+      "alt": [],
+      "dob": "2005-02-16",
+      "age": 21,
+      "nat": "ARG",
+      "ovr": 71,
+      "pot": 77,
+      "num": 6,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Tyler Adams",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1999-02-14",
+      "age": 27,
+      "nat": "USA",
+      "ovr": 80,
+      "pot": 80,
+      "num": 12,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Lewis Cook",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "1997-02-03",
+      "age": 29,
+      "nat": "ENG",
+      "ovr": 76,
+      "pot": 76,
+      "num": 4,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Alex Scott",
+      "pos": "CM",
+      "alt": [
+        "AM",
+        "DM"
+      ],
+      "dob": "2003-08-21",
+      "age": 23,
+      "nat": "ENG",
+      "ovr": 78,
+      "pot": 83,
+      "num": 8,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ryan Christie",
+      "pos": "CM",
+      "alt": [
+        "AM",
+        "DM"
+      ],
+      "dob": "1995-02-22",
+      "age": 31,
+      "nat": "SCO",
+      "ovr": 76,
+      "pot": 76,
+      "num": 10,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Alex Tóth",
+      "pos": "CM",
+      "alt": [
+        "DM",
+        "AM"
+      ],
+      "dob": "2005-10-23",
+      "age": 21,
+      "nat": "HUN",
+      "ovr": 71,
+      "pot": 78,
+      "num": 27,
+      "inj": 8,
+      "loan": false,
+      "note": "Hamstring injury, return around early Feb 2027"
+    },
+    {
+      "name": "Marcus Tavernier",
+      "pos": "LW",
+      "alt": [
+        "AM",
+        "RW"
+      ],
+      "dob": "1999-03-22",
+      "age": 27,
+      "nat": "ENG",
+      "ovr": 80,
+      "pot": 81,
+      "num": 16,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Justin Kluivert",
+      "pos": "AM",
+      "alt": [
+        "LW",
+        "ST"
+      ],
+      "dob": "1999-05-05",
+      "age": 27,
+      "nat": "NED",
+      "ovr": 79,
+      "pot": 80,
+      "num": 19,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Rayan",
+      "pos": "RW",
+      "alt": [
+        "ST"
+      ],
+      "dob": "2006-08-03",
+      "age": 20,
+      "nat": "BRA",
+      "ovr": 79,
+      "pot": 87,
+      "num": 37,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Amine Adli",
+      "pos": "LW",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2000-05-10",
+      "age": 26,
+      "nat": "MAR",
+      "ovr": 76,
+      "pot": 77,
+      "num": 21,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "David Brooks",
+      "pos": "RW",
+      "alt": [
+        "AM"
+      ],
+      "dob": "1997-07-08",
+      "age": 29,
+      "nat": "WAL",
+      "ovr": 75,
+      "pot": 75,
+      "num": 7,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ben Gannon-Doak",
+      "pos": "RW",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2005-11-11",
+      "age": 21,
+      "nat": "SCO",
+      "ovr": 73,
+      "pot": 80,
+      "num": 11,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Evanilson",
+      "pos": "ST",
+      "alt": [],
+      "dob": "1999-10-06",
+      "age": 27,
+      "nat": "BRA",
+      "ovr": 80,
+      "pot": 81,
+      "num": 9,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Álvaro Rodríguez",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2004-07-14",
+      "age": 22,
+      "nat": "URU",
+      "ovr": 75,
+      "pot": 81,
+      "num": 30,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Elche, about GBP 25.7m"
+    },
+    {
+      "name": "Eli Junior Kroupi",
+      "pos": "ST",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2006-06-23",
+      "age": 20,
+      "nat": "FRA",
+      "ovr": 73,
+      "pot": 83,
+      "num": 22,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Daniel Jebbison",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2003-07-11",
+      "age": 23,
+      "nat": "CAN",
+      "ovr": 67,
+      "pot": 71,
+      "num": 29,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "club": "Brentford",
+  "slug": "brentford",
+  "short": "BRE",
+  "stadium": "Gtech Community Stadium",
+  "capacity": 17250,
+  "colours": [
+    "#E30613",
+    "#FFFFFF"
+  ],
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Brentford_F.C._season",
+    "https://en.wikipedia.org/wiki/Brentford_F.C.",
+    "https://www.fotmob.com/teams/9937/squad/brentford",
+    "https://www.sportsmole.co.uk/football/brentford/injury-news/team-news/brentford-vs-man-city-injury-suspension-list-predicted-xis_610386.html",
+    "https://sportsmole.co.uk/football/brentford/injury-news/news/positive-news-andrews-reveals-timeframe-for-dasilva-milambo-returns_609966.html",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League"
+  ],
+  "players": [
+    {
+      "name": "Caoimhín Kelleher",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1998-11-23",
+      "age": 28,
+      "nat": "IRL",
+      "ovr": 81,
+      "pot": 81,
+      "num": 1,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Hákon Valdimarsson",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2001-10-13",
+      "age": 25,
+      "nat": "ISL",
+      "ovr": 72,
+      "pot": 74,
+      "num": 12,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ellery Balcombe",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1999-10-15",
+      "age": 27,
+      "nat": "ENG",
+      "ovr": 65,
+      "pot": 66,
+      "num": 31,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Michael Kayode",
+      "pos": "RB",
+      "alt": [],
+      "dob": "2004-07-10",
+      "age": 22,
+      "nat": "ITA",
+      "ovr": 78,
+      "pot": 83,
+      "num": 33,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Aaron Hickey",
+      "pos": "RB",
+      "alt": [
+        "LB"
+      ],
+      "dob": "2002-06-10",
+      "age": 24,
+      "nat": "SCO",
+      "ovr": 75,
+      "pot": 77,
+      "num": 2,
+      "inj": 3,
+      "loan": false,
+      "note": "Thigh/hamstring injury, return expected late Dec 2026"
+    },
+    {
+      "name": "Benjamin Fredrick",
+      "pos": "RB",
+      "alt": [
+        "CB"
+      ],
+      "dob": "2005-05-28",
+      "age": 21,
+      "nat": "NGA",
+      "ovr": 66,
+      "pot": 74,
+      "num": 48,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Sepp van den Berg",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "2001-12-20",
+      "age": 24,
+      "nat": "NED",
+      "ovr": 79,
+      "pot": 81,
+      "num": 4,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Kristoffer Ajer",
+      "pos": "CB",
+      "alt": [
+        "RB"
+      ],
+      "dob": "1998-04-17",
+      "age": 28,
+      "nat": "NOR",
+      "ovr": 78,
+      "pot": 78,
+      "num": 20,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Nathan Collins",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2001-04-30",
+      "age": 25,
+      "nat": "IRL",
+      "ovr": 79,
+      "pot": 80,
+      "num": 22,
+      "inj": 0,
+      "loan": false,
+      "note": "Captain; knee injury, short-term"
+    },
+    {
+      "name": "Jannik Schuster",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2006-05-16",
+      "age": 20,
+      "nat": "AUT",
+      "ovr": 73,
+      "pot": 82,
+      "num": 44,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Red Bull Salzburg, about GBP 12m"
+    },
+    {
+      "name": "Kim Ji-soo",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2004-12-24",
+      "age": 21,
+      "nat": "KOR",
+      "ovr": 66,
+      "pot": 74,
+      "num": 36,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Keane Lewis-Potter",
+      "pos": "LB",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2001-02-22",
+      "age": 25,
+      "nat": "ENG",
+      "ovr": 78,
+      "pot": 79,
+      "num": 23,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "El Hadji Malick Diouf",
+      "pos": "LB",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2004-12-28",
+      "age": 21,
+      "nat": "SEN",
+      "ovr": 76,
+      "pot": 82,
+      "num": 25,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from West Ham, about GBP 35m"
+    },
+    {
+      "name": "Rico Henry",
+      "pos": "LB",
+      "alt": [],
+      "dob": "1997-07-08",
+      "age": 29,
+      "nat": "JAM",
+      "ovr": 72,
+      "pot": 72,
+      "num": 3,
+      "inj": 0,
+      "loan": false,
+      "note": "Groin/muscle injury, short-term"
+    },
+    {
+      "name": "Mamadou Sangaré",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2002-06-26",
+      "age": 24,
+      "nat": "MLI",
+      "ovr": 78,
+      "pot": 80,
+      "num": 18,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Lens, about GBP 41m"
+    },
+    {
+      "name": "Vitaly Janelt",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1998-05-10",
+      "age": 28,
+      "nat": "GER",
+      "ovr": 78,
+      "pot": 78,
+      "num": 27,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Yehor Yarmolyuk",
+      "pos": "CM",
+      "alt": [
+        "DM",
+        "AM"
+      ],
+      "dob": "2004-03-01",
+      "age": 22,
+      "nat": "UKR",
+      "ovr": 76,
+      "pot": 81,
+      "num": 6,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Mathias Jensen",
+      "pos": "CM",
+      "alt": [
+        "AM"
+      ],
+      "dob": "1996-01-01",
+      "age": 30,
+      "nat": "DEN",
+      "ovr": 75,
+      "pot": 75,
+      "num": 8,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Mikkel Damsgaard",
+      "pos": "AM",
+      "alt": [
+        "LW",
+        "CM"
+      ],
+      "dob": "2000-07-03",
+      "age": 26,
+      "nat": "DEN",
+      "ovr": 78,
+      "pot": 79,
+      "num": 24,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Fábio Carvalho",
+      "pos": "AM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2002-08-30",
+      "age": 24,
+      "nat": "POR",
+      "ovr": 74,
+      "pot": 76,
+      "num": 14,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Antoni Milambo",
+      "pos": "AM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2005-03-03",
+      "age": 21,
+      "nat": "NED",
+      "ovr": 72,
+      "pot": 81,
+      "num": 17,
+      "inj": 3,
+      "loan": false,
+      "note": "Returning from ACL injury (Oct 2025), back playing for Brentford B"
+    },
+    {
+      "name": "Josh Dasilva",
+      "pos": "AM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1998-10-23",
+      "age": 28,
+      "nat": "ENG",
+      "ovr": 70,
+      "pot": 70,
+      "num": 10,
+      "inj": 0,
+      "loan": false,
+      "note": "Hamstring injury since Aug 2026; back in B team, return targeted before Christmas"
+    },
+    {
+      "name": "Kevin Schade",
+      "pos": "LW",
+      "alt": [
+        "ST"
+      ],
+      "dob": "2001-11-27",
+      "age": 25,
+      "nat": "GER",
+      "ovr": 78,
+      "pot": 79,
+      "num": 7,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Dango Ouattara",
+      "pos": "RW",
+      "alt": [
+        "LW",
+        "ST"
+      ],
+      "dob": "2002-02-11",
+      "age": 24,
+      "nat": "BFA",
+      "ovr": 77,
+      "pot": 79,
+      "num": 11,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Jaidon Anthony",
+      "pos": "LW",
+      "alt": [
+        "RW"
+      ],
+      "dob": "1999-12-01",
+      "age": 27,
+      "nat": "ENG",
+      "ovr": 76,
+      "pot": 77,
+      "num": 19,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Burnley, about GBP 15m"
+    },
+    {
+      "name": "Gustavo Nunes",
+      "pos": "LW",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2005-11-20",
+      "age": 21,
+      "nat": "BRA",
+      "ovr": 66,
+      "pot": 76,
+      "num": 39,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Igor Thiago",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2001-06-26",
+      "age": 25,
+      "nat": "BRA",
+      "ovr": 80,
+      "pot": 81,
+      "num": 9,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Callum Wilson",
+      "pos": "ST",
+      "alt": [],
+      "dob": "1992-02-27",
+      "age": 34,
+      "nat": "ENG",
+      "ovr": 71,
+      "pot": 71,
+      "num": 13,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 on a free from West Ham; ankle/foot injury, short-term"
+    },
+    {
+      "name": "Kaye Furo",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2007-02-06",
+      "age": 19,
+      "nat": "BEL",
+      "ovr": 62,
+      "pot": 75,
+      "num": 47,
+      "inj": 0,
+      "loan": false,
+      "note": "Ankle injury, return date unknown"
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "club": "Aston Villa",
+  "slug": "aston-villa",
+  "short": "AVL",
+  "stadium": "Villa Park",
+  "capacity": 43205,
+  "colours": [
+    "#670E36",
+    "#95BFE5"
+  ],
+  "asOf": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Aston_Villa_F.C._season",
+    "https://en.wikipedia.org/wiki/Aston_Villa_F.C.",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+    "https://www.sportsmole.co.uk/football/aston-villa/injury-news/injuries-and-suspensions/kamara-ruggeri-latest-aston-villa-injury-list-for-palace-clash_610330.html",
+    "https://www.rotowire.com/soccer/headlines/amadou-onana-injury-still-targeting-spring-return-551180",
+    "https://www.sportsmole.co.uk/football/aston-villa/transfer-talk/news/he-has-my-respect-emery-delivers-mixed-garnacho-update-amid-squad-omissions_610025.html"
+  ],
+  "players": [
+    {
+      "name": "Zion Suzuki",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2002-08-21",
+      "age": 24,
+      "nat": "JPN",
+      "ovr": 79,
+      "pot": 81,
+      "num": 1,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Parma, about GBP 25.6m"
+    },
+    {
+      "name": "Marco Bizot",
+      "pos": "GK",
+      "alt": [],
+      "dob": "1991-03-10",
+      "age": 35,
+      "nat": "NED",
+      "ovr": 72,
+      "pot": 72,
+      "num": 40,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "James Wright",
+      "pos": "GK",
+      "alt": [],
+      "dob": "2004-12-02",
+      "age": 22,
+      "nat": "ENG",
+      "ovr": 60,
+      "pot": 66,
+      "num": 42,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Matty Cash",
+      "pos": "RB",
+      "alt": [],
+      "dob": "1997-08-07",
+      "age": 29,
+      "nat": "POL",
+      "ovr": 78,
+      "pot": 78,
+      "num": 2,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Victor Lindelöf",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1994-07-17",
+      "age": 32,
+      "nat": "SWE",
+      "ovr": 77,
+      "pot": 77,
+      "num": 3,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Taylor Harwood-Bellis",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2002-01-30",
+      "age": 24,
+      "nat": "ENG",
+      "ovr": 76,
+      "pot": 78,
+      "num": 4,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Sep 2026 from Southampton, about GBP 25m"
+    },
+    {
+      "name": "Tyrone Mings",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1993-03-13",
+      "age": 33,
+      "nat": "ENG",
+      "ovr": 75,
+      "pot": 75,
+      "num": 5,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Matteo Ruggeri",
+      "pos": "LB",
+      "alt": [],
+      "dob": "2002-07-11",
+      "age": 24,
+      "nat": "ITA",
+      "ovr": 76,
+      "pot": 78,
+      "num": 13,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Atletico Madrid, about GBP 17m"
+    },
+    {
+      "name": "Pau Torres",
+      "pos": "CB",
+      "alt": [],
+      "dob": "1997-01-16",
+      "age": 29,
+      "nat": "ESP",
+      "ovr": 81,
+      "pot": 81,
+      "num": 14,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ian Maatsen",
+      "pos": "LB",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2002-03-10",
+      "age": 24,
+      "nat": "NED",
+      "ovr": 78,
+      "pot": 80,
+      "num": 22,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Aaron Wan-Bissaka",
+      "pos": "RB",
+      "alt": [],
+      "dob": "1997-11-26",
+      "age": 29,
+      "nat": "COD",
+      "ovr": 77,
+      "pot": 77,
+      "num": 29,
+      "inj": 0,
+      "loan": true,
+      "note": "Season-long loan from West Ham United (Aug 2026)"
+    },
+    {
+      "name": "Modou Kéba Cissé",
+      "pos": "CB",
+      "alt": [],
+      "dob": "2005-08-04",
+      "age": 21,
+      "nat": "SEN",
+      "ovr": 66,
+      "pot": 78,
+      "num": 48,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jun 2026 from LASK, about GBP 4m"
+    },
+    {
+      "name": "Ross Barkley",
+      "pos": "CM",
+      "alt": [
+        "AM"
+      ],
+      "dob": "1993-12-05",
+      "age": 33,
+      "nat": "ENG",
+      "ovr": 74,
+      "pot": 74,
+      "num": 6,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "John McGinn",
+      "pos": "CM",
+      "alt": [
+        "AM",
+        "LW"
+      ],
+      "dob": "1994-10-18",
+      "age": 32,
+      "nat": "SCO",
+      "ovr": 79,
+      "pot": 79,
+      "num": 7,
+      "inj": 0,
+      "loan": false,
+      "note": "Club captain"
+    },
+    {
+      "name": "Boubacar Kamara",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1999-11-23",
+      "age": 27,
+      "nat": "FRA",
+      "ovr": 82,
+      "pot": 83,
+      "num": 8,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Emiliano Buendía",
+      "pos": "AM",
+      "alt": [
+        "RW",
+        "LW"
+      ],
+      "dob": "1996-12-25",
+      "age": 29,
+      "nat": "ARG",
+      "ovr": 78,
+      "pot": 78,
+      "num": 10,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Amadou Onana",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "2001-08-20",
+      "age": 25,
+      "nat": "BEL",
+      "ovr": 80,
+      "pot": 82,
+      "num": 24,
+      "inj": 17,
+      "loan": false,
+      "note": "Torn ACL at the 2026 World Cup; return targeted for spring 2027"
+    },
+    {
+      "name": "Lamare Bogarde",
+      "pos": "DM",
+      "alt": [
+        "RB"
+      ],
+      "dob": "2004-01-05",
+      "age": 22,
+      "nat": "NED",
+      "ovr": 68,
+      "pot": 76,
+      "num": 26,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Leon Goretzka",
+      "pos": "DM",
+      "alt": [
+        "CM"
+      ],
+      "dob": "1995-02-06",
+      "age": 31,
+      "nat": "GER",
+      "ovr": 78,
+      "pot": 78,
+      "num": 27,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 on a free from Bayern Munich"
+    },
+    {
+      "name": "João Gomes",
+      "pos": "CM",
+      "alt": [
+        "DM"
+      ],
+      "dob": "2001-02-12",
+      "age": 25,
+      "nat": "BRA",
+      "ovr": 80,
+      "pot": 81,
+      "num": 35,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Wolverhampton Wanderers, about GBP 34m"
+    },
+    {
+      "name": "Johan Manzambi",
+      "pos": "CM",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2005-10-14",
+      "age": 21,
+      "nat": "SUI",
+      "ovr": 79,
+      "pot": 86,
+      "num": 44,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Jul 2026 from Freiburg, about GBP 52m"
+    },
+    {
+      "name": "George Hemmings",
+      "pos": "LW",
+      "alt": [
+        "AM"
+      ],
+      "dob": "2007-04-03",
+      "age": 19,
+      "nat": "ENG",
+      "ovr": 67,
+      "pot": 78,
+      "num": 53,
+      "inj": 0,
+      "loan": false,
+      "note": "Academy graduate, regular in 2026/27"
+    },
+    {
+      "name": "Nicolas Jackson",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2001-06-20",
+      "age": 25,
+      "nat": "SEN",
+      "ovr": 81,
+      "pot": 82,
+      "num": 11,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Aug 2026 from Chelsea, about GBP 47.5m"
+    },
+    {
+      "name": "Alejandro Garnacho",
+      "pos": "LW",
+      "alt": [
+        "RW"
+      ],
+      "dob": "2004-07-01",
+      "age": 22,
+      "nat": "ARG",
+      "ovr": 76,
+      "pot": 82,
+      "num": 17,
+      "inj": 0,
+      "loan": true,
+      "note": "Season-long loan from Chelsea (Jul 2026); out of favour, under 100 minutes played"
+    },
+    {
+      "name": "Tammy Abraham",
+      "pos": "ST",
+      "alt": [],
+      "dob": "1997-10-02",
+      "age": 29,
+      "nat": "ENG",
+      "ovr": 74,
+      "pot": 74,
+      "num": 18,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    },
+    {
+      "name": "Ibrahim Mbaye",
+      "pos": "RW",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2008-01-24",
+      "age": 18,
+      "nat": "SEN",
+      "ovr": 73,
+      "pot": 87,
+      "num": 19,
+      "inj": 0,
+      "loan": false,
+      "note": "Joined Sep 2026 from Paris Saint-Germain, about GBP 47m"
+    },
+    {
+      "name": "Brian Madjo",
+      "pos": "ST",
+      "alt": [],
+      "dob": "2009-01-09",
+      "age": 17,
+      "nat": "ENG",
+      "ovr": 64,
+      "pot": 82,
+      "num": 39,
+      "inj": 0,
+      "loan": false,
+      "note": "Academy; won 3 senior Luxembourg caps in 2025, now plays for England youth sides"
+    },
+    {
+      "name": "Alysson",
+      "pos": "RW",
+      "alt": [
+        "LW"
+      ],
+      "dob": "2006-05-05",
+      "age": 20,
+      "nat": "BRA",
+      "ovr": 76,
+      "pot": 84,
+      "num": 47,
+      "inj": 0,
+      "loan": false,
+      "note": ""
+    }
+  ]
+}
