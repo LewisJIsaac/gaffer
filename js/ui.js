@@ -812,7 +812,12 @@
     kickoff() { startMatch(false); },
     instant() { startMatch(true); },
     pause() { live.paused = !live.paused; if (!live.paused) schedule(200); updateControls(); },
-    resume2() { live.paused = false; schedule(300); updateControls(); },
+    resume2() {
+      // the tick loop stands still at half-time, so kick off the second half here
+      live.paused = false;
+      if (live.m.phase === 'ht') updateLive(E.step(st, live.m));
+      schedule(300); updateControls();
+    },
     speed(d) { ui.speed = +d.k; updateControls(); },
     skip() { live.paused = true; clearTimeout(live.timer); skipToEnd(); },
     endmatch() { endMatch(); },
