@@ -48,3 +48,5 @@ The look takes its colours from your club: the header band, buttons and highligh
 - `js/engine.js`: game logic with no DOM (match engine, transfers, season flow)
 - `js/ui.js`: rendering and the live match loop
 - `css/style.css`: styles
+
+When you change the code, bump `VERSION` in `js/ui.js` and the matching `?v=` on the file links in `index.html`, so browsers fetch the new files instead of cached ones.

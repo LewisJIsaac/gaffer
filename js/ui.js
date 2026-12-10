@@ -7,6 +7,7 @@
   const modalEl = document.getElementById('modal');
   const toastEl = document.getElementById('toast');
   const KEY = 'gaffer-save-v1';
+  const VERSION = '1.2'; // keep in step with the ?v= on the files in index.html
   const SPEEDS = [{ l: 'Slow', ms: 950 }, { l: 'Normal', ms: 430 }, { l: 'Fast', ms: 140 }];
   let st = null, view = 'home', live = null, preview = null, storageOK = true;
   const ui = { sort: 'pos', dir: 1, sel: null, tf: { pos: 'ALL', tier: 'all', maxAge: 0, minOvr: 0, maxFee: 0, q: '', sort: 'ovr' }, msg: null, round: null, stat: 'g', speed: 1, modal: null, subOut: null, subIn: null };
@@ -131,7 +132,7 @@
       (saved && saved.clubs ? '<div class="resume"><button class="btn primary" data-act="resume">Continue career</button><span class="small">' + esc(saved.manager.name) + ' at ' + esc(saved.clubs[saved.userClub].name) + ', ' + E.fmtDate(saved.day) + '</span></div>' : '') +
       '<button class="btn ghost" data-act="import">Load a save code</button></div></header>' +
       '<section class="panel"><div class="ph"><h2>Pick a shirt</h2><span class="mute small">Strongest squad first. The number is the star player\'s.</span></div><div class="kitroom">' + clubs.map(c => kitTile(ps, c, 'pick', 'Board: ' + lowerFirst(E.TARGETS[c.expect].label))).join('') + '</div>' +
-      '<p class="fine">Squads come from public sources as of 8 December 2026 and may contain errors. Ratings, values and wages are the game\'s own estimates. Clubs promoted in later seasons use generated players.</p></section></main>';
+      '<p class="fine">Squads come from public sources as of 8 December 2026 and may contain errors. Ratings, values and wages are the game\'s own estimates. Clubs promoted in later seasons use generated players. Version ' + VERSION + '.</p></section></main>';
   }
   const lowerFirst = s => s.charAt(0).toLowerCase() + s.slice(1);
   function kitTile(ps, c, act, line) {
@@ -426,7 +427,7 @@
       '<section class="panel"><h2>Manager</h2><div class="kv"><span>Name</span><b>' + esc(m.name) + '</b><span>Record</span><b>P' + m.p + ' W' + m.w + ' D' + m.d + ' L' + m.l + ' (' + pct + '% wins)</b><span>Clubs</span><b>' + m.clubs.map(x => esc(club(x.club).name)).join(', ') + '</b></div>' +
       '<h3>Honours</h3>' + (m.trophies.length ? '<ul class="honours">' + m.trophies.map(t => '<li class="' + (t.minor ? 'minor' : '') + '">' + esc(t.t) + ', ' + E.seasonLabel(t.season) + '</li>').join('') + '</ul>' : '<p class="mute small">None yet.</p>') + '</section>' +
       (st.history.length ? '<section class="panel"><h2>History</h2><table class="tbl"><thead><tr><th>Season</th><th>Your club</th><th class="n">Pos</th><th class="n">Pts</th><th>Champions</th><th>Top scorer</th></tr></thead><tbody>' + st.history.map(h => '<tr><td>' + E.seasonLabel(h.season) + '</td><td>' + esc(club(h.user).name) + '</td><td class="n">' + h.pos + '</td><td class="n">' + h.pts + '</td><td>' + esc(club(h.champ).name) + '</td><td>' + esc(h.top) + '</td></tr>').join('') + '</tbody></table></section>' : '') +
-      '</div><div class="col-side"><section class="panel"><h2>Save</h2><p class="small">' + (storageOK ? 'Your career saves in this browser after every action.' : 'This browser view cannot keep saves. Copy a save code to keep your progress.') + '</p><div class="row-btns"><button class="btn" data-act="export">Copy save code</button><button class="btn" data-act="import">Load save code</button></div><div class="row-btns"><button class="btn danger" data-act="newgame">Start a new career</button></div></section></div></div>';
+      '</div><div class="col-side"><section class="panel"><h2>Save</h2><p class="small">' + (storageOK ? 'Your career saves in this browser after every action.' : 'This browser view cannot keep saves. Copy a save code to keep your progress.') + '</p><div class="row-btns"><button class="btn" data-act="export">Copy save code</button><button class="btn" data-act="import">Load save code</button></div><div class="row-btns"><button class="btn danger" data-act="newgame">Start a new career</button></div><p class="fine">Gaffer version ' + VERSION + '</p></section></div></div>';
   }
 
   /* ---------------- match day ---------------- */
